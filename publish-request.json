@@ -1,5 +1,5 @@
 {
   "episode": "2026-12-05",
-  "first_episode": true,
-  "request": "december-5-pilot-runtime"
+  "first_episode": false,
+  "request": "verify-published-pilot"
 }
