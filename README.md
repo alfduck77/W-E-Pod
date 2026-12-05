@@ -2,7 +2,7 @@
 
 An on-demand news podcast for Pocket Casts. The feed is at
 https://alfduck77.github.io/W-E-Pod/feed.xml after the first successful deployment.
-The feed includes the most recent eight episodes and requests exclusion from Apple Podcasts.
+The feed includes the most recent eight episodes and requests exclusion from Apple Podcasts and the Pocket Casts public directory.
 Anyone with the URL can open it.
 
 ## Make an episode
@@ -29,5 +29,7 @@ deployment. Existing episodes and stable GUIDs are recovered from the live
 feed. A rerun of a published date reuses its current MP3.
 
 The build uses Kokoro's Liam voice and records the MP3’s measured duration and
-byte count in RSS. A failed download, render, or validation stops the build
-before deployment. The Actions log shows the build result and Pages deployment.
+byte count in RSS. A complete episode outside the 25–35 minute target publishes
+with a duration warning. The completed MP3 is available for 14 days under
+**Artifacts → episode-mp3** on the workflow run, including if Pages deployment
+fails. An incomplete render or a failed feed check stops deployment.

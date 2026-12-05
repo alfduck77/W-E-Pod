@@ -123,8 +123,10 @@ def render(data, target, directory):
         "-ar", str(RATE), "-ac", "1", "-codec:a", "libmp3lame", "-b:a", "64k", str(target),
     ], check=True)
     seconds = duration(target)
+    if seconds <= 0 or target.stat().st_size <= 0:
+        raise ValueError("The MP3 is empty or has an invalid duration.")
     if not 25 * 60 <= seconds <= 35 * 60:
-        raise ValueError(f"Final audio is {seconds} seconds, outside the 25–35 minute range.")
+        print(f"::warning::Episode duration is {seconds // 60}:{seconds % 60:02d}. Target range is 25–35 minutes.")
     print(f"Validated MP3: {seconds // 60}:{seconds % 60:02d}, {target.stat().st_size:,} bytes.")
     return seconds
 
@@ -216,13 +218,21 @@ def stage(episode, site_url, first_episode, renderer=render):
         for item in channel.findall("item"):
             channel.remove(item)
         channel.extend(keep)
-        for item in keep:
+        step_output = os.environ.get("GITHUB_OUTPUT")
+        current_item = items[expected]
+        for item in [current_item, *(item for item in keep if item is not current_item)]:
             url, size = enclosure(item, site_url)
             destination = media / url.rsplit("/", 1)[1]
             if not destination.exists():
                 fetch(url, destination)
             if destination.stat().st_size != size:
                 raise ValueError(f"Enclosure byte count mismatch for {url}.")
+            if item is current_item and step_output:
+                preview = Path("episode-preview") / new.name
+                preview.parent.mkdir(exist_ok=True)
+                shutil.copyfile(destination, preview)
+                with open(step_output, "a") as report:
+                    report.write(f"audio={preview}\n")
         ET.indent(rss)
         ET.ElementTree(rss).write(staged / "feed.xml", encoding="utf-8", xml_declaration=True)
         (staged / ".nojekyll").touch()

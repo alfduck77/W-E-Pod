@@ -48,11 +48,19 @@ jobs:
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.7.1
           python -m pip install -r requirements.txt
       - name: Build and validate episode
+        id: episode
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
           EPISODE: ${{ inputs.episode }}
           FIRST_EPISODE: ${{ inputs.first_episode }}
         run: python podcast.py --site-url "$SITE_URL" --episode "$EPISODE" --first-episode "$FIRST_EPISODE"
+      - uses: actions/upload-artifact@v6
+        if: ${{ !cancelled() && steps.episode.outputs.audio != '' }}
+        with:
+          name: episode-mp3
+          path: ${{ steps.episode.outputs.audio }}
+          if-no-files-found: error
+          retention-days: 14
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
