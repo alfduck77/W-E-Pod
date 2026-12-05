@@ -24,6 +24,8 @@ ATOM = "http://www.w3.org/2005/Atom"
 DESCRIPTION = "An on-demand briefing on business, world news and the stories behind the headlines."
 RATE = 24_000
 RETENTION = 8
+TARGET_SECONDS = 30 * 60
+TARGET_RANGE = (27 * 60, 33 * 60)
 ET.register_namespace("itunes", ITUNES)
 ET.register_namespace("atom", ATOM)
 
@@ -115,7 +117,7 @@ def render(data, target, directory):
             print(f"Rendered segment {index + 1}.", flush=True)
 
     natural = duration(raw_audio)
-    tempo = max(0.72, min(1.12, natural / 1800))
+    tempo = max(0.72, min(1.12, natural / TARGET_SECONDS))
     print(f"Natural narration: {natural} seconds. FFmpeg tempo: {tempo:.4f}.", flush=True)
     subprocess.run([
         "ffmpeg", "-v", "error", "-y", "-i", str(raw_audio),
@@ -125,8 +127,8 @@ def render(data, target, directory):
     seconds = duration(target)
     if seconds <= 0 or target.stat().st_size <= 0:
         raise ValueError("The MP3 is empty or has an invalid duration.")
-    if not 25 * 60 <= seconds <= 35 * 60:
-        print(f"::warning::Episode duration is {seconds // 60}:{seconds % 60:02d}. Target range is 25–35 minutes.")
+    if not TARGET_RANGE[0] <= seconds <= TARGET_RANGE[1]:
+        print(f"::warning::Episode duration is {seconds // 60}:{seconds % 60:02d}. Target range is 27–33 minutes.")
     print(f"Validated MP3: {seconds // 60}:{seconds % 60:02d}, {target.stat().st_size:,} bytes.")
     return seconds
 
