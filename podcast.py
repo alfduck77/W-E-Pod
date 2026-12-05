@@ -115,7 +115,8 @@ def render(data, target, directory):
             print(f"Rendered segment {index + 1}.", flush=True)
 
     natural = duration(raw_audio)
-    tempo = max(0.88, min(1.12, natural / 1800))
+    tempo = max(0.72, min(1.12, natural / 1800))
+    print(f"Natural narration: {natural} seconds. FFmpeg tempo: {tempo:.4f}.", flush=True)
     subprocess.run([
         "ffmpeg", "-v", "error", "-y", "-i", str(raw_audio),
         "-af", f"atempo={tempo:.4f},loudnorm=I=-19:TP=-2:LRA=7",
