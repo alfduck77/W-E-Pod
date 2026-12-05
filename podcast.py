@@ -1,0 +1,257 @@
+"""Render a sourced episode and stage a validated GitHub Pages feed."""
+
+import argparse
+import html
+import json
+import os
+import re
+import shutil
+import subprocess
+import tempfile
+import time
+import wave
+import xml.etree.ElementTree as ET
+from datetime import date, datetime, time as clock
+from email.utils import format_datetime, parsedate_to_datetime
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
+
+ITUNES = "http://www.itunes.com/dtds/podcast-1.0.dtd"
+ATOM = "http://www.w3.org/2005/Atom"
+DESCRIPTION = "An on-demand briefing on business, world news and the stories behind the headlines."
+RATE = 24_000
+RETENTION = 8
+ET.register_namespace("itunes", ITUNES)
+ET.register_namespace("atom", ATOM)
+
+
+def fetch(url, destination, allow_missing=False):
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url, headers={"User-Agent": "W-E-Pod publisher"}), timeout=35) as response:
+                if response.url != url:
+                    raise ValueError(f"Unexpected redirect for {url}: {response.url}")
+                with destination.open("wb") as output:
+                    shutil.copyfileobj(response, output)
+            return True
+        except (HTTPError, URLError, TimeoutError) as error:
+            if isinstance(error, HTTPError) and error.code == 404 and allow_missing:
+                return False
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+
+
+def input_episode(episode):
+    parsed = date.fromisoformat(episode)
+    if parsed.isoformat() != episode:
+        raise ValueError("Episode must be YYYY-MM-DD.")
+    data = json.loads(Path(f"episodes/{episode}.json").read_text())
+    for field in ("title", "summary", "intro", "outro"):
+        if not isinstance(data.get(field), str) or not data[field].strip():
+            raise ValueError(f"Missing episode {field}.")
+    stories = data["stories"]
+    if not 10 <= len(stories) <= 15:
+        raise ValueError("Use 10 to 15 stories.")
+    titles = [story["title"].strip().casefold() for story in stories]
+    if any(not title for title in titles) or len(set(titles)) != len(titles):
+        raise ValueError("Story titles must be distinct and nonempty.")
+    for story in stories:
+        if len(story["narration"].split()) < 130 or not story["sources"]:
+            raise ValueError(f"Add narration and sources to {story['title']}.")
+        for source in story["sources"]:
+            url = urlsplit(source["url"])
+            if url.scheme != "https" or not url.hostname or url.username or not source["label"].strip():
+                raise ValueError(f"Invalid public source for {story['title']}.")
+    total_words = len(" ".join(speech_blocks(data)).split())
+    if not 3000 <= total_words <= 4700:
+        raise ValueError(f"Script has {total_words} words. Aim for about 4,000.")
+    print(f"Validated {len(stories)} stories and {total_words:,} words.", flush=True)
+    return data
+
+
+def speech_blocks(data):
+    return [data["intro"], *(story["narration"] for story in data["stories"]), data["outro"]]
+
+
+def duration(path):
+    result = subprocess.check_output([
+        "ffprobe", "-v", "error", "-show_entries", "format=duration",
+        "-of", "default=noprint_wrappers=1:nokey=1", str(path),
+    ], text=True)
+    return round(float(result))
+
+
+def render(data, target, directory):
+    import numpy as np
+    import torch
+    from kokoro import KPipeline
+
+    torch.set_num_threads(min(4, os.cpu_count() or 1))
+    pipeline = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
+    raw_audio = directory / "narration.wav"
+    with wave.open(str(raw_audio), "wb") as audio:
+        audio.setparams((1, 2, RATE, 0, "NONE", "not compressed"))
+        for index, block in enumerate(speech_blocks(data)):
+            for paragraph in block.split("\n\n"):
+                if not paragraph.strip():
+                    continue
+                rendered = False
+                for _, _, samples in pipeline(paragraph, voice="am_liam", speed=1.0):
+                    if samples is None or not samples.numel():
+                        continue
+                    values = samples.detach().cpu().numpy()
+                    if not np.isfinite(values).all():
+                        raise ValueError(f"Invalid audio in segment {index + 1}.")
+                    audio.writeframes((np.clip(values, -1.0, 1.0) * 32767).astype("<i2").tobytes())
+                    rendered = True
+                if not rendered:
+                    raise ValueError(f"No audio in segment {index + 1}.")
+                audio.writeframes(bytes(int(RATE * 0.2) * 2))
+            audio.writeframes(bytes(int(RATE * 0.5) * 2))
+            print(f"Rendered segment {index + 1}.", flush=True)
+
+    natural = duration(raw_audio)
+    tempo = max(0.88, min(1.12, natural / 1800))
+    subprocess.run([
+        "ffmpeg", "-v", "error", "-y", "-i", str(raw_audio),
+        "-af", f"atempo={tempo:.4f},loudnorm=I=-19:TP=-2:LRA=7",
+        "-ar", str(RATE), "-ac", "1", "-codec:a", "libmp3lame", "-b:a", "64k", str(target),
+    ], check=True)
+    seconds = duration(target)
+    if not 25 * 60 <= seconds <= 35 * 60:
+        raise ValueError(f"Final audio is {seconds} seconds, outside the 25–35 minute range.")
+    print(f"Validated MP3: {seconds // 60}:{seconds % 60:02d}, {target.stat().st_size:,} bytes.")
+    return seconds
+
+
+def feed_channel(site_url):
+    rss = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(rss, "channel")
+    for tag, value in {
+        "title": "W-E-Pod", "link": site_url + "/", "description": DESCRIPTION,
+        "language": "en-us", f"{{{ITUNES}}}block": "yes", f"{{{ITUNES}}}explicit": "false",
+    }.items():
+        ET.SubElement(channel, tag).text = value
+    ET.SubElement(channel, f"{{{ATOM}}}link", href=site_url + "/feed.xml",
+                  rel="self", type="application/rss+xml")
+    return rss, channel
+
+
+def make_item(channel, data, episode, site_url, audio, seconds):
+    item = ET.SubElement(channel, "item")
+    link = f"{site_url}/episodes/{episode}.mp3"
+    published = datetime.combine(date.fromisoformat(episode), clock(7), ZoneInfo("America/Chicago"))
+    notes = ["<p>" + html.escape(data["summary"]) + "</p>", "<ol>"]
+    for story in data["stories"]:
+        sources = " · ".join(
+            f'<a href="{html.escape(source["url"], quote=True)}">{html.escape(source["label"])}</a>'
+            for source in story["sources"]
+        )
+        notes.append(f"<li>{html.escape(story['title'])} — {sources}</li>")
+    notes.append("</ol>")
+    for tag, value in {
+        "title": data["title"], "link": link, "pubDate": format_datetime(published),
+        "description": "".join(notes), f"{{{ITUNES}}}duration": str(seconds),
+        f"{{{ITUNES}}}block": "yes",
+    }.items():
+        ET.SubElement(item, tag).text = value
+    ET.SubElement(item, "guid", isPermaLink="true").text = link
+    ET.SubElement(item, "enclosure", url=link, type="audio/mpeg", length=str(audio.stat().st_size))
+    return item
+
+
+def enclosure(item, site_url):
+    audio = item.find("enclosure")
+    if audio is None or audio.get("type") != "audio/mpeg":
+        raise ValueError("Invalid RSS enclosure.")
+    url = audio.attrib["url"]
+    if not re.fullmatch(re.escape(site_url) + r"/episodes/\d{4}-\d{2}-\d{2}\.mp3", url):
+        raise ValueError(f"Unexpected episode URL: {url}")
+    if item.findtext("guid") != url or int(audio.attrib["length"]) <= 0:
+        raise ValueError("Invalid episode GUID or audio size.")
+    if int(item.findtext(f"{{{ITUNES}}}duration", "0")) <= 0:
+        raise ValueError("Episode duration is missing or invalid.")
+    return url, int(audio.attrib["length"])
+
+
+def stage(episode, site_url, first_episode, renderer=render):
+    data = input_episode(episode)
+    if not re.fullmatch(r"https://[A-Za-z0-9.-]+/[A-Za-z0-9._-]+", site_url):
+        raise ValueError("Expected the HTTPS GitHub Pages project URL.")
+    output = Path("site")
+    if output.exists():
+        raise FileExistsError("Remove the existing local site directory before building.")
+    with tempfile.TemporaryDirectory(dir=".") as temp:
+        directory = Path(temp)
+        previous_feed = directory / "previous.xml"
+        previous = []
+        if fetch(site_url + "/feed.xml", previous_feed, allow_missing=first_episode):
+            previous = ET.parse(previous_feed).findall("./channel/item")
+            if not previous:
+                raise ValueError("Live feed contained no episodes. Deployment halted.")
+        rss, channel = feed_channel(site_url)
+        staged = directory / "site"
+        media = staged / "episodes"
+        media.mkdir(parents=True)
+        new = media / f"{episode}.mp3"
+        expected = f"{site_url}/episodes/{new.name}"
+        items = {}
+        for item in previous:
+            url, _ = enclosure(item, site_url)
+            if url in items:
+                raise ValueError(f"Duplicate enclosure in feed: {url}")
+            items[url] = item
+        if expected not in items:
+            seconds = renderer(data, new, directory)
+            items[expected] = make_item(channel, data, episode, site_url, new, seconds)
+        keep = sorted(items.values(), key=lambda item: parsedate_to_datetime(item.findtext("pubDate")),
+                      reverse=True)[:RETENTION]
+        if items[expected] not in keep:
+            raise ValueError("Requested episode predates the retained feed.")
+        for item in channel.findall("item"):
+            channel.remove(item)
+        channel.extend(keep)
+        for item in keep:
+            url, size = enclosure(item, site_url)
+            destination = media / url.rsplit("/", 1)[1]
+            if not destination.exists():
+                fetch(url, destination)
+            if destination.stat().st_size != size:
+                raise ValueError(f"Enclosure byte count mismatch for {url}.")
+        ET.indent(rss)
+        ET.ElementTree(rss).write(staged / "feed.xml", encoding="utf-8", xml_declaration=True)
+        (staged / ".nojekyll").touch()
+        (staged / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
+        (staged / "index.html").write_text(
+            '<!doctype html><html lang="en"><meta charset="utf-8">'
+            '<meta name="robots" content="noindex,nofollow"><title>W-E-Pod</title>'
+            '<h1>W-E-Pod</h1><p><a href="feed.xml">Podcast RSS feed</a></p></html>\n'
+        )
+        staged.rename(output)
+        summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary:
+            with open(summary, "a") as report:
+                report.write(f"### Episode {episode}\n\n{len(keep)} episodes staged. Feed: {site_url}/feed.xml\n")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--site-url", required=True)
+    parser.add_argument("--episode", default="")
+    parser.add_argument("--first-episode", default="")
+    args = parser.parse_args()
+    if args.episode:
+        episode = args.episode
+        first = args.first_episode.lower() == "true"
+    else:
+        request = json.loads(Path("publish-request.json").read_text())
+        episode, first = request["episode"], request.get("first_episode") is True
+    stage(episode, args.site_url.rstrip("/"), first)
+
+
+if __name__ == "__main__":
+    main()
