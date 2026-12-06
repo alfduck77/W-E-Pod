@@ -39,3 +39,7 @@ byte count in RSS. A complete episode that misses its target by more than three 
 publishes with a duration warning. The completed MP3 is available for 14 days under
 **Artifacts → episode-mp3** on the workflow run, including if Pages deployment
 fails. An incomplete render or a failed feed check stops deployment.
+
+## Pronunciation and spoken text
+
+Uses the reviewed vendored speech snapshot v0.1.0 from https://github.com/alfduck77/podcast-toolkit/tree/7193cfb8bd2fb0d54bd25b9653b0520bd0a1979b/speech/v0.1.0 . The validated written script and source links are unchanged. Speech preparation applies only to the narration passed to Kokoro, retains am_liam at native speed, and distinguishes sports ERA and US university Notre Dame from unrelated meanings. Run `python -m unittest -v test_speech_prep` for offline regression tests. Dictionary phonemes were listener-approved in GeminiPod; confirm the voice-specific result in normal listening. Update the toolkit and copy reviewed versions deliberately; no private-repo credential or moving runtime dependency.

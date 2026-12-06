@@ -41,6 +41,8 @@ jobs:
           key: kokoro-82m-am-liam-v1
       - uses: actions/configure-pages@v5
         id: pages
+      - name: Offline speech regression tests
+        run: python -m unittest -v test_speech_prep
       - name: Install Kokoro and MP3 tools
         run: |
           sudo apt-get update

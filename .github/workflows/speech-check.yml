@@ -1,0 +1,19 @@
+name: Speech regression checks
+on:
+  push:
+    branches: ['feature/shared-speech-v0.1.0']
+    paths: ['speech_prep.py', 'pronunciation_overrides.json', 'test_speech_prep.py', 'podcast.py', '.github/workflows/speech-check.yml']
+  pull_request:
+    paths: ['speech_prep.py', 'pronunciation_overrides.json', 'test_speech_prep.py', 'podcast.py', '.github/workflows/speech-check.yml']
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: python -m py_compile speech_prep.py podcast.py
+      - run: python -m unittest -v test_speech_prep
