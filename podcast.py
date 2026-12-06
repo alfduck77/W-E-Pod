@@ -24,8 +24,8 @@ ATOM = "http://www.w3.org/2005/Atom"
 DESCRIPTION = "An on-demand briefing on business, world news and the stories behind the headlines."
 RATE = 24_000
 RETENTION = 8
-TARGET_SECONDS = 30 * 60
-TARGET_RANGE = (27 * 60, 33 * 60)
+DEFAULT_TARGET_MINUTES = 30
+DURATION_TOLERANCE_MINUTES = 3
 ET.register_namespace("itunes", ITUNES)
 ET.register_namespace("atom", ATOM)
 
@@ -55,23 +55,24 @@ def input_episode(episode):
     for field in ("title", "summary", "intro", "outro"):
         if not isinstance(data.get(field), str) or not data[field].strip():
             raise ValueError(f"Missing episode {field}.")
+    target_minutes = data.get("target_minutes", DEFAULT_TARGET_MINUTES)
+    if type(target_minutes) is not int or not 10 <= target_minutes <= 60:
+        raise ValueError("target_minutes must be a whole number from 10 to 60.")
     stories = data["stories"]
-    if not 10 <= len(stories) <= 15:
-        raise ValueError("Use 10 to 15 stories.")
+    if not 10 <= len(stories) <= 20:
+        raise ValueError("Use 10 to 20 stories.")
     titles = [story["title"].strip().casefold() for story in stories]
     if any(not title for title in titles) or len(set(titles)) != len(titles):
         raise ValueError("Story titles must be distinct and nonempty.")
     for story in stories:
-        if len(story["narration"].split()) < 130 or not story["sources"]:
+        if not story["narration"].strip() or not story["sources"]:
             raise ValueError(f"Add narration and sources to {story['title']}.")
         for source in story["sources"]:
             url = urlsplit(source["url"])
             if url.scheme != "https" or not url.hostname or url.username or not source["label"].strip():
                 raise ValueError(f"Invalid public source for {story['title']}.")
     total_words = len(" ".join(speech_blocks(data)).split())
-    if not 3000 <= total_words <= 4700:
-        raise ValueError(f"Script has {total_words} words. Aim for about 4,000.")
-    print(f"Validated {len(stories)} stories and {total_words:,} words.", flush=True)
+    print(f"Validated {len(stories)} stories and {total_words:,} words for a {target_minutes}-minute target.", flush=True)
     return data
 
 
@@ -117,7 +118,8 @@ def render(data, target, directory):
             print(f"Rendered segment {index + 1}.", flush=True)
 
     natural = duration(raw_audio)
-    tempo = max(0.72, min(1.12, natural / TARGET_SECONDS))
+    target_minutes = data.get("target_minutes", DEFAULT_TARGET_MINUTES)
+    tempo = max(0.72, min(1.12, natural / (target_minutes * 60)))
     print(f"Natural narration: {natural} seconds. FFmpeg tempo: {tempo:.4f}.", flush=True)
     subprocess.run([
         "ffmpeg", "-v", "error", "-y", "-i", str(raw_audio),
@@ -127,8 +129,10 @@ def render(data, target, directory):
     seconds = duration(target)
     if seconds <= 0 or target.stat().st_size <= 0:
         raise ValueError("The MP3 is empty or has an invalid duration.")
-    if not TARGET_RANGE[0] <= seconds <= TARGET_RANGE[1]:
-        print(f"::warning::Episode duration is {seconds // 60}:{seconds % 60:02d}. Target range is 27–33 minutes.")
+    if abs(seconds - target_minutes * 60) > DURATION_TOLERANCE_MINUTES * 60:
+        lower = target_minutes - DURATION_TOLERANCE_MINUTES
+        upper = target_minutes + DURATION_TOLERANCE_MINUTES
+        print(f"::warning::Episode duration is {seconds // 60}:{seconds % 60:02d}. Target range is {lower}–{upper} minutes.")
     print(f"Validated MP3: {seconds // 60}:{seconds % 60:02d}, {target.stat().st_size:,} bytes.")
     return seconds
 
