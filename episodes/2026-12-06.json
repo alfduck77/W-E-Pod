@@ -195,5 +195,11 @@
       ]
     }
   ],
-  "outro": "That’s the Sunday W E Pod. The story links are in the episode notes. Thanks for listening, and enjoy the rest of your weekend."
+  "outro": "That’s the Sunday W E Pod. The story links are in the episode notes. Thanks for listening, and enjoy the rest of your weekend.",
+  "corrections": [
+    {
+      "story": "A house that’s hard to leave",
+      "note": "The recommendation to get the house ready for a possible sale came from the Yoders’ financial planner. He suggested finding a real estate specialist to help with the plan."
+    }
+  ]
 }
