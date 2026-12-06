@@ -12,17 +12,19 @@ Use the Journal’s 10-Point and The Economist’s World in Brief to choose the 
 stories. Use the newspaper for detail, DealBook for business and labor context,
 and clean public links for supplemental reporting. Combine duplicate coverage
 and distinguish reported developments, analysis, allegations and open questions.
-Close with the Journal’s front-page A-hed where available. Write for one narrator
-and use dates and spoken forms of abbreviations in the narration.
+Close with the Journal’s front-page A-hed when requested and available. Let the
+scenes and details carry that segment. Write for one narrator and use dates and
+spoken forms of abbreviations. Lead with concrete reporting and attribute analysis.
 
 Store the original script and clean show-note links in `episodes/YYYY-MM-DD.json`.
 The pilot is an example of the format. Source attachments stay off GitHub.
-Check that the script contains 10 to 15 distinct stories and aims for about 4,000
-to 4,500 words. The first Liam render spoke roughly 190 words per minute before
-pacing adjustment. The build measures the unprocessed narration and uses
-pitch-preserving tempo adjustment to aim for 30 minutes. Confirm facts
-independently where available and avoid recipient-specific
-newsletter links in show notes.
+A regular edition can cover roughly 18 distinct stories in about 30 minutes.
+Use shorter segments for additional breadth and give the strongest stories more
+space. For a shorter edition, set an optional whole-number `target_minutes` in
+the script JSON, as shown in the December 6 edition. The first Liam render spoke
+roughly 190 words per minute before pacing adjustment. The build measures the
+unprocessed narration and adjusts its tempo while preserving pitch. Confirm
+facts independently where available and use public links in show notes.
 
 To publish on demand, open **Actions → Publish W-E-Pod → Run workflow** and enter
 the episode date. The other entry point is a commit to `publish-request.json`
@@ -32,7 +34,7 @@ deployment. Existing episodes and stable GUIDs are recovered from the live
 feed. A rerun of a published date reuses its current MP3.
 
 The build uses Kokoro's Liam voice and records the MP3’s measured duration and
-byte count in RSS. A complete episode outside the 27–33 minute target publishes
-with a duration warning. The completed MP3 is available for 14 days under
+byte count in RSS. A complete episode that misses its target by more than three minutes
+publishes with a duration warning. The completed MP3 is available for 14 days under
 **Artifacts → episode-mp3** on the workflow run, including if Pages deployment
 fails. An incomplete render or a failed feed check stops deployment.
