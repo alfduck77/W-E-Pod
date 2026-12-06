@@ -18,6 +18,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
+from speech_prep import prepare_speech
 
 ITUNES = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 ATOM = "http://www.w3.org/2005/Atom"
@@ -103,7 +104,7 @@ def render(data, target, directory):
                 if not paragraph.strip():
                     continue
                 rendered = False
-                for _, _, samples in pipeline(paragraph, voice="am_liam", speed=1.0):
+                for _, _, samples in pipeline(prepare_speech(paragraph), voice="am_liam", speed=1.0):
                     if samples is None or not samples.numel():
                         continue
                     values = samples.detach().cpu().numpy()
