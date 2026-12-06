@@ -21,9 +21,10 @@ The pilot is an example of the format. Source attachments stay off GitHub.
 A regular edition can cover roughly 18 distinct stories in about 30 minutes.
 Use shorter segments for additional breadth and give the strongest stories more
 space. For a shorter edition, set an optional whole-number `target_minutes` in
-the script JSON, as shown in the December 6 edition. The first Liam render spoke
-roughly 190 words per minute before pacing adjustment. The build measures the
-unprocessed narration and adjusts its tempo while preserving pitch. Confirm
+the script JSON, as shown in the December 6 edition. Liam speaks roughly 188–190 words per minute in observed renders. Plan script length
+from natural pacing (about 5,600 words for 30 minutes, depending on pauses).
+The target is advisory: preserve native speed (1.0), do not stretch or compress
+audio to hit an arbitrary duration. Keep loudness normalization and measured RSS duration. Confirm
 facts independently where available and use public links in show notes.
 
 To publish on demand, open **Actions → Publish W-E-Pod → Run workflow** and enter

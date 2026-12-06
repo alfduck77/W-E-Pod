@@ -119,11 +119,10 @@ def render(data, target, directory):
 
     natural = duration(raw_audio)
     target_minutes = data.get("target_minutes", DEFAULT_TARGET_MINUTES)
-    tempo = max(0.72, min(1.12, natural / (target_minutes * 60)))
-    print(f"Natural narration: {natural} seconds. FFmpeg tempo: {tempo:.4f}.", flush=True)
+    print(f"Natural narration: {natural} seconds. Preserving native speaking speed.", flush=True)
     subprocess.run([
         "ffmpeg", "-v", "error", "-y", "-i", str(raw_audio),
-        "-af", f"atempo={tempo:.4f},loudnorm=I=-19:TP=-2:LRA=7",
+        "-af", "loudnorm=I=-19:TP=-2:LRA=7",
         "-ar", str(RATE), "-ac", "1", "-codec:a", "libmp3lame", "-b:a", "64k", str(target),
     ], check=True)
     seconds = duration(target)
