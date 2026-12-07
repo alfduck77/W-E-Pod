@@ -150,10 +150,7 @@ def feed_channel(site_url):
     return rss, channel
 
 
-def make_item(channel, data, episode, site_url, audio, seconds):
-    item = ET.SubElement(channel, "item")
-    link = f"{site_url}/episodes/{episode}.mp3"
-    published = datetime.combine(date.fromisoformat(episode), clock(7), ZoneInfo("America/Chicago"))
+def episode_notes(data):
     notes = ["<p>" + html.escape(data["summary"]) + "</p>", "<ol>"]
     for story in data["stories"]:
         sources = " · ".join(
@@ -162,9 +159,16 @@ def make_item(channel, data, episode, site_url, audio, seconds):
         )
         notes.append(f"<li>{html.escape(story['title'])} — {sources}</li>")
     notes.append("</ol>")
+    return "".join(notes)
+
+
+def make_item(channel, data, episode, site_url, audio, seconds):
+    item = ET.SubElement(channel, "item")
+    link = f"{site_url}/episodes/{episode}.mp3"
+    published = datetime.combine(date.fromisoformat(episode), clock(7), ZoneInfo("America/Chicago"))
     for tag, value in {
         "title": data["title"], "link": link, "pubDate": format_datetime(published),
-        "description": "".join(notes), f"{{{ITUNES}}}duration": str(seconds),
+        "description": episode_notes(data), f"{{{ITUNES}}}duration": str(seconds),
         f"{{{ITUNES}}}block": "yes",
     }.items():
         ET.SubElement(item, tag).text = value
@@ -226,6 +230,7 @@ def stage(episode, site_url, first_episode, renderer=render):
         channel.extend(keep)
         step_output = os.environ.get("GITHUB_OUTPUT")
         current_item = items[expected]
+        current_item.find("description").text = episode_notes(data)
         for item in [current_item, *(item for item in keep if item is not current_item)]:
             url, size = enclosure(item, site_url)
             destination = media / url.rsplit("/", 1)[1]
