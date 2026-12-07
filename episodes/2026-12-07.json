@@ -1,0 +1,220 @@
+{
+  "title": "December 7, 2026 — Tesla and SpaceX walk away, Israel’s coalition fight and the football playoff field",
+  "summary": "Eighteen stories, led by Tesla and SpaceX ending their merger talks, the vote Gadi Eisenkot needs to become Israel’s prime minister, and readers’ accounts of the cost of living. Also on the rundown are Bitcoin’s weekend scare, the first overnight trading session, the College Football Playoff bracket, Michigan’s coaching move, the Chiefs and Bears, and the Journal’s running-with-the-boss A-hed.",
+  "intro": "Good morning. It’s Monday, December seventh, twenty twenty-six. This is W E Pod. Tesla and SpaceX have called off their merger talks. In Israel, Gadi Eisenkot says he’s ready to form a government, but the vote that would put him in power could turn on a single lawmaker. We’ll also hear what readers told the New York Times about the cost of living, why Bitcoin’s backers are worried, and what the playoff committee did to get Indiana’s coach so worked up.",
+  "stories": [
+    {
+      "title": "Tesla and SpaceX call off merger talks",
+      "narration": "Tesla and SpaceX say they have ended discussions about combining. Tesla’s filing this morning is unusually clear about what happened. The special committees for the two companies couldn’t agree on terms, including valuation. Tesla dissolved its committee and ended the engagements of its outside advisers. SpaceX separately said that it was going back to its stand-alone strategy.\n\nElon Musk had promoted a combination as a way to bring Tesla’s work on artificial intelligence in the physical world together with computing and infrastructure at SpaceX. The argument before a board was about what Tesla shareholders would actually get for giving up their claim on Tesla as a separate company. DealBook singled out the premium as a sticking point. There’s no agreed price to evaluate and no deal for shareholders to vote on.\n\nMusk’s position on both sides put particular weight on the committees. The people negotiating for Tesla and SpaceX had different shareholders to answer to. A higher value assigned to one company could shift more ownership of the combined business to its shareholders at the expense of the other side. A breakup of the talks could also help the committees show that they were willing to walk away, should the subject come back later. DealBook raises that possibility. For now, the filings show both companies have closed this round.",
+      "sources": [
+        {
+          "label": "Tesla · Disclosures on the end of merger talks",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+        }
+      ]
+    },
+    {
+      "title": "Eisenkot lines up a government, with a vote still ahead",
+      "narration": "Gadi Eisenkot told Israel’s president on Sunday that he was ready to form a government. Benjamin Netanyahu remains prime minister while Eisenkot tries to turn that announcement into a victory in parliament. The October election left neither side with a clear majority. Reuters reports that Eisenkot can count on forty-seven votes, compared with forty-six for Netanyahu’s bloc, in a chamber of a hundred and twenty.\n\nThat tells you why some of the most important decisions are being made outside the proposed government. Eisenkot needs support or abstentions from lawmakers outside his coalition, including Arab-led parties. He’s talking to an ultra-Orthodox party in hopes of giving himself a little room for defections. Netanyahu, meanwhile, has every reason to try to pull even one or two votes away. Reuters reports that the confidence vote is due within a week of Eisenkot formally notifying the parliamentary speaker on Monday.\n\nEisenkot is a former military chief who served in Netanyahu’s wartime cabinet and then broke with him. He says he’ll go after settler violence and cooperate with the U.S. plan for postwar Gaza. He also takes a hard line on security and has opposed pulling out of Gaza without Hamas disarming. So there’s a fight over where Israel goes next, and a more immediate one over whether the people who want Netanyahu out can stay together long enough to replace him.",
+      "sources": [
+        {
+          "label": "Reuters · Eisenkot’s coalition and the confidence vote",
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-seeks-expand-support-after-announcing-new-government-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "title": "What the cost of living looks like in actual households",
+      "narration": "The New York Times’s Morning newsletter asked readers what was getting harder to pay for. Nearly five hundred replied. A sportswriter in Chicago told the Times she expects to take home forty-eight thousand dollars next year after taxes, insurance and retirement contributions. Full-time care for an infant and a toddler at her current day care would be fifty-two thousand. That’s why she’s wondering whether she can afford to stay in a job she loves.\n\nA recent graduate in Virginia said her student-loan payments begin in January. With the mortgage and ordinary bills already competing for her paycheck, she’s weighing whether to take classes at a community college to keep repayment on hold. And a retiree who lives in a converted ambulance told the Times that diesel prices matter a great deal when your income comes from Social Security. One reader in Washington state said the cat toy she bought for eight dollars in twenty twenty-two now costs more than twenty-two. The cat, for its part, only took an interest this year.\n\nThese are readers’ own accounts. The newsletter’s examples range from purchases people can skip to bills that can change whether they keep a job. When the next inflation report comes out Thursday, it’ll measure how prices moved across the economy. This was a look at what those bills are doing to individual decisions before the report arrives.",
+      "sources": [
+        {
+          "label": "The New York Times · The Morning newsletter",
+          "url": "https://www.nytimes.com/newsletters/morning-briefing"
+        },
+        {
+          "label": "FOX 32 Chicago · The cost of child care in Chicago",
+          "url": "https://www.fox32chicago.com/news/how-much-does-childcare-cost-chicago-is-more-than-rent"
+        }
+      ]
+    },
+    {
+      "title": "Democrats revisit the Social Security tax cap",
+      "narration": "Democrats preparing to take control of Congress are looking at the ceiling on wages subject to the Social Security payroll tax. In twenty twenty-seven, that ceiling is a hundred ninety-two thousand three hundred dollars. Wages above it stop adding to a worker’s Social Security tax for that year. The proposal the Journal examines would remove the cap without paying higher benefits on the newly taxed income.\n\nThat version would close an estimated fifty-eight percent of the program’s long-term funding gap, the Journal reports. That is a substantial piece of the problem, and it would still leave part of it for another decision. The impact also depends on exactly how a bill is written. A plan that pays additional benefits, for example, would put some of the new revenue back out again. Legislators could also choose to raise the cap to a new level without taking it away altogether.\n\nThis is a useful story to follow now because an incoming majority can put these ideas on the agenda. Passing one is a different matter. High earners would face a larger payroll tax bill, and Republicans would have a say on any measure that reaches the White House. The reported estimate describes one possible policy. The existing cap for next year is already set.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Social Security and the payroll-tax cap",
+          "url": "https://www.wsj.com/politics/policy/social-security-payroll-tax-cap-24ca989d"
+        },
+        {
+          "label": "Social Security Administration · 2027 contribution and benefit base",
+          "url": "https://www.ssa.gov/OACT/COLA/cbbdet.html"
+        }
+      ]
+    },
+    {
+      "title": "Kevin Warsh tries to run a quieter Fed",
+      "narration": "The Fed’s two-day meeting starts Tuesday. Before it does, Nick Timiraos in the Journal has a look at how Chairman Kevin Warsh’s effort to have the Fed say less is going over inside the Fed itself. Warsh thinks central bankers can get locked into defending a forecast and should give themselves more room to change course. Some colleagues worry about what investors read into gaps in communication.\n\nJuly offers an example. The Fed held rates steady, three officials wanted an increase, and Warsh’s news conference struck some investors and colleagues as surprisingly reluctant about raising rates. In August he made a more forceful case for vigilance against inflation, and the Fed raised rates in September. The Journal reports that colleagues credited the August speech with helping bring the committee together for that vote.\n\nEconomists cited by DealBook expect a quarter-point increase on Wednesday. President Trump is publicly calling for a large cut. Then on Thursday comes the November inflation report. That sequence makes the press conference especially interesting. Warsh has to explain the committee’s decision before the public gets the next price reading, at a time when both Wall Street and the White House are looking for clues about January.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Kevin Warsh’s communications strategy",
+          "url": "https://www.wsj.com/economy/central-banking/six-months-in-kevin-warsh-is-struggling-to-sell-his-vision-for-the-fed-dfbb1673"
+        },
+        {
+          "label": "Federal Reserve · December calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        },
+        {
+          "label": "Bureau of Labor Statistics · Inflation release schedule",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin’s weekend scare",
+      "narration": "Bitcoin fell below forty-one thousand dollars over the weekend, a level the Journal says it hadn’t seen in nearly three years. It later recovered part of the loss. The immediate worry came from warnings about recent artificial intelligence research and whether it could eventually weaken some of the protections people rely on to control their digital assets. Anthropic and OpenAI said their findings did not pose an immediate threat. The sell-off shows how much investors cared about the possibility even without evidence that Bitcoin itself had been successfully attacked.\n\nThe response is a push to strengthen defenses. DealBook reports the two companies are moving forward work on stronger cryptographic standards and have been coordinating with the government. For Bitcoin, the Journal points to a practical complication. There’s no chief executive who can issue an upgrade and order every wallet provider, exchange and participant to install it. A change has to gain acceptance across a network whose members have different priorities and different reasons to be cautious.\n\nMarket prices can swing back quickly with a reassuring headline. Updating the protections that financial firms and their customers rely on takes coordination, testing and time. That’s the distance between the recovery on the screen and the work still going on behind it.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The effort to protect Bitcoin",
+          "url": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f"
+        }
+      ]
+    },
+    {
+      "title": "Two different questions in the Nvidia investigation",
+      "narration": "The weekend brought a new development in the Nvidia story. CBS News reports that the Justice Department is examining whether Alice Huang, the chip industry executive at the center of the controversy, violated foreign-agent registration requirements. The report cites people familiar with the inquiry. C I A Director John Ratcliffe publicly confirmed in broad terms that she had ties to Chinese intelligence.\n\nAttorney General Todd Blanche gave a separate assessment of Nvidia chief executive Jensen Huang. The Economist reports Blanche said investigators had so far found no evidence that Jensen Huang committed a crime. Blanche also confirmed the continuing review of possible export-control violations involving chip companies. There’s an active investigation and a separate set of questions about the chief executive’s conduct. Those can develop differently.\n\nInvestors are also still waiting for the full quarterly filing. DealBook reports that Citigroup analysts lowered their price target, citing concerns that include governance and possible new chip export restrictions. Even if the criminal inquiries produce no charges against Nvidia’s chief executive, the company would still have to show investors how it fixes the controls it identified as weak and how it makes decisions on sensitive sales. Those are questions the delayed report can start to answer.",
+      "sources": [
+        {
+          "label": "CBS News · Federal investigation involving Alice Huang",
+          "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/"
+        },
+        {
+          "label": "The Wall Street Journal · Nvidia’s delayed filing",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+        }
+      ]
+    },
+    {
+      "title": "China’s share of world manufacturing keeps growing",
+      "narration": "Brian Spegele in the Journal reports that China now accounts for roughly thirty percent of global manufacturing, up from about five percent in two thousand. The Economist makes the related point that China’s factory share could grow further. In products like steel and batteries, a burst of new production can push prices down for buyers while making life much harder for factories trying to compete with those imports.\n\nTariffs can limit access to one country. The Journal describes a wider problem for manufacturers across Europe and Southeast Asia, where plants can face more competition as Chinese firms find other customers for their output. The question for governments is what they want to protect and how much more they’re willing to pay to keep that capacity at home. Local factories can be important for jobs and supply security. Importers and customers also have real reasons to want the lower prices.\n\nThe numbers describe China’s share of manufacturing. They tell us something more specific than whether China exports a lot. When so much of the production capacity is concentrated in one country, a decision about how much steel or how many batteries to produce there can affect what it makes sense to build elsewhere.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · China’s manufacturing share",
+          "url": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c"
+        }
+      ]
+    },
+    {
+      "title": "Waymo takes its cars off highways for now",
+      "narration": "Waymo’s robotaxis continue to carry paying passengers, but the company has paused highway service across the United States. The Journal reports that California restricted freeway operations after incidents involving construction zones. Federal regulators are also investigating reports about Waymo cars passing stopped school buses that had their red lights flashing.\n\nThe company’s ambitions remain large. It says it completes about half a million paid rides a week, the Journal reports. The highway pause crosses a service boundary that matters to riders. When freeway trips are available, an airport pickup can lead to the sort of trip a traveler would normally order from a person. If the ride has to stay on city streets, the service offers something more limited.\n\nThe next sign to watch is where Waymo persuades regulators it can add service back and what it changes before it does. It has already had one cycle of suspending and restoring freeway service this year. The scale of ordinary paid rides shows why the rollout is worth watching. The restrictions show how much the next stage depends on handling unusual situations reliably.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Waymo’s expansion and setbacks",
+          "url": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809"
+        }
+      ]
+    },
+    {
+      "title": "Blue Origin brings in outside investors",
+      "narration": "While the merger talks at SpaceX were ending, a rival was announcing its first round involving outside investors. Reuters reports that Jeff Bezos’s Blue Origin raised more than ten billion dollars at a valuation of roughly a hundred and forty billion. DealBook names investors including Amazon, Nvidia and OpenAI, as well as financial firms and Bezos himself.\n\nA funding round gives Blue Origin more money and more people with a financial stake in the company’s progress. DealBook notes that it’s still recovering from a launchpad explosion in Florida in May. The valuation is what investors accepted for this fundraising. The business test is how quickly Blue Origin can get more launches out the door and persuade customers it can deliver on schedule.\n\nThere are two different corporate stories here. Tesla and SpaceX couldn’t agree on how to value a combination. Blue Origin had enough agreement on its own value to raise money while remaining independent. Both announcements underlined how much capital investors are willing to put behind space businesses, and how hard the question of price can still be.",
+      "sources": [
+        {
+          "label": "Reuters · Blue Origin’s fundraising",
+          "url": "https://www.reuters.com/world/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "title": "The first night of the longer trading day",
+      "narration": "We covered the launch schedule Sunday. Overnight trading has now started on exchanges including Nasdaq and N Y S E Arca. From the perspective of an investor in Asia, it opened on Monday morning. In New York it was still Sunday night. The market is moving to twenty-three hours of trading a day, five days a week, on the participating venues.\n\nDealBook reports that the early session in Asia was thin. Reuters notes that the exchanges are also trying to win back transactions that had been taking place off-exchange. So the first night is a starting point for two comparisons. One is how many overseas investors use the new hours. The other is how much existing overnight activity changes venues.\n\nWhen a market is thin, the price on the screen can move quite a bit on a small order, and a large trade may be hard to do at that quoted price. That’s especially relevant this week with the Fed’s decision and inflation report approaching. Early volume gives the exchanges a baseline for the rollout. It will take a while to see whether the activity sticks.",
+      "sources": [
+        {
+          "label": "Reuters, via StreetInsider · First overnight trading session",
+          "url": "https://www.streetinsider.com/Reuters/US%2Bstocks%2Bbegin%2B23-hour%2Btrading%2Bin%2Bnew%2Bera%2Bfor%2BWall%2BStreet/27441133.html"
+        },
+        {
+          "label": "The Wall Street Journal · What changes under the longer hours",
+          "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1"
+        }
+      ]
+    },
+    {
+      "title": "The money behind Trump’s Washington projects",
+      "narration": "The New York Times reports that the Trump administration has used settlements from TikTok and other defendants in federal lawsuits to help finance its plans to remake parts of Washington. The Washington Post independently reported that officials planned to use money from a three-hundred-million-dollar TikTok payment for projects that include the president’s proposed triumphal arch near Arlington National Cemetery. The litigation involved allegations about children’s privacy.\n\nIn public, the administration has emphasized gifts from private donors as a way to pay for projects. A settlement payment made to the government is a different source of money. It raises a concrete oversight question about which agency controls the money and which projects it can spend it on. And the Times’s reporting includes more than one settlement, while the Post’s account identifies the TikTok payment and the plans for it.\n\nTrump also posted renderings of a Kennedy Center surrounded by columns after a judge allowed renovation work to proceed. The green light in that dispute is a separate development from the question of how these Washington projects are financed. A rendering shows what the president would like to build. The settlement reporting gives Congress a set of expenditures and decisions to ask about.",
+      "sources": [
+        {
+          "label": "The Washington Post · Plans for the TikTok settlement funds",
+          "url": "https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/"
+        }
+      ]
+    },
+    {
+      "title": "The Pentagon confirms friendly fire off Oman",
+      "narration": "One quick follow-up to Sunday’s episode. U.S. Central Command says friendly fire brought down the U.S. fighter jet that went into the water near the Strait of Hormuz on Friday. CBS News and the Journal report that determination. Sunday’s episode described it as one of the possibilities investigators were considering.\n\nThe pilot was rescued. We now have an official answer on what brought the plane down. The military’s ongoing review still has to establish the events that led U.S. forces to fire on their own aircraft. The new information settles the immediate question about the cause of the crash and leaves the broader accountability question open.",
+      "sources": [
+        {
+          "label": "CBS News · Central Command confirms friendly fire",
+          "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+        }
+      ]
+    },
+    {
+      "title": "UniCredit presses for control of Commerzbank’s board",
+      "narration": "The Economist’s Monday business briefing flags a step in the fight over Commerzbank. Italy’s UniCredit offered its own shares to investors who turned in their shares of the German bank. The exchange was due Monday. Reuters reports that a separate vote has been called for February fourth on changes UniCredit wants to make to Commerzbank’s supervisory board.\n\nThe exchange and the board vote do different things. The first gives investors who took the offer equity in UniCredit and strengthens its ownership position. The second is about who supervises Commerzbank and how much influence UniCredit can exercise there. The Italian bank is pressing to replace most of the supervisory board and wants its own chief executive, Andrea Orcel, as chairman, according to The Economist.\n\nThere has been resistance in Germany to giving up control of one of its major lenders. That makes February’s vote the next clear date in the fight. A share transaction can tell you who owns the stock today. The board vote will help show who gets to set the direction of the institution.",
+      "sources": [
+        {
+          "label": "Reuters, via Euronext · Commerzbank’s February board vote",
+          "url": "https://live.euronext.com/en/financial-news/commerzbank-calls-february-4-vote-new-board-unicredit-seeks-overhaul"
+        }
+      ]
+    },
+    {
+      "title": "The College Football Playoff field is set",
+      "narration": "Georgia, Utah, Notre Dame and Wake Forest got the four byes. Texas, Tennessee, Miami and B Y U will host first-round games. Yahoo Sports points to one decision in particular that got a reaction. Indiana, the Big Ten champion, drew the ninth seed and will play at number eight B Y U in Provo. Indiana coach Curt Cignetti called the decision rigged. That’s his accusation. The official bracket has Indiana on the road, with the winner scheduled to face top-seeded Georgia.\n\nThat’s the Friday game on December eighteenth. On Saturday the nineteenth, Boise State visits Texas, Iowa goes to Tennessee, and Texas Tech visits Miami. Texas lost Saturday’s S E C title game to Georgia and still gets a home game in Austin. Wake Forest’s win over Miami earned the Demon Deacons a bye. Miami goes straight from the conference title loss into a home playoff game.\n\nSunday’s question was whether Texas would earn a week off or have to play one more game. The committee gave it the best seed among the teams playing in round one. Indiana’s immediate complaint is a different one. It won its conference title and still missed the chance to bring a playoff opponent to Bloomington.",
+      "sources": [
+        {
+          "label": "College Football Playoff · Final rankings and seedings",
+          "url": "https://collegefootballplayoff.com/news/2026/12/6/rankings"
+        },
+        {
+          "label": "College Football Playoff · Official bracket",
+          "url": "https://collegefootballplayoff.com/sports/2026/8/9/bracket-place-holder"
+        }
+      ]
+    },
+    {
+      "title": "Michigan fires Kyle Whittingham",
+      "narration": "Michigan fired Kyle Whittingham after one season. The university announced a national coaching search and said it would withdraw from bowl consideration. The move followed a forty-five to nothing loss to Ohio State. Yahoo Sports reports that Michigan is expected to look again at Alabama coach Kalen DeBoer, whom it also pursued last year. Michigan’s announcement named no successor.\n\nThe money attached to one year of coaching is striking. Yahoo reported a twenty-four point seven five million dollar Michigan buyout for Whittingham, on top of his salary this year and the buyout he received from Utah. That’s the financial backdrop to an athletic department looking at another offseason of hiring and trying to keep players.\n\nMichigan sits out bowl season while the playoff teams we just talked about get ready for their next games. In Ann Arbor, the more immediate questions are who Michigan can persuade to take the job and how long it’ll have to wait for that person to be available.",
+      "sources": [
+        {
+          "label": "Michigan Athletics · Whittingham’s dismissal and the bowl decision",
+          "url": "https://mgoblue.com/news/2026/12/6/michigan-announces-change-in-football-leadership-launches-national-coaching-search-and-informs-big-ten-of-decision-to-withdraw-from-bowl-consideration"
+        }
+      ]
+    },
+    {
+      "title": "The Chiefs bank a win and the Bears hold their lead",
+      "narration": "Kansas City played Thursday and beat the Rams seventeen to ten. The Chiefs are nine and three, so Sunday was a chance to watch some other contenders. New England beat Buffalo twenty-six to twenty-four. Yahoo Sports pointed to a late Buffalo decision to try for a touchdown when a field goal could have put it ahead. Pittsburgh beat Houston thirteen to ten on a kick at the end of Sunday night’s game.\n\nIn Chicago, the Bears beat Jacksonville twenty-seven to nine in the rain and moved to ten and two. That preserves their one-game edge in wins over the nine-and-three Lions and Vikings. Detroit beat Atlanta, while Minnesota beat Carolina behind two hundred nineteen receiving yards from Justin Jefferson. Green Bay also won, so all four N F C North teams got a result they needed.\n\nThe league’s best record still belongs to San Francisco. Brock Purdy threw four touchdowns in a thirty-three to twenty-three win over the Giants that moved the 49ers to eleven and one. That’s the state of those races coming out of Sunday, with Chicago still getting very little breathing room from the teams behind it.",
+      "sources": [
+        {
+          "label": "NFL · Week 13 results",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "label": "NFL · Kansas City Chiefs schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-team/kansas-city-chiefs"
+        }
+      ]
+    },
+    {
+      "title": "The A-hed: Running with the boss",
+      "narration": "The Journal’s front-page A-hed takes us to the Atlanta Beltline, where Tarun Chandrasekhar thought a forty-five-minute run with his boss sounded like a terrific chance for some face time. He considered himself a back-of-the-pack runner. Half a mile in, he was finding it hard to say anything that counted as a complete thought. He told the Journal he could get a few words out, then buy a moment by acting like he needed to think, while what he really needed was air.\n\nAnother employee found himself next to his company president on a treadmill, trying to talk business while sweating through the meeting. And Willy Walker, the head of a real estate finance firm, told the Journal he’s much likelier to take a meeting that comes with a run or a bike ride. He also knows how it feels when the other person sets the pace. The Journal puts him out in the dark at five in the morning, trying to keep up at six minutes and forty-five seconds a mile. It was twenty degrees.\n\nAt least in a conference room, when someone asks if you can run through your numbers, you know what they mean.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Running with the boss",
+          "url": "https://www.wsj.com/lifestyle/workplace/the-agony-and-awkwardness-of-running-with-the-boss-i-exploded-with-sweat-4d2ba012"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s Monday’s W E Pod. You’ll find the stories and sources in the episode notes. Thanks for listening."
+}
