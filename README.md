@@ -8,10 +8,14 @@ Anyone with the URL can open it.
 ## Make an episode
 
 Attach the newspaper and newsletters in ChatGPT and ask for a W-E-Pod episode.
-Use the Journal’s 10-Point and The Economist’s World in Brief to choose the lead
-stories. Use the newspaper for detail, DealBook for business and labor context,
-and clean public links for supplemental reporting. Combine duplicate coverage
-and distinguish reported developments, analysis, allegations and open questions.
+Use the Journal’s 10-Point to spot promising stories. Scan the full Journal and
+the other supplied newsletters for leads of their own. For a story in the print
+edition, read the full article and any continuation before scripting. Use its
+specific reporting, such as what changed, who made the decision and who is affected.
+When Greg Ip’s WSJ Economics is included, consider his lead analysis and items from
+“What I’m Following” separately, and attribute his interpretation in the narration.
+Use DealBook and The Economist for supplemental reporting when available. Combine
+duplicate coverage and distinguish reporting, analysis, allegations and open questions.
 Close with the Journal’s front-page A-hed when requested and available. Let the
 scenes and details carry that segment. Write for one narrator and use dates and
 spoken forms of abbreviations. Lead with concrete reporting and attribute analysis.
