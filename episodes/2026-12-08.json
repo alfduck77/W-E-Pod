@@ -1,0 +1,208 @@
+{
+  "title": "December 8, 2026 — The shutdown deadline, Greg Ip on the Fed, and the apartment loan squeeze",
+  "summary": "Eighteen stories with three items from Greg Ip’s WSJ Economics newsletter: the Fed’s response to stock-market turmoil, research on math skills and adult earnings, and David Lisnard’s rise in France. The edition also draws on full Wall Street Journal reporting on the shutdown, market volatility, the Tesla–SpaceX talks, automakers’ chip supplies, United Fidelity Bank, and Taybeh. The front-page A-hed closes with the future of Britain’s Who’s Who.",
+  "intro": "Good morning. It’s Tuesday, December eighth, twenty twenty-six. This is W E Pod. Washington has four days to avoid a shutdown, and the White House is trying to make the consequences reach well beyond Washington. Today, three items from the Journal’s Greg Ip, including why he thinks Kevin Warsh cares what happens on the Nasdaq, and what school math scores can tell us about pay decades later. We’ll also look at a bank that bet heavily on apartments, carmakers chasing memory chips, and a British directory that gives Jeff Bezos the wonderfully modest title of internet retailer.",
+  "stories": [
+    {
+      "title": "Congress has until Friday",
+      "narration": "Congress faces a Friday funding deadline, and Republicans in the two chambers still have different ideas about how to clear it. The Economist’s U.S. briefing reports that Senate Republicans favor bundling several spending measures together, including money for federal agencies, defense and agriculture. House Republicans are pressing for separate bills and have proposed a temporary extension into March. Democrats want the proposed one and a half trillion dollars in defense spending reduced. So there’s a dispute over the amount, a dispute over which bills should travel together, and a clock on both of them.\n\nThe Wall Street Journal obtained an unsigned draft memo from Defense Secretary Pete Hegseth’s department that would halt U.S. support for Ukraine and pull American troops from Europe if there’s a shutdown. A Pentagon official told the Journal the memo would be signed if funding lapses. President Trump had already publicly threatened to withdraw forces and cut foreign aid in that situation. The draft brings that threat into the negotiations in a more concrete form. The Journal says a troop withdrawal of sufficient size would also run up against a statutory minimum unless specified conditions are met.\n\nHere’s the distinction to keep in mind this week. A lapse in appropriations and a decision about America’s posture in Europe are linked in this draft because the administration chose to link them. The agreement Congress is trying to reach is still unsettled, and the draft order is still conditional. A short-term funding bill would buy time on the spending fight. It’s far from the same result as agreement on all the measures now caught up in it.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The Hegseth draft and the spending deadline",
+          "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
+        }
+      ]
+    },
+    {
+      "title": "Greg Ip on whether Warsh will backstop the market",
+      "narration": "The Fed opens its two-day meeting today. A quarter-point increase tomorrow is widely expected. Greg Ip’s question in the Journal is about what comes after that. He’s noticed that traders mark down the odds of another increase when the Nasdaq has a bad day, and mark them back up when it has a good one. Are they betting Kevin Warsh will step in to protect stocks?\n\nThere’s precedent for the idea. The phrase Fed put became popular under Alan Greenspan, after the central bank responded to episodes including the nineteen eighty-seven crash and the financial turmoil of nineteen ninety-eight. Warsh, before becoming chair, criticized the Fed for behaving as though keeping asset prices up were one of its responsibilities. From that, you might expect him to be particularly reluctant to come to Wall Street’s rescue.\n\nIp makes a finer distinction. Strong markets help technology companies raise the money they’re pouring into artificial intelligence. Higher portfolio values can also encourage affluent households to spend. Both help support demand while the Fed is trying to bring inflation down. If markets weaken enough to slow investment and spending, the economy itself may need less restraint. The change in the outlook is what can justify a different rate decision.\n\nIp adds that Warsh gives market signals more weight than many economists do, because he sees them as forward-looking. And Warsh has spoken about the artificial intelligence boom in unusually enthusiastic terms. So there are reasons for traders to think he’ll be paying attention when stocks tumble. Ip’s conclusion is much narrower than a promise to protect investors. Watch what a sell-off actually does to spending and financing. That is where Wall Street’s fortunes become a Fed question.",
+      "sources": [
+        {
+          "label": "Greg Ip, WSJ Economics · Will Warsh backstop the market?",
+          "url": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec"
+        },
+        {
+          "label": "Federal Reserve · December calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      ]
+    },
+    {
+      "title": "What’s magnifying the swings in stocks",
+      "narration": "Gunjan Banerji and Jack Pitcher’s front-page Journal story starts with a stretch in which the Nasdaq fell five point three percent on a Friday and rose six point five percent in the next session. The Journal’s market-data team says you have to go back more than six years for another reversal of that scale. November was the most volatile period for the major indexes since the tariff announcements in April of last year. On Monday the Nasdaq dropped another one and a half percent, with Tesla and chip stocks among the drags.\n\nThe headlines about Nvidia and artificial intelligence help explain why investors get nervous. The reporting follows what happens once the selling starts. Some funds size their stock exposure around how large the market’s swings have been. When the swings get bigger, those funds can cut exposure, adding more selling to a falling market. If conditions settle, some of that exposure can go back on. The same market move becomes part of the input for somebody else’s decision.\n\nThe Journal also interviews traders about an episode when options trading and thinner liquidity ahead of Thanksgiving appeared to amplify a rebound. That matters because the feedback can work both ways. Sharp moves have often felt like verdicts on the economics of the entire technology sector. Sometimes there is important news behind them. This story is a reminder to look at how many people were trading, and what kinds of orders were landing together, before reading too much into a single afternoon.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Trading strategies and market volatility",
+          "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6"
+        }
+      ]
+    },
+    {
+      "title": "Greg Ip on math scores and paychecks",
+      "narration": "Another item Ip flagged comes from researchers studying Maryland school records and earnings in adulthood. They compared elementary and middle school scores with pay at ages twenty-nine to thirty-two. A math score about one standard deviation above the comparison level, roughly the difference between the fiftieth and eightieth percentile, was associated with about eighty-one hundred dollars more in annual earnings. A similarly higher English language arts score was associated with about twenty-two hundred dollars more. Each comparison accounted for scores in the other subject and demographic differences.\n\nThe point that caught my attention is what the researchers found within subjects. They broke out skills such as using math to model a problem and communicating in writing. Those more transferable reasoning skills had a stronger relationship with later earnings than some kinds of content knowledge. Strong English scores still tracked with positive outcomes. And the researchers found that a wider range of academic skills mattered for earning a college degree than for predicting pay.\n\nThere’s a useful limit on what the numbers tell us. This is a relationship found in linked records, even after statistical adjustments. Moving an individual student up a test-score scale doesn’t come with a guaranteed raise in adulthood. The study’s distinctive result is that the kind of skill a student brings to a problem carried information about later earnings that a broader measure like college completion could miss. For a business instructor thinking about a spreadsheet assignment, that raises a good question. Can a student explain what the numbers mean and use them to decide something?",
+      "sources": [
+        {
+          "label": "Greg Ip, WSJ Economics · How math pays off",
+          "url": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec"
+        },
+        {
+          "label": "Urban Institute · The Maryland study and its findings",
+          "url": "https://studentupwardmobility.urban.org/our-grantees/unpacking-which-subject-specific-skills-predict-students-economic-well-being"
+        }
+      ]
+    },
+    {
+      "title": "Greg Ip’s dispatch on France and the paper shredder",
+      "narration": "Ip’s third item takes us to France, where investors have been worrying about the government’s finances and next year’s presidential election. David Lisnard, the center-right mayor of Cannes, has been gaining ground in polls. His campaign against bureaucracy comes with a visual aid. He uses a paper shredder to show what he’d like to do to regulations.\n\nIp describes a comparison some investors are making with Javier Milei in Argentina, whose campaign against public spending came with a chainsaw. The analogy is about the kind of disruption investors think a candidate might be willing to attempt. French bond buyers have been concerned about the budget under candidates including Marine Le Pen on the right and Jean-Luc Mélenchon on the left. Ip notes that the French bond yield he’s watching fell below four point six percent after being above five percent in mid-October.\n\nThe timing is striking, but there’s no way to isolate how much of that move came from Lisnard’s polling. Investors weigh inflation, government borrowing and the rest of the political field all at once. A candidate demonstrating a shredder is a much easier thing to put on television than a president securing votes for spending cuts. What Ip has spotted is an audience in the bond market that is unusually interested in whether the French right produces a candidate with a different plan for public finances.",
+      "sources": [
+        {
+          "label": "Greg Ip, WSJ Economics · David Lisnard and French bonds",
+          "url": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec"
+        }
+      ]
+    },
+    {
+      "title": "Why the Tesla and SpaceX talks broke down",
+      "narration": "On Monday we covered the announcement that Tesla and SpaceX ended talks. The Journal’s follow-up gets closer to the issue behind the filings. The committees had to agree how many SpaceX shares a Tesla shareholder would receive for each share of Tesla. That exchange ratio determines how much of the combined company each group would own. Some investors and advisers thought Tesla holders would need a premium around twenty percent or more to back the deal. That was their assessment, rather than a price either committee accepted.\n\nMusk has a majority of voting power at SpaceX but only around a fifth at Tesla, the Journal reports. He wanted the merger and said he couldn’t take part in negotiating it. The Wall Street response on Monday was notable. Tesla fell more than ten percent and SpaceX closed down nearly three percent. A Journal Heard on the Street analysis points out that Tesla cash and credit would have helped fund SpaceX’s artificial intelligence spending, yet still would have covered only a part of the company’s spending at the pace its finance chief described.\n\nThere’s also new scrutiny from Congress. The Economist notes that the top Democrat on the House Judiciary Committee is asking SpaceX about the environmental impact of data centers and the use of nondisclosure agreements with public officials. That’s a separate inquiry, and one that will follow the business whether or not the merger talks return. The immediate questions have gone from what shareholders would get in a merger to how each company pays for its own plans.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Why the merger talks stopped",
+          "url": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594"
+        },
+        {
+          "label": "Tesla · SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+        }
+      ]
+    },
+    {
+      "title": "Automakers are chasing memory chips again",
+      "narration": "The chips crimping car production here are largely about memory. The Journal’s business section reports that data-center demand is soaking up memory manufacturing capacity, leaving automakers and their suppliers fighting for reliable supplies. Subaru canceled three days of production this fall at Lafayette, Indiana. That is the plant that makes the Forester and other vehicles. The industry still remembers parking unfinished cars while it waited for chips earlier this decade.\n\nGeneral Motors set up a four and a half billion dollar financing arrangement this summer to help secure essential parts. The Journal, citing people familiar with the matter, says the company has used it to buy semiconductors. G M and Ford also went directly to Micron for purchase agreements. Those are concrete changes in who a car company deals with and how early it is willing to commit money. Parts suppliers are being pressed for earlier warnings too.\n\nThere are different problems a factory can work around. It may be able to change the mix of vehicles on a line or reschedule some production. If a small part goes into every vehicle and the supply runs out, the assembly of an otherwise finished car can stop. The Journal says manufacturers are absorbing higher costs at a moment when buyers are already balking at the price of a new vehicle. The race for artificial intelligence infrastructure is turning up on automotive purchasing desks, where the payoff may be as ordinary as keeping a shift running in Indiana.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Carmakers and memory-chip supplies",
+          "url": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia’s chief and its lawyer gave different answers",
+      "narration": "Newly released testimony adds a concrete disagreement to the Nvidia story. The Journal compares Jensen Huang’s closed-door testimony with that of Tim Teter, Nvidia’s general counsel. Huang had pointed to Teter’s oversight of export compliance. Teter pushed back on the idea that he held ultimate responsibility. He also told lawmakers he didn’t know what Huang was thinking in taking his own devices to China. Those differences are now part of the public record of the investigation.\n\nThat matters because congressional investigators are trying to determine who made decisions about sales and who was responsible for making sure products went where the law allowed them to go. The two men may be describing different parts of the company’s process, but a policymaker trying to write tighter rules will also want to know who had authority to intervene. Vice President J D Vance has now called for Congress to take stronger export controls seriously.\n\nThe Economist also points to a separate deadline. Nvidia has until Wednesday to submit the quarterly report it delayed after finding weaknesses in its financial controls. The company says those issues didn’t cause inaccuracies in its previous statements. The filing should give investors a better account of both the numbers and the internal processes. The new testimony is a reminder that the debate on export controls will continue even after that report arrives.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Huang and Teter testimony compared",
+          "url": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8"
+        }
+      ]
+    },
+    {
+      "title": "China’s export surge has a new number",
+      "narration": "On Monday we looked at China’s share of global manufacturing. Today there are fresh customs figures to put beside that long-run story. Reuters reports that exports rose thirty point two percent in November from a year earlier. That’s slower than October’s pace and still an unusually large annual increase. The goods trade surplus for the first eleven months was about one point one six trillion dollars. The full-year figure is on track to surpass last year’s record.\n\nStrong exports have helped support growth while Chinese consumers have been cautious and the property market has struggled. The Journal’s reporting describes the factory capacity behind that result, and the Economist has a parallel development. China’s Politburo is promising measures to lift domestic demand, support employment and address problems in real estate. The readout says something important about where Beijing sees weakness, even with all those shipments going out.\n\nReuters spoke with a manufacturer in southern China looking for customers overseas to get away from a price war at home. That’s the view from an individual business. Multiply that impulse across firms that already have the factory capacity to make more than they can sell profitably at home, and it helps explain why tariffs in one destination don’t simply put the production back in the bottle. The goods can look for other buyers, and the political pressure shifts to their governments.",
+      "sources": [
+        {
+          "label": "Reuters, via Investing.com · Chinese customs figures",
+          "url": "https://ca.investing.com/news/economy-news/chinas-trade-surplus-hits-record-116-trillion-as-ai-demand-powers-exports-5000685"
+        },
+        {
+          "label": "The Wall Street Journal · China’s manufacturing share",
+          "url": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c"
+        }
+      ]
+    },
+    {
+      "title": "An Indiana bank’s big bet on apartments",
+      "narration": "United Fidelity Bank, based in Evansville, Indiana, was closed by federal regulators late last month. Peter Grant’s Journal story looks at what was on its books. The bank had about five point nine billion dollars in assets, and rental-apartment debt made up eighty-nine percent of its loan book. An outside data firm also traced much of the real estate exposure it examined to companies tied to two Indiana apartment groups. One of those groups’ principals controlled the bank’s parent company, the data firm told the Journal.\n\nThe backdrop is a refinancing problem. A building owner who borrowed cheaply a few years ago may be coming up on a new loan at a much higher rate. If rents have stalled or the property’s value has fallen, the lender can ask the owner to bring more cash. The Mortgage Bankers Association estimated about seven hundred fifty-seven billion dollars in apartment loans were scheduled to come due from twenty twenty-six through twenty twenty-eight. Those maturities will be handled across a wide range of properties and lenders, with very different results.\n\nThe bank itself was an unusually concentrated case. The Journal cites Trepp data showing that, excluding United Fidelity, just over one percent of bank-held apartment loans were seriously delinquent or had stopped accruing interest at the end of September. That was up from a year earlier. For depositors of the failed bank, the F D I C says First-Citizens agreed to take over substantially all deposits. The Journal’s broader story is about who absorbs the loan losses as landlords and lenders work through refinancing, and how unusual it is for a single bank to have so much riding on one kind of borrower.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The apartment debt problem",
+          "url": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a"
+        },
+        {
+          "label": "FDIC · United Fidelity resolution",
+          "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523"
+        }
+      ]
+    },
+    {
+      "title": "Old oil tankers find new customers",
+      "narration": "The Journal tracked tankers once associated with the trade in sanctioned oil that have begun moving mainstream cargo through the Gulf. Since March, forty-one crude tankers fitting that description entered mainstream trading, according to S and P Global shipping data cited by the paper. The reporting connects the move to unusually high prices for carrying legitimate cargo through the Strait of Hormuz while the war with Iran has made the route riskier.\n\nOne striking number is how quickly reliance on those ships has grown. The Journal estimates tankers with a history of higher-risk oil trades carried roughly a fifth of crude exports from the Middle East Gulf in October, compared with eight percent in June. That is a meaningful slice of the ordinary trade being carried by ships that once would have been associated with a different pool of customers.\n\nWho’s willing to charter a vessel can change when the alternatives are scarce or expensive. The condition, oversight and reliability of older ships still matter to the firms choosing them. For oil producers and traders, there’s a practical pressure to get cargo to customers. The Journal found that the price of doing so has become high enough to change which vessels carry it.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Where the tankers are finding business",
+          "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3"
+        }
+      ]
+    },
+    {
+      "title": "Taybeh’s residents wonder whether they can stay",
+      "narration": "The Journal’s reporting from Taybeh gives a ground-level view of one dispute facing Israel’s next government. Taybeh is the last fully Christian town in the West Bank, according to the paper. Local residents and church leaders describe increasing violence and harassment from Israeli settlers. Last week a fire badly damaged the altar at an active church in town. Israel’s government condemned the attack. The Journal reports that suspects were detained and then released while the investigation continues.\n\nSandra and Roland Bashir told the Journal that they no longer let their children walk to school, even though the school is only about five minutes away. The paper describes attacks on Roland’s businesses that eventually drove him to give them up. A shopkeeper told the reporters that the loss of pilgrims has meant losing the people who used to come in and buy local goods. Church leaders fear the violence and the loss of income are pushing more families to leave.\n\nBenjamin Netanyahu condemned the attacks, and the government has taken steps to dismantle some illegal outposts. Critics say there still hasn’t been enough accountability. Gadi Eisenkot, who is trying to take office after a confidence vote, has promised a harder line on extremist settlers. For the residents who spoke to the Journal, the measure of any change is immediate. Can children walk to school and can families keep their businesses open?",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Reporting from Taybeh",
+          "url": "https://www.wsj.com/world/middle-east/the-west-banks-last-all-christian-town-fears-for-its-future-1315c7f8"
+        }
+      ]
+    },
+    {
+      "title": "Britain takes a step toward closer alignment with Europe",
+      "narration": "British lawmakers voted to advance a bill that would make it easier for ministers to bring certain European Union rules into British law. The Economist says Prime Minister Andy Burnham has agreed with European leaders to align food regulations, link carbon markets and develop a youth mobility arrangement. The Financial Times reports that the vote advances the legislation. Lawmakers still have to consider its wording.\n\nPart of the fight is about how Parliament oversees future changes. Ministers would be able to use secondary legislation for certain decisions, a route that can bring rules into effect without the full process used for a new law. Supporters see a way to keep rules in step with the European market as they change. Opponents see power shifting away from Parliament. A Conservative-led effort to block the bill failed at this stage.\n\nThink about food as the practical example. Two jurisdictions can agree today on a set of requirements. If either one changes the rules next year, exporters have to know whether they are facing one regime or two. This bill concerns how Britain would make that next decision. It is an effort to reduce some of the friction after Brexit, with a renewed argument about how the U.K. keeps control over the rules it follows.",
+      "sources": [
+        {
+          "label": "Financial Times · Parliament advances the European Partnership Bill",
+          "url": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d"
+        }
+      ]
+    },
+    {
+      "title": "Verizon’s fiber and wireless deals",
+      "narration": "Verizon has agreed to buy fiber provider Fidium for about six and a half billion dollars. The company says the deal would add about two and a half million locations to its broadband footprint, including about two million reached by fiber. Those numbers tell you where the network is available or can reach. The number of people already paying for service is a separate measure. The Journal lists states including Maine, New Hampshire, Vermont, Texas and California.\n\nVerizon also agreed to a one and a half billion dollar purchase of wireless spectrum licenses from Array Digital Infrastructure. One deal expands where it can offer a fixed connection. The other expands the network capacity it can use for wireless service. Verizon expects to close the Fidium purchase in early twenty twenty-eight. That is a long lead time for a company making present-day promises about the size of its network.\n\nThe company bought Frontier earlier this year. As its fiber footprint gets bigger, it can try to sell mobile and home internet together to more people. The next numbers to watch are what proportion of those new locations actually sign up and how the company fares in places where another provider is already competing for the household’s broadband business.",
+      "sources": [
+        {
+          "label": "Verizon · Fidium and spectrum acquisition announcement",
+          "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+        }
+      ]
+    },
+    {
+      "title": "The New York Times wants to buy Letterboxd",
+      "narration": "The Journal reports that the New York Times Company has agreed to pay three hundred thirty million dollars in cash for Letterboxd. That is the service where film fans log what they’ve seen, rate it, and build lists. The Journal puts it at thirty-five million monthly users. Times chief executive Meredith Kopit Levien says the service is already profitable on its own. The company expects the purchase to close next year.\n\nThe Times says the free tier will continue. The service is to stay based in New Zealand under its current leadership and operate as its own product. That matters to a community accustomed to keeping years of movie-watching history and lists there. It also fits alongside things the Times already bought, such as Wirecutter, The Athletic and Wordle. Each gives people a reason to use something the company owns throughout the week.\n\nLetterboxd is a place to watch a friend’s enthusiasm for an obscure movie turn into a recommendation. The company trying to buy it is placing a value on that habit. The test for the Times will be whether it can grow that audience while keeping the qualities that persuaded people to start those movie diaries in the first place.",
+      "sources": [
+        {
+          "label": "The New York Times Company, via the Financial Times · Letterboxd announcement",
+          "url": "https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=600-202612070800BIZWIRE_USPRX____20261207_BW043687-1"
+        }
+      ]
+    },
+    {
+      "title": "Lilly reports a head-to-head obesity drug trial",
+      "narration": "Eli Lilly says its experimental drug retatrutide produced more weight loss than its approved treatment Zepbound in a late-stage trial that compared them directly. After eighty weeks, participants in the combined trial population averaged a twenty-five point seven percent reduction with retatrutide and twenty point three percent with Zepbound under the company’s measure of efficacy. The trial included people with and without type two diabetes.\n\nThese are early results reported by the company. The full analysis and the regulatory review will matter, including how the drugs compare on side effects, who stayed on treatment and what happened to participants who stopped. Lilly says it plans to seek U.S. approval next year. It also separately announced a larger dividend and a stock buyback of up to thirty billion dollars, the Economist reports.\n\nTaken together, the announcements show how profitable Lilly expects its current business to be while it invests in the next product. For the trial, the important step was testing the experimental candidate directly against an approved treatment. The reported averages are an initial result of that comparison. Regulators will have more to weigh before doctors and patients have an additional option.",
+      "sources": [
+        {
+          "label": "Eli Lilly · Initial phase three trial results",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
+        }
+      ]
+    },
+    {
+      "title": "Jury convicts two former Guardians pitchers",
+      "narration": "A federal jury in Brooklyn convicted Emmanuel Clase and Luis Ortiz, both former Cleveland Guardians pitchers, in a sports-betting case. The Justice Department announced the verdict on Monday. The case concerned bets on individual pitches and whether the pitchers had deliberately influenced the outcomes to benefit people who wagered on them. A third defendant was convicted too. The court has yet to impose sentences.\n\nFor Major League Baseball, the case is about what has become possible when fans can bet on a tiny piece of a game as it happens. Neither a pennant race nor even the final score has to be affected for the gambling to corrupt a competition. Fans who never place a bet have a reason to care because they’re still watching every pitch as part of a game they expect to be genuine.\n\nThe convictions land during baseball’s offseason lockout, when much of the focus is on negotiations over payroll and league revenue. This is a different issue confronting the sport. How closely can a league and its betting partners monitor what happens around the smallest wagering markets, and what limits will they be willing to put on them?",
+      "sources": [
+        {
+          "label": "U.S. Department of Justice · The verdict in the Cleveland pitchers case",
+          "url": "https://www.justice.gov/usao-edny/pr/two-cleveland-guardians-baseball-players-and-third-individual-convicted-sports-betting"
+        }
+      ]
+    },
+    {
+      "title": "The A-hed: Who’s Who is looking for a buyer",
+      "narration": "James Hookway’s front-page Journal story asks who will look after Britain’s Who’s Who. Bloomsbury has put the directory up for sale. The next edition, due December fourteenth, is the hundred seventy-ninth. When Winston Churchill was wartime prime minister, the Journal says, he intervened to make sure there was enough paper to print it. It’s the kind of publishing problem that once reached the top of the government.\n\nThe modern volume runs to more than twenty-seven hundred pages. One entry describes a man named Jeffrey Preston Bezos as an internet retailer. Prime Minister Andy Burnham’s entry lists rugby, football and cricket among his recreations. There’s something pleasing about a directory that gives you the formal style of a prime minister’s name and then tells you what he does of an afternoon.\n\nResearchers value the consistency of all those entries. Some of Britain’s elite have suggested that a digital edition and a print volume every decade might suffice. The Journal also found a small edition from nineteen twenty-two, only a couple of inches tall, made for discreet consultations among people liable to care who was in it. It came with its own social difficulty. You needed a magnifying glass to read the thing discreetly.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Britain’s Who’s Who is up for sale",
+          "url": "https://www.wsj.com/world/uk/brits-confront-a-future-without-their-beloved-guide-to-societys-elite-3d1853cc"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s Tuesday’s W E Pod. The episode notes include the articles and the research Greg Ip flagged on school skills and earnings. Thanks for listening."
+}
