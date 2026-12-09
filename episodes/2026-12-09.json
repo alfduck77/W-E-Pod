@@ -1,0 +1,208 @@
+{
+  "title": "December 9, 2026 — Ocasio-Cortez picks the Senate, the Fed’s rate decision, and the AI stock sell-off",
+  "summary": "Eighteen stories from the full Wall Street Journal, the 10-Point, The Economist’s briefings, The New York Times’s Morning newsletter and additional reporting. We lead with Ocasio-Cortez’s Senate bid, the Fed’s December meeting, and what the broad indexes hide about the AI stock sell-off. Also on the rundown are the 401(k) investment rule, new cloud regulation, the math behind baseball’s proposed salary cap, and the Journal’s Midwest A-hed.",
+  "intro": "Good morning. It’s Wednesday, December ninth, twenty twenty-six. This is W E Pod. Alexandria Ocasio-Cortez has picked the Senate, and a whole wing of her party has to think again about the race for the White House. The Federal Reserve is about to make its last rate decision of the year. We’ll look at what’s changed in the inflation data, why the stock indexes can make the AI sell-off look gentler than it is, and which baseball teams would actually have to spend more under a salary cap.",
+  "stories": [
+    {
+      "title": "A O C chooses the Senate",
+      "narration": "Alexandria Ocasio-Cortez says she’ll run for Chuck Schumer’s New York Senate seat in twenty twenty-eight. She’s passing on the presidential race that year. Just two days after Schumer disclosed that he wouldn’t run again, a seat he has held since nineteen ninety-nine has become the focus of a campaign by one of the best-known Democrats in the country.\n\nThe New York Times has a useful detail about how her career got here. Ocasio-Cortez arrived in Congress after knocking out a longtime incumbent in a primary in twenty eighteen. At first, she talked about how much an insurgent lawmaker could get done even in a single term. Times reporter Annie Karni describes how she came to see the value of staying in Congress, putting in committee work and helping elect other people who shared her priorities. The Senate campaign would give her a chance to turn that approach into statewide power. She still has a primary to win. Schumer also has two years left in the chamber.\n\nHer decision is a more immediate problem for progressives looking for a presidential candidate. Bernie Sanders and Elizabeth Warren have both said they won’t run. The Times singles out Michigan Senator-elect Abdul El-Sayed as someone some progressives see as a rising figure. He says he isn’t running. California Congressman Ro Khanna has been active nationally and may have ambitions of his own. Parts of the left are less comfortable with his ties to the technology industry. Those differences matter as candidates try to claim a movement’s backing.\n\nThe choice in New York gives Ocasio-Cortez a clear race with a defined electorate. In the presidential field, it leaves progressives with a strategic decision. They can look for a new candidate to put at the front of the movement, or use that energy to push the candidates who are already preparing for a run to commit to their priorities. The Times argues the second course may be where the leverage is.",
+      "sources": [
+        {
+          "label": "Associated Press · Ocasio-Cortez’s Senate announcement",
+          "url": "https://apnews.com/article/0f3eb6e13ac03d44ccf60da3d29a751c"
+        },
+        {
+          "label": "The New York Times · The Morning newsletter",
+          "url": "https://www.nytimes.com/newsletters/morning-briefing"
+        }
+      ]
+    },
+    {
+      "title": "The Fed’s decision and the pressure on Warsh",
+      "narration": "The Federal Reserve is due to announce its final rate decision of the year this afternoon. As of this morning, a quarter-point increase was widely expected. The bigger story in Nick Timiraos’s Journal reporting is the change in officials’ view of how much more they may have to do. Core inflation in the Fed’s preferred price measure ran at an annualized three point six percent over the three months through October. Over the full twelve months it was three point three percent. The shorter window has lately been running hotter.\n\nTariffs and an energy shock pushed costs up. Fed officials had expected those effects to fade. Timiraos reports that they’re now watching whether companies that absorbed some of those costs are passing them through, and whether demand is strong enough to let them keep doing it. That concern helps explain why a weaker hiring report has not caused expectations for this meeting to change dramatically. The central bank can see some cooling in labor and still see too much pressure on prices.\n\nPresident Trump, meanwhile, sent a message directly to Fed governors asking for lower rates. The Journal and The Economist report that he argued there was no inflation. The Fed’s target is two percent, and the recent readings give officials a very different starting point. The timing of the email also underlines the political pressure Kevin Warsh is under as investors look for hints about January.\n\nYesterday we covered Greg Ip’s argument that a sustained market sell-off could matter for rates if it changed investment and spending. Today comes a chance to see what Warsh actually says, with a new set of policymakers’ rate projections to compare against the outlook they published earlier. Those projections reveal where individual officials think rates may be appropriate. A January increase could look much more plausible even if they give no firm commitment to one.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The Fed’s rate outlook",
+          "url": "https://www.wsj.com/economy/central-banking/the-fed-is-set-to-raise-rates-the-bigger-question-is-by-how-much-more-0d2aefc9"
+        },
+        {
+          "label": "The Wall Street Journal · Trump’s email to the Fed board",
+          "url": "https://www.wsj.com/economy/central-banking/trump-presses-fed-to-lower-rates-in-email-to-board-062cecb1"
+        },
+        {
+          "label": "Federal Reserve · December calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      ]
+    },
+    {
+      "title": "What the broad averages are hiding about AI stocks",
+      "narration": "The Journal’s front-page market story has a contrast that gets lost in a quick check of the S and P five hundred. Chip stocks gained nearly six trillion dollars in market value between the beginning of the year and their June peak, according to Dow Jones Market Data. Most of that rally has since disappeared. Yet people can look at parts of the market, including shares in consumer staples and health care, and see relative strength.\n\nJack Pitcher and Hannah Erin Lang found that over about three months, the equal-weighted version of the S and P five hundred was up one point three percent while the standard version was down five point three percent. The first gives companies equal influence. The familiar index gives the biggest companies more weight. The difference is a clue to how much of the selling has been concentrated in the companies that led the rally. It also helps explain why a single broad index doesn’t tell you how the typical stock is doing.\n\nThe paper describes a striking episode from the summer. An artificial intelligence-focused hedge fund sold much of its public stock portfolio to Citadel at a discount after hot stocks fell. The wave of selling later ran into another problem. Rising rates made investors ask harder questions about how companies undertaking expensive artificial intelligence projects would continue paying for them.\n\nThe credit-market chart is worth noting. It compares the borrowing premium on debt from CoreWeave with the broader high-yield bond market. Widening gaps suggest lenders are making distinctions among these borrowers, too. The stock-market story is about rotation and changing expectations. The debt-market story asks how much it costs to keep building if some of those expectations prove too optimistic. Those are two ways to see the same change in appetite for the most expensive parts of the boom.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, via Apple News · How the AI sell-off is affecting the market",
+          "url": "https://apple.news/AIclMt2woR9efCY2Qp4Hzfw"
+        }
+      ]
+    },
+    {
+      "title": "Federal prosecutors file new charges in the chip case",
+      "narration": "The Justice Department has charged Shuwei Shao, who goes by Sam, in a case involving computer servers containing advanced Nvidia chips. Prosecutors allege that he conspired with others to divert restricted technology to China. The Journal and The Economist identify him as an executive working on behalf of Megaspeed, a Singaporean data-center company with ties to a former executive at the center of the controversy over Nvidia’s chief.\n\nHere’s the change since yesterday’s coverage. Yesterday we described a difference in congressional testimony over who had ultimate responsibility for Nvidia’s compliance with export rules. This is a criminal charge against a particular defendant. The amended indictment names Shao along with two other men who were already part of the case, according to the Justice Department. The allegations remain to be proved. Nvidia chief executive Jensen Huang is outside the group charged in this indictment.\n\nNvidia separately faces a deadline today to file its quarterly report. Its late-filing notice described problems in the company’s internal controls. It also said the company’s historical numbers were still reliable. The Journal’s Jonathan Weil has a column on the role that puts its auditor in. There’s been no public indication from PricewaterhouseCoopers that it plans to leave the account or withdraw its earlier financial audits. Weil’s point is that the auditor’s judgments can carry real weight after a dispute over oversight inside the company. That is distinct from the prosecutor’s case over particular shipments.",
+      "sources": [
+        {
+          "label": "Justice Department · The superseding indictment",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        },
+        {
+          "label": "The Wall Street Journal · Nvidia’s delayed filing",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+        }
+      ]
+    },
+    {
+      "title": "Washington’s spending deadline comes down to competing bills",
+      "narration": "House Speaker Mike Johnson says the House is due to vote today on a bill to continue most government funding through March nineteenth. The Friday midnight deadline remains in place. Johnson is selling the House proposal as a clean extension that removes the immediate pressure. Senators are trying to put together a broader package with agriculture, health care and national-security measures in the mix, Reuters reports.\n\nThat is a new stage in the fight we covered Tuesday. A vote gives House Republicans a way to press the Senate to accept their timeline, provided the bill can pass the House. In the Senate, Democrats are pushing for terms governing spending on the Iran war, among other disputes. The deadline creates an incentive to put certain disagreements aside. It also gives lawmakers an incentive to attach measures they might struggle to pass on their own.\n\nThere’s a separate disagreement over the annual defense authorization. The Economist reports that House and Senate Republicans released different versions Tuesday, both with a defense figure of about one point one five trillion dollars. Both dropped language to formally rename the Defense Department. The House version includes aviation-safety legislation the Pentagon has resisted. Those drafts set policy and authorize programs. They don’t accomplish the work of extending government funding after Friday. Keeping those two bills straight makes this week’s headlines a lot easier to follow.",
+      "sources": [
+        {
+          "label": "Reuters · The proposed House stopgap",
+          "url": "https://www.reuters.com/legal/government/us-house-tees-up-wednesday-vote-extend-government-funding-avert-shutdown-2026-12-08/"
+        }
+      ]
+    },
+    {
+      "title": "The Supreme Court takes up deportation to third countries",
+      "narration": "The Supreme Court is scheduled to hear arguments today over the administration’s policy of sending people to countries other than the ones named in their removal orders. The docket identifies questions about the government’s guidance, the authority of the lower court and what process people are entitled to before removal. That gives the justices more than one way to decide the case.\n\nAt issue is how much notice someone should get and whether they should have a meaningful chance to say that a new destination exposes them to persecution or torture. The administration argues that the lower courts shouldn’t be able to hear this challenge in the first place, and says that people facing removal sometimes make claims without merit to delay it. Opponents say the speed of the process can leave an individual without a realistic chance to tell the government why a particular destination is unsafe.\n\nThe Economist cites a monitoring group that counted around twenty-nine thousand deportations to thirty-one third countries since January of last year. That is the group’s count, and gives a sense of the scale at which the policy is being used. The Supreme Court has allowed removals to continue while the litigation proceeds. The argument today is one step toward a final decision. If the justices take the jurisdiction route, they could resolve who may bring this kind of challenge without fully deciding what the government must do to protect people in individual cases.",
+      "sources": [
+        {
+          "label": "U.S. Supreme Court · Third-country removal case and questions presented",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html"
+        }
+      ]
+    },
+    {
+      "title": "Brussels puts two cloud giants under new rules",
+      "narration": "The European Commission says Amazon Web Services and Microsoft Azure will be the first cloud services designated as gatekeepers under the Digital Markets Act. They have six months to comply. This is about the infrastructure companies rely on to run websites, store information and deliver services. It’s an expansion of a law that many people first encountered through disputes over phones, app stores and search.\n\nThe Commission pointed to the size and breadth of the cloud platforms, along with technical features that can make changing providers difficult. It says the rules give business customers more control over their data. The obligations also address how a provider uses information gathered through the cloud business in ways that can help the provider’s other services. That matters to a company that could be buying computing power from one of its competitors.\n\nAmazon plans to contest the decision. Microsoft has argued that leaving Google’s fast-growing service out could distort competition. Those are different objections to the same attempt to give customers more leverage over a supplier that can be very hard to replace. The next six months are when it should become clearer what the Commission expects the platforms to change and how useful those changes may be to a business weighing a move.",
+      "sources": [
+        {
+          "label": "European Commission · The cloud gatekeeper decisions",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2704/IP_26_2704_EN.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Samsung buys into the business of cooling servers",
+      "narration": "Samsung has agreed to buy the American cooling equipment maker Modexus Solutions for about fourteen and a half billion dollars. It says the boards of both companies approved the agreement. The Economist says the price represents an unusually large premium to the stock’s closing price on Friday. The deal still requires approvals and is expected next year if it goes through.\n\nSamsung is best known to many of us for chips and consumer electronics. It’s putting a sizeable amount of money into another physical piece of the artificial intelligence business. Power-hungry equipment gives off a lot of heat, and the facilities being built for it need to get rid of that heat reliably. Some of the engineering is at the server, some at the building level. Samsung says the deal would complement its existing cooling business and leave Modexus operating as a standalone subsidiary.\n\nThe scale of it tells you what a large manufacturer thinks that demand may be worth. When we say that chipmakers are exposed to the artificial intelligence spending cycle, the impact runs well past the companies selling processors. This is a bet on the cooling systems someone will need after the servers are in the building. It also makes Samsung more dependent on customers proceeding with the expensive facilities that have been giving stock and bond investors pause.",
+      "sources": [
+        {
+          "label": "Samsung · Proposed Modexus acquisition",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+        }
+      ]
+    },
+    {
+      "title": "A retirement rule opens the door to private assets",
+      "narration": "The Labor Department has finalized a rule that could make it easier for some employers to add private-market investments to four-oh-one-kay plans. The Journal calls it a victory for firms trying to sell private equity and private credit products to retirement savers. The department says the regulation offers a legal safe harbor to plan managers who follow the investment-selection process set out in the rule. Employers still have to decide what to offer.\n\nWhat makes the change significant is where the investments could show up. A worker might encounter some private assets within a diversified fund, including one designed around an expected retirement date. A plan manager would have to weigh things like how the asset is valued, what it costs and what happens when savers need to move money or take withdrawals. Private holdings can trade less often and have higher fees than investments in publicly listed stocks and bonds. Industry advocates argue they add another source of potential returns.\n\nThe Journal also points out why this may take time. A new process for evaluating investments won’t make every employer eager to change a lineup. Employers have long worried about lawsuits if participants argue that investments were too expensive or inappropriate. It will take actual plan decisions to see how much that caution eases. The rule changes the options being discussed in plan committees. A saver’s account changes only when the people running the plan choose an investment and make it available.",
+      "sources": [
+        {
+          "label": "Department of Labor · Final investment selection rule",
+          "url": "https://www.dol.gov/index.php/newsroom/releases/ebsa/ebsa20261208"
+        }
+      ]
+    },
+    {
+      "title": "A German state elects its first Af D premier",
+      "narration": "Lawmakers in Saxony-Anhalt elected Ulrich Siegmund as state premier. He is from the Alternative for Germany, the far-right party known as the Af D. He fell a vote short in the first round, according to The Economist. In the second he got forty-four votes in an eighty-three-seat chamber. That means some lawmakers outside his party backed him in a secret ballot, breaking a barrier other parties have long worked to maintain.\n\nThis is a state government in eastern Germany. The national government in Berlin remains in office. The importance is that a party with support across the country now has a chief executive in a state where it can set an agenda on matters such as schools and policing. Other German parties have tried to keep it out of executive power even as its vote has grown. What they decide to do next, inside and outside that state, is the bigger test of whether that approach can hold elsewhere.\n\nThe Times describes alarm in Germany and across Europe in part because of the country’s long effort to keep far-right parties away from governing power after the Second World War. The next tests are concrete. Siegmund has to decide whom to put in his government and what to do first. And a party that has spent years accusing established politicians of failing to deliver will now be judged on the decisions it actually makes in office.",
+      "sources": [
+        {
+          "label": "Associated Press · Ulrich Siegmund’s election in Saxony-Anhalt",
+          "url": "https://apnews.com/article/8b89b7b96ff3a977cca0a861153a5e07"
+        }
+      ]
+    },
+    {
+      "title": "The access question behind two lobbying firms",
+      "narration": "The Journal followed a fragrance industry trade group that got two White House meetings with then-chief of staff Susie Wiles over a span of a few months. The group had hired Rubin Turnbull and Associates to lobby the government. Wiles’s daughter Caroline works for the firm. A second lobbying firm that has picked up clients during the administration employs another of her daughters.\n\nDana Mattioli and Annie Linskey report that the daughters weren’t registered lobbyists. Current and former officials told the reporters that they recognized the family connection when the firms sought meetings and sometimes felt pressure to agree to them. The fragrance group received favorable movement on an initial environmental assessment after it hired the firm. A firm spokesperson said the group had already worked on the issue for years and credited the firm with getting it over the line. The story shows what access looked like in that case. It does not establish that the relationship produced the agency’s assessment.\n\nWiles told the Journal that her daughters didn’t lobby her, that she consulted White House lawyers about avoiding conflicts, and that she didn’t give either firm preferential treatment. That response belongs alongside what the officials told the paper. The question the reporting raises is how much a family connection can matter in a system where the first thing a business may want from a lobbyist is simply for someone in power to return a call.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The Wiles family and lobbying firms",
+          "url": "https://www.wsj.com/politics/policy/susie-wiles-daughters-lobbyists-0c4b2953"
+        }
+      ]
+    },
+    {
+      "title": "Two Democrats, two tax plans for New York",
+      "narration": "New York City Mayor Zohran Mamdani unveiled a proposal he says could raise eight billion dollars a year from wealthy residents and large businesses. He wants the money to help pay for priorities that include child care, housing and free bus service. He set out the plan at a rally in Brooklyn. The announcement moves the debate from a general promise to tax the rich to a set of proposals state lawmakers can argue over.\n\nGovernor Kathy Hochul has a plan of her own to raise about three billion dollars a year for child care. The Associated Press reports that her approach would reduce a tax credit for certain high earners and raise an upper-tier corporate tax rate. She has argued that a broader increase could push some businesses and high earners away. The narrower plan is a useful measure of where the governor thinks agreement is possible. It also puts the mayor in the position of saying which of his priorities he’d still fund if Albany agrees to raise less than he asked for.\n\nWhat happens in the state capital is decisive because the mayor can’t put those changes into effect on his own. The Legislature and governor have to agree. That makes the two revenue estimates starting positions. And child care is where the plans overlap most clearly, which may make it the place where negotiations produce something first.",
+      "sources": [
+        {
+          "label": "Associated Press · Mamdani’s proposal and Hochul’s approach",
+          "url": "https://apnews.com/article/db1b5437d4c96fcaeb969c8aa0bd1b4a"
+        }
+      ]
+    },
+    {
+      "title": "Saudi Arabia assesses the damage from a strike in Riyadh",
+      "narration": "Saudi authorities said thirteen people were injured after Yemen’s Houthi rebels struck the Kingdom Tower in Riyadh. The Associated Press reports that the high-rise suffered substantial damage. It’s a prominent building in the capital, and the strike is part of a series of attacks that have made civilian life in the city more uncertain. The Houthis are aligned with Iran, and Saudi Arabia has supported their opponents in Yemen’s war.\n\nThis is distinct from the disruption inside Iran itself. The Times also reports that Iran unexpectedly announced a nationwide holiday, saying the move was intended to help fight flu and conserve energy. That has become another visible sign of strain in a country whose energy system and economy are under pressure. These are two developments with different immediate effects. In Riyadh, people were injured and a major building was damaged. In Iran, shutting offices and other parts of daily life gives the government a short-term way to ease demand.\n\nFor governments outside the region, one concern is that events affecting energy production and shipping can move quickly into everyday life in both countries. For the people behind the headlines, the questions are closer to home. In Riyadh they’re about safety in buildings people use every day. In Iran the holiday raises the question of how long residents and businesses will have to contend with interruptions.",
+      "sources": [
+        {
+          "label": "Associated Press · The Saudi tower strike",
+          "url": "https://apnews.com/article/f0f67d90b31e6e844d23e8f4b19c3663"
+        },
+        {
+          "label": "Hürriyet Daily News · Iran’s nationwide holiday",
+          "url": "https://www.hurriyetdailynews.com/iran-announces-1-day-nationwide-shutdown-amid-deepening-energy-crisis-230316"
+        }
+      ]
+    },
+    {
+      "title": "China’s consumers are still holding back",
+      "narration": "China has reported a new inflation figure a day after we discussed its enormous goods trade surplus. Consumer prices rose six tenths of a percent in November from a year earlier, Reuters reports. That was down from seven tenths in October. Producer-price inflation also cooled. Lower oil prices played a part, but the small rise in consumer prices points to continuing weakness in what people are prepared to spend.\n\nThe Economist notes that the latest Politburo readout contained promises to support domestic demand without announcing a large new stimulus. Officials appear more confident in their ability to hit the growth goal this year than they are about bringing inflation up to their desired level. The distinction matters in an economy that has kept factories very busy even as the property downturn has made households more cautious.\n\nThis is the other side of yesterday’s export number. The figures measure different things. Exports tell us about sales abroad, and inflation tells us something about prices at home. Both can be true together in an economy where manufacturers find strong demand in other countries while consumers at home remain reluctant to buy. The next question is how much of the coming year’s policy is aimed at changing that balance instead of giving exporters another reason to add capacity.",
+      "sources": [
+        {
+          "label": "Reuters, via Investing.com · China’s November price reports",
+          "url": "https://www.investing.com/news/economic-indicators/chinas-producer-price-inflation-eases-in-november-5075197"
+        }
+      ]
+    },
+    {
+      "title": "AutoZone gets a lift from do-it-yourself customers",
+      "narration": "AutoZone reported a seven point two percent increase in first-quarter sales. The Journal says the do-it-yourself business improved as the company recorded more transactions. Sales at domestic stores open at least a year rose three point five percent. International same-store sales rose seven point eight percent. The company is also opening more stores, which helps explain why its overall sales can grow faster than sales at established U.S. stores.\n\nProfit rose to about six hundred sixteen million dollars. The Journal reports that the quarter came in above the analyst consensus on both sales and earnings. This is a different business from the automakers we covered yesterday. AutoZone makes money supplying parts to people who are maintaining vehicles and to shops working on those vehicles. Those customers can keep buying even when they hesitate to commit to a new car.\n\nAt the same time, a single earnings report has limits as a window on households. International growth and new locations both help the company. The story worth following for American consumers is whether the higher number of transactions for people doing repairs themselves continues. That would tell us something about what people are willing to do to keep the cars they already have on the road.",
+      "sources": [
+        {
+          "label": "AutoZone, via SEC · Fiscal first-quarter results",
+          "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/exh_991.htm"
+        }
+      ]
+    },
+    {
+      "title": "A homebuilder sees weaker demand despite higher revenue",
+      "narration": "Toll Brothers reported about three point six billion dollars in revenue for its fiscal fourth quarter, up six percent. Profit fell. The company delivered almost the same number of homes as a year earlier, and the value of new contracts and its backlog declined. Chief executive Karl Mistry said demand weakened materially during the quarter, citing factors including climbing mortgage rates and economic uncertainty.\n\nRevenue is a measure of sales the company recorded. A backlog is a measure of business ahead. A home can be delivered and generate revenue long after a buyer initially signs. So a builder can post higher revenue from work already in progress at the same time that new customers are showing less interest. In this case, the report contains both facts.\n\nToll Brothers primarily sells luxury homes, so this is one piece of the housing market. Its guidance suggests an average delivered price around a million dollars. That makes the financing environment relevant even in a part of the market serving relatively affluent customers. The industry is also due to get national existing-home sales data today. Toll’s results give us an early report from one builder on what happens when higher rates meet customers who can afford to wait for something they like.",
+      "sources": [
+        {
+          "label": "Toll Brothers · Fiscal fourth-quarter results",
+          "url": "https://investors.tollbrothers.com/~/media/Files/T/toll-brothers-ir-v2/documents/press-release/2026/tol-q4-2026-earnings.pdf"
+        }
+      ]
+    },
+    {
+      "title": "What baseball’s salary cap would mean in dollars",
+      "narration": "The Journal has put numbers on one of the biggest fights in baseball’s lockout. The owners’ latest proposal would set a payroll ceiling of about two hundred fifty-eight million dollars and a floor of about a hundred eighty million, starting with the twenty twenty-eight season. The paper applied those figures to the thirty clubs’ twenty twenty-six rosters to see who would have to move.\n\nUnder that comparison, eight clubs would have to cut spending by about five hundred twenty-eight million dollars combined. Twelve would have to spend about six hundred thirty-six million more. The Dodgers, Mets and Yankees are among the teams on the cutting side. The Marlins illustrate the other end. Their payroll would have more than doubled to reach the proposed floor.\n\nThe owners say the cap and floor together would make competition fairer when some clubs are taking in much more revenue than others. The players’ union says the cap is a way of protecting owners’ profits and limiting what players can earn. The numbers show why the floor is a significant part of the debate too. A low-spending club would need a credible way to finance a bigger payroll. A team at the top would have to make choices about which expensive free agents and existing contracts it could fit. The Journal’s chart is a snapshot, not a prediction for any individual roster two years from now.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The proposed MLB salary cap, in charts",
+          "url": "https://www.wsj.com/sports/baseball/mlb-lockout-salary-cap-891d6e57"
+        }
+      ]
+    },
+    {
+      "title": "The A-hed: the Midwest has a word about American history",
+      "narration": "Pamela Paul went to a gathering of historians and Midwestern boosters in Sioux Falls. As the country marked two hundred fifty years, they wanted their region to get more credit for the things that mattered along the way. The conference was called Turning Two Hundred Fifty: The View from the Midwest. The Journal’s shorthand for the intervention is familiar to anyone who’s tried to squeeze past a shopping cart around here. Ope. Hang on a sec.\n\nThe story opens in seventeen ninety-one. George Washington gets furious news that Indigenous forces routed American troops in the Ohio Territory. Historian Mary Stockwell told the conference that what Washington feared was the loss of the region, a prospect she believes he saw as existential for the new country. Other historians brought their own examples. One argued that restrictions on settlement in the interior helped drive the break with Britain, alongside the tax disputes people remember from school.\n\nThere was a quietly funny tension in a room full of people asking the rest of the country to notice the region known for its modesty. You could almost hear the opening to the argument before anybody took the microphone. We hate to interrupt the Boston Tea Party, but since you brought up the founding of the country, there are a couple of things we ought to mention.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The Midwest and America’s 250th",
+          "url": "https://www.wsj.com/arts-culture/history/midwest-civil-war-us-history-7bcda8a8"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s Wednesday’s W E Pod. The episode notes have links to the full stories and the documents behind them. Thanks for listening."
+}
