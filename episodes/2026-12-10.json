@@ -23,15 +23,11 @@
     },
     {
       "title": "Home sales hit their lowest point since 2010",
-      "narration": "The housing market is giving the Fed’s rate decision a very tangible setting. Existing-home sales fell six point two percent in November, to a seasonally adjusted annual rate of three point four nine million. That is the slowest pace since twenty ten, and the second-lowest since the early nineteen-nineties. Economists had expected a smaller decline.\n\nThe National Association of Realtors said sales were down about three percent from a year earlier. The median existing-home price was roughly four hundred nine thousand dollars, just below its level a year before. The problem for buyers is not simply the listing price. Mortgage rates surged through the fall as the Iran war and inflation pushed up market borrowing costs. By mid-October, the average rate on a thirty-year mortgage had reached seven point four percent, its highest level in about three years.\n\nThat rise narrows the number of households that can qualify, and leaves many current owners reluctant to sell because they would trade a much lower mortgage rate for a more expensive one. The result is a market with little movement. Ip noted that the Fed’s rate increases have come as the U.S. housing market is already frozen. This is one place where a rate that is supposed to cool inflation also makes a major household purchase harder to finance.\n\nThe Fed cannot set mortgage rates directly. Long-term borrowing costs also respond to bond markets and expectations about future inflation. Still, Wednesday’s signal of more hikes could make it harder for buyers and sellers to expect relief soon. The agents quoted by the Journal describe households waiting on the sidelines, while sellers decide to stay put. A low number of transactions can keep the market from becoming more affordable, even as activity declines.",
+      "narration": "The housing market is giving the Fed’s rate decision a very tangible setting. Existing-home sales fell six point two percent in November, to a seasonally adjusted annual rate of three point four nine million. That was the lowest since July twenty ten. Sales were down nearly fifteen percent from a year earlier, according to the National Association of Realtors.\n\nThe median price was four hundred nine thousand four hundred dollars, down one tenth of one percent from November last year. The number of homes for sale was about one point five million, equal to five point two months of supply. That inventory is up from a year ago, but still limited by historical standards. The NAR affordability index was one hundred four point three, below its long-run average of one hundred twenty-six.\n\nMortgage costs help explain why the market has stalled. Freddie Mac data put the average thirty-year fixed mortgage rate at seven point two percent in November, compared with six point two four percent a year earlier. The jump makes a typical monthly payment more expensive and discourages owners with older, lower-rate mortgages from listing their homes. The closings counted in November largely reflect contracts signed in October, when rates were near their fall peak.\n\nThe Fed cannot set mortgage rates directly. Long-term borrowing costs also respond to bond markets and expectations about future inflation. Wednesday’s signal of more short-term rate hikes could make it harder for buyers and sellers to expect relief soon. The Journal describes households waiting on the sidelines, while sellers decide to stay put. The combination means fewer transactions and strained affordability, even though the typical home price is no longer rising.",
       "sources": [
         {
-          "label": "The Wall Street Journal · Existing-home sales sink in November",
-          "url": "https://www.wsj.com/economy/housing/existing-home-sales-november-2026"
-        },
-        {
-          "label": "National Association of Realtors · Existing-home sales",
-          "url": "https://www.nar.realtor/newsroom/existing-home-sales-declined-6-2-in-november"
+          "label": "National Association of Realtors · November existing-home sales",
+          "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
         }
       ]
     },
@@ -62,10 +58,6 @@
         {
           "label": "The Economist · A research-fraud scandal rattles economics",
           "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics"
-        },
-        {
-          "label": "American Economic Review · Retraction notice",
-          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20181068"
         }
       ]
     },
@@ -76,10 +68,6 @@
         {
           "label": "The New York Times · The Morning: Teens in limbo",
           "url": "https://www.nytimes.com/newsletters/morning-briefing"
-        },
-        {
-          "label": "The New York Times · Amy Harmon’s reporting on transgender teens",
-          "url": "https://www.nytimes.com/2026/12/10/us/transgender-teens-medical-care.html"
         }
       ]
     },
@@ -88,11 +76,11 @@
       "narration": "Federal prosecutors have charged Shuwei “Sam” Shao in an alleged effort to divert advanced Nvidia chips to China. The indictment says Shao, working for Singapore-based data-center company Megaspeed, conspired with others to obtain restricted chips and send them to China. The case is part of a broader U.S. effort to enforce export controls on powerful processors.\n\nThe allegations are not proof of guilt. The Economist says the charges are the first chip-smuggling case to emerge since an affair became public between Nvidia chief Jensen Huang and Alice Huang, a former Megaspeed executive whom authorities allege was an intelligence asset. The Justice Department is investigating. In its latest filing, Nvidia said “additional matters may come to light” as it reviews its own business and controls.\n\nThe company’s financial disclosures have their own wrinkle. Nvidia’s quarterly filing arrived almost a week late after the company said it had found a material weakness in internal controls. It said the delay did not mean its historic financial results were unreliable. The company also disclosed that Jensen Huang’s annual salary is now one dollar, with no cash incentive or new stock awards planned through fiscal twenty twenty-eight. He gave up roughly one hundred eighty-nine million dollars in awards when he briefly stepped aside.\n\nToday Huang is expected to appear before the House Intelligence Committee for a closed-door briefing, his third congressional appearance in two weeks. That should not be confused with the criminal case. Lawmakers are examining national-security issues; prosecutors have named particular defendants and alleged transactions. The bigger questions for investors are whether Nvidia can tighten oversight, sustain its sales to data-center customers and preserve confidence in its controls while scrutiny grows.",
       "sources": [
         {
-          "label": "The Economist · America’s allegations against Megaspeed",
-          "url": "https://www.economist.com/the-world-in-brief/2026/12/09/americas-allegations-against-megaspeed"
+          "label": "U.S. Department of Justice · Superseding indictment in Megaspeed case",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
         },
         {
-          "label": "The Wall Street Journal · Nvidia delays quarterly report over internal controls",
+          "label": "The Wall Street Journal · Nvidia’s delayed quarterly filing",
           "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
         },
         {
@@ -120,10 +108,6 @@
           "url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/"
         },
         {
-          "label": "The Economist · The US in Brief: The mega-bill mega-flop",
-          "url": "https://www.economist.com/united-states/2026/12/10/the-mega-bill-mega-flop"
-        },
-        {
           "label": "Congressional Research Service · Continuing resolution through December 11",
           "url": "https://www.congress.gov/crs-product/R49353"
         }
@@ -136,10 +120,6 @@
         {
           "label": "Reuters · FBI director traveled to Moscow and met Russian officials",
           "url": "https://www.reuters.com/world/us-fbi-director-patel-traveled-moscow-met-russian-officials-axios-reports-2026-12-09/"
-        },
-        {
-          "label": "The Wall Street Journal · FBI director’s trip to Moscow",
-          "url": "https://www.wsj.com/politics/national-security/fbi-director-kash-patel-moscow-trip-2026"
         }
       ]
     },
@@ -200,12 +180,12 @@
       "narration": "Broadcom expects to report thirty-eight point seven billion dollars in sales for the quarter ending January thirty-first, above analysts’ expectations. It forecasts twenty-six billion dollars from AI chips. Its shares have still fallen by more than a third from their June peak as investors question whether spending on AI infrastructure can keep growing at its current pace.\n\nBroadcom competes with Nvidia in a different way from a direct, one-for-one contest. It helps big customers develop specialized chips for their own needs, including Google’s tensor processing units. Google rents and sells those processors to other AI companies, including Anthropic. That business can grow even if some customers want alternatives to Nvidia’s widely used graphics processors.\n\nThe company’s outlook shows why the market is having trouble separating a slowdown in enthusiasm from a slowdown in actual sales. Broadcom’s forecasts suggest that demand remains large. At the same time, investor worries about the durability of the AI boom have pushed down shares across the industry, including Broadcom’s. Nvidia is also facing scrutiny around its sales controls and U.S. export restrictions.\n\nA strong quarter would support the case that AI spending is still producing revenue for semiconductor suppliers. It would not settle the larger question of whether the businesses buying chips can earn enough from their AI products to justify the investment. Investors are increasingly asking that question of both chipmakers and the cloud companies building out data centers.",
       "sources": [
         {
-          "label": "The Economist · Business in Brief: The dot-plot polka",
-          "url": "https://www.economist.com/business/2026/12/10/the-dot-plot-polka"
+          "label": "Reuters · Broadcom raises AI revenue forecast",
+          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
         },
         {
-          "label": "Broadcom · Investor relations",
-          "url": "https://investors.broadcom.com/"
+          "label": "Broadcom · Fourth-quarter results and fiscal 2027 outlook",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
         }
       ]
     },
@@ -228,16 +208,12 @@
       "narration": "Ulrich Siegmund of the Alternative for Germany party won election as premier of Saxony-Anhalt, a state in eastern Germany. He fell one vote short in the first round, then secured forty-four votes out of eighty-three in the second. The secret ballot suggests five lawmakers from outside his party voted for him.\n\nThe result makes him the first populist-right leader of a German state since the defeat of Nazism in nineteen forty-five. The AfD has built support by campaigning against immigration and the political establishment. Its rise has unsettled mainstream parties, which have often tried to isolate it from government.\n\nGreg Ip’s newsletter frames the shift as the end of postwar Germany’s political settlement. His argument is that postwar democratic institutions gained public trust partly because the economic miracle of the nineteen-fifties delivered visible gains. In his view, economic decline has weakened that trust. Political scientist Yascha Mounk, also cited by Ip, says the AfD is nostalgic for an old Germany but does not offer a workable new economic model.\n\nThat’s analysis, not a forecast of how this state government will perform. The vote does show that a cordon around the far right can weaken when legislators feel pressure from voters or party politics. Saxony-Anhalt is one state, and the national picture is different. But the result is a marker of how far the country’s postwar consensus has moved.",
       "sources": [
         {
-          "label": "The Economist · The World in Brief",
-          "url": "https://www.economist.com/the-world-in-brief/2026/12/09/americas-allegations-against-megaspeed"
+          "label": "Reuters · AfD takes power in Saxony-Anhalt",
+          "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"
         },
         {
           "label": "Greg Ip · WSJ Economics: Kevin Warsh Opens Up About the Economy",
           "url": "https://www.wsj.com/economy/central-banking/kevin-warsh-opens-up-about-the-economy-8a858a72"
-        },
-        {
-          "label": "The Wall Street Journal · Saxony-Anhalt elects AfD premier",
-          "url": "https://www.wsj.com/world/europe/germany-saxony-anhalt-afd-premier-election-2026"
         }
       ]
     },
@@ -248,16 +224,24 @@
         {
           "label": "The Athletic · As Troy Aikman exits Monday nights, could Greg Olsen, Peyton Manning or Travis Kelce be in?",
           "url": "https://www.nytimes.com/athletic/848821/2026/12/09/troy-aikman-peyton-manning-greg-olsen-espn-nfl/"
+        },
+        {
+          "label": "Los Angeles Times · Aikman to leave ESPN after the Super Bowl",
+          "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-03/troy-aikmans-agent-says-monday-night-football-analyst-will-leave-espn"
         }
       ]
     },
     {
-      "title": "College football playoff field is set",
-      "narration": "The twelve-team College Football Playoff field is set, with much less controversy than many fans expected. Yahoo Sports says the biggest debate is around the final at-large selection. The field gives the top four conference champions first-round byes, while the remaining teams play first-round games on campus.\n\nThe bracket brings familiar powers together with teams whose routes have been less predictable. The structure rewards conference champions with a bye, so a team’s path can look quite different from its regular-season ranking. That also means the first-round matchups can carry real home-field advantage instead of neutral-site games from the beginning.\n\nThe format has changed the December conversation. Coaches are no longer trying only to win a conference title or finish in the top four. They have to manage depth through a longer postseason, and the teams facing an opening round get a shorter recovery window. Fans will be looking at the bracket, but selection day also invites a more practical question: which teams are healthiest and who has the line play to survive a month of elimination games?\n\nThe playoff starts this month, and the early matchups will give us a better sense of which contenders are more than a ranking. We’ll keep following Kansas City and the Chiefs in the NFL, but for now the college season has turned from arguments about who belongs to a bracket where one bad night ends it.",
+      "title": "Indiana’s CFP road game sparks a playoff argument",
+      "narration": "The twelve-team College Football Playoff field is set, with Georgia, Utah, Notre Dame and Wake Forest as the top four seeds and first-round byes. The immediate argument is about Indiana. The defending national champion is seeded ninth after winning the Big Ten, and will have to travel to eighth-seeded BYU in Provo instead of hosting a game in Bloomington. Coach Curt Cignetti called the committee’s decision “corrupted and rigged.”\n\nThe other first-round matchups are Boise State at Texas, Iowa at Tennessee, and Texas Tech at Miami. Those games are scheduled for December eighteenth and nineteenth. The winners move into quarterfinals against the four teams with byes. In the twelve-team format, the top four seeds get a week off regardless of whether they won their conference title, while the next eight teams play on the higher seed’s campus.\n\nYahoo Sports says the selection produced less controversy than usual, though Indiana’s travel assignment clearly touched a nerve. The Big Ten had two teams in the field, while the SEC and Big 12 each placed three. Boise State is the only Group of Six representative. The committee said it considered BYU, Indiana and Texas Tech’s season-long profiles when deciding the order.\n\nThat matchup makes for a compelling first round. Indiana won a national title last season and had a strong case for a home game. BYU gets the game at home after winning ten games, and now has a chance to knock off the defending champion in front of its own crowd.",
       "sources": [
         {
-          "label": "Yahoo Sports AM · The field is set",
-          "url": "https://sports.yahoo.com/"
+          "label": "NCAA.com · 2026 College Football Playoff bracket and matchups",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds?amp="
+        },
+        {
+          "label": "College Football Playoff · Final rankings",
+          "url": "https://collegefootballplayoff.com/news/2026/12/6/rankings"
         }
       ]
     },
