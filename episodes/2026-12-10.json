@@ -1,0 +1,281 @@
+{
+  "title": "December 10, 2026 — The Fed’s inflation fight, a new way to measure the economy, and the AI race",
+  "summary": "Twenty stories from the full Wall Street Journal, The 10-Point, The Morning, The Economist and the additional articles you selected. We look at the Fed’s rate hike and its implications, economic data and a research-integrity scandal, AI’s effect on hiring and British tech, the Nvidia chip case, a looming funding deadline, and the latest football news. We close with the Journal’s spare-tire surprise.",
+  "intro": "Good morning. It’s Thursday, December tenth, twenty twenty-six. This is W E Pod. The Federal Reserve raised rates again and signaled it may have to do more. That lands as home sales sink to a sixteen-year low, and as economists try to build better ways to measure prices and spending. We’ll also get into two stories you specifically sent: what a fraud scandal says about economic research, and whether Brexit has helped Britain’s artificial-intelligence industry. Plus Washington’s funding deadline, the latest in the Nvidia case, and a little football.",
+  "stories": [
+    {
+      "title": "The Fed raises rates and sees more work ahead",
+      "narration": "The Federal Reserve raised its benchmark interest rate by a quarter of a percentage point on Wednesday, putting the target range at four to four and a quarter percent. It was the second increase in three months, and the vote was unanimous. The message was clear: officials think inflation is still high enough that they may need to keep raising rates next year.\n\nMost officials’ projections showed two or three more quarter-point hikes in twenty twenty-seven. That was a sharper turn than investors had expected. In September, a majority of policymakers had expected rates at the end of next year to be no higher than the level before Wednesday’s move. Now, they project the rate higher. The committee’s statement says inflation remains elevated. The economy, meanwhile, has been growing quickly, and the unemployment rate slipped to four percent even as payrolls fell by six thousand in November.\n\nThat combination explains why a weak monthly jobs number did not carry the day. The Fed is weighing softer hiring against inflation that has not cooled enough, and against an economy with enough momentum to keep demand strong. Chair Kevin Warsh said he was looking at financial conditions more broadly, including borrowing, stocks and bonds, rather than relying only on one estimate of a neutral interest rate. His plainest line was: “Main Street needs stable money.”\n\nThe decision followed an unusual message from President Trump to the Fed’s governors urging them to lower rates. Trump said there was no inflation and complained that high rates were holding back growth. The Fed’s statement says the opposite problem remains. Wednesday’s projections do not promise three hikes. They show what officials think may be needed if the data develop as they currently expect. That leaves each new inflation report and each labor-market release with more weight as markets try to guess how long this fight lasts.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Fed lifts rates, signals more to come",
+          "url": "https://www.wsj.com/economy/central-banking/the-fed-is-set-to-raise-rates-the-bigger-question-is-by-how-much-more-0d2aefc9"
+        },
+        {
+          "label": "Federal Reserve · December FOMC statement",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Greg Ip: faster growth can mean higher rates",
+      "narration": "Greg Ip’s reading of the Fed’s projections adds a second point to that rate decision. Officials raised their estimate of long-run economic growth to two point two percent from two percent. A year ago, they had it at one point eight. They also raised their estimate of the long-run federal funds rate to three point four percent from three point two. Two years ago, that estimate was two point five.\n\nIp’s argument is that a stronger economy does not automatically call for cheaper borrowing. If productivity and growth raise the return companies can earn on capital, then the cost of capital can rise too. A faster-growing economy can tolerate higher rates, and may need them to avoid overheating. That puts a different spin on the White House’s argument that strong growth should make the Fed cut.\n\nThis is a forecast, not a guarantee that artificial intelligence will deliver a productivity boom. The higher growth estimate reflects the economy’s performance and what officials think technology could add. Ip’s point is narrower: the relationship between growth and interest rates can move in the opposite direction from the political slogan. If the economy can run faster without generating as much inflation, the Fed may have room to hold rates up rather than cut them.\n\nThe tradeoff is immediate for households. A higher policy rate can keep mortgage, credit-card and business borrowing expensive even while a more productive economy eventually raises incomes. The Fed’s job is to keep demand from outrunning supply. For listeners, the useful question is not just whether growth is strong. It is whether that growth is expanding the economy’s capacity enough to keep prices in check.",
+      "sources": [
+        {
+          "label": "Greg Ip · WSJ Economics: Kevin Warsh Opens Up About the Economy",
+          "url": "https://www.wsj.com/economy/central-banking/kevin-warsh-opens-up-about-the-economy-8a858a72"
+        }
+      ]
+    },
+    {
+      "title": "Home sales hit their lowest point since 2010",
+      "narration": "The housing market is giving the Fed’s rate decision a very tangible setting. Existing-home sales fell six point two percent in November, to a seasonally adjusted annual rate of three point four nine million. That is the slowest pace since twenty ten, and the second-lowest since the early nineteen-nineties. Economists had expected a smaller decline.\n\nThe National Association of Realtors said sales were down about three percent from a year earlier. The median existing-home price was roughly four hundred nine thousand dollars, just below its level a year before. The problem for buyers is not simply the listing price. Mortgage rates surged through the fall as the Iran war and inflation pushed up market borrowing costs. By mid-October, the average rate on a thirty-year mortgage had reached seven point four percent, its highest level in about three years.\n\nThat rise narrows the number of households that can qualify, and leaves many current owners reluctant to sell because they would trade a much lower mortgage rate for a more expensive one. The result is a market with little movement. Ip noted that the Fed’s rate increases have come as the U.S. housing market is already frozen. This is one place where a rate that is supposed to cool inflation also makes a major household purchase harder to finance.\n\nThe Fed cannot set mortgage rates directly. Long-term borrowing costs also respond to bond markets and expectations about future inflation. Still, Wednesday’s signal of more hikes could make it harder for buyers and sellers to expect relief soon. The agents quoted by the Journal describe households waiting on the sidelines, while sellers decide to stay put. A low number of transactions can keep the market from becoming more affordable, even as activity declines.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Existing-home sales sink in November",
+          "url": "https://www.wsj.com/economy/housing/existing-home-sales-november-2026"
+        },
+        {
+          "label": "National Association of Realtors · Existing-home sales",
+          "url": "https://www.nar.realtor/newsroom/existing-home-sales-declined-6-2-in-november"
+        }
+      ]
+    },
+    {
+      "title": "The NYT’s RESET project tries a new way to measure prices",
+      "narration": "The statistics the Fed relies on were built around a different economy. The New York Times’ Ben Casselman reports on a project called RESET, short for Re-Engineering Statistics using Economic Transactions. Researchers are testing whether companies’ actual sales records could improve how the government measures prices and consumer spending.\n\nToday, the government samples thousands of products and a few thousand retailers. RESET uses data gathered by Circana from billions of checkout and online shopping transactions. That lets researchers observe what people paid and what they bought, including how shoppers respond when prices rise. If beef gets more expensive, for example, they can see whether shoppers switch to chicken or less costly cuts.\n\nThe project is a pilot, not a replacement for the Consumer Price Index. The team plans to begin with monthly grocery prices, a category accounting for about eight percent of consumer spending, and add grocery sales volumes next year. It hopes to expand into clothing, electronics and household goods. The appeal is data that could be more detailed and timely, with fewer revisions than survey-based estimates.\n\nThere are real obstacles. Company records were created to manage sales, not to provide a consistent century-long measure of inflation. Products change, stores open and close, and retailers adjust their data systems. The government also has to earn public trust when relying on private-company records. And the project itself has taken a decade to produce its first data. Former Census Bureau official Ron Jarmin says the researchers want to support the statistical agencies, not build a shadow agency.\n\nThat matters now because response rates to government surveys have fallen, while online shopping, gig work and AI keep changing what the economy looks like. Better measurement could help policymakers see changes sooner. It will take years of validation before a pilot like this belongs in official statistics.",
+      "sources": [
+        {
+          "label": "The New York Times · Tools to Measure the Economy Are Getting an Upgrade",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html"
+        }
+      ]
+    },
+    {
+      "title": "Greg Ip: AI may be making hiring harder",
+      "narration": "Greg Ip’s newsletter also highlights a less obvious way artificial intelligence is changing the labor market. Researchers Arjun Ramani and Whitney Zhang estimate that AI-generated text now makes up about forty percent of LinkedIn profiles, up from close to zero in twenty twenty-two. Their concern is that if applicants can use the same tools to polish their résumés, employers have a harder time telling who is actually qualified.\n\nThe researchers say employers are responding by relying less on online applications. The share of hires that begin that way has fallen from seventy-two percent in twenty twenty-three to fifty-nine percent. Instead, companies may turn more often to referrals, recruiters, credentials, references and longer interviews. That can make screening more labor-intensive, and lead employers to hire fewer people.\n\nThe effect may be strongest in jobs where qualifications are hard to verify with a license or technical test. A clean résumé has always been an imperfect signal. Generative AI makes it easier to create a polished one, but it does not make the candidate’s ability any easier to evaluate. Ip sees a connection to a divided job market in which employers are looking harder for experience and advanced skills while entry-level openings remain weak.\n\nThe estimates come from a new working paper, so they are an early finding rather than a final account of what AI has done to hiring. The mechanism is plausible, though: if screening gets noisier, employers can protect themselves by asking trusted people for referrals or taking more time to check applicants. That creates a barrier for workers who do not already have those networks, and it could make a weak hiring market even less welcoming to newcomers.",
+      "sources": [
+        {
+          "label": "Greg Ip · WSJ Economics: Kevin Warsh Opens Up About the Economy",
+          "url": "https://www.wsj.com/economy/central-banking/kevin-warsh-opens-up-about-the-economy-8a858a72"
+        }
+      ]
+    },
+    {
+      "title": "A research-fraud scandal rattles economics",
+      "narration": "A piece you uploaded from The Economist begins with an unlikely clue in an economics paper about Italian managers visiting American businesses after World War II. In the archive, researcher Davide Cantoni found that one Italian province identified as a source of participants did not exist until two thousand four. He also found that the visitors had come from across Italy, not just the five provinces described in the published study.\n\nThe paper, by UCLA economist Michela Giorcelli, appeared in the American Economic Review in twenty nineteen. It claimed that a postwar training program improved company performance. The study was celebrated partly because a budget cut seemed to create a natural experiment: firms in five provinces got access to the program while others did not. Cantoni’s archival work found that the historical records cited for the paper did not support that account. He also found that an employer federation did not have the comprehensive balance-sheet data attributed to it.\n\nThe article says Giorcelli responded to the journal with images of the records she had used. Cantoni later noticed features in the images that looked inconsistent with documents from the nineteen-fifties, including modern fonts. The American Economic Review retracted the paper earlier this month. Giorcelli disputes the retraction.\n\nThe concerns reach beyond one paper. A separate study on Italian opera and copyright is also being examined. Its co-author Petra Moser has said she would like that paper retracted, while its journal has requested more data. The Economist’s point is about the discipline’s enthusiasm for “natural experiments,” where a historical accident appears to create a clean comparison. The method can be powerful, but this episode shows why the underlying history and records still have to withstand close inspection. A tidy statistical result is only as trustworthy as the evidence that produced it.",
+      "sources": [
+        {
+          "label": "The Economist · A research-fraud scandal rattles economics",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics"
+        },
+        {
+          "label": "American Economic Review · Retraction notice",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20181068"
+        }
+      ]
+    },
+    {
+      "title": "Transgender teenagers and families describe being left in limbo",
+      "narration": "The lead of today’s New York Times Morning is Amy Harmon’s reporting on transgender teenagers trying to get medical care. The newsletter says she spent about eighteen months on the story and spoke with forty or fifty young people and families. Nearly all of those conversations were off the record, she says, because people were scared of losing access to treatment and worried about what the federal government might do next.\n\nThe Times describes parents who feared their families could be identified or placed on some kind of government list. The administration has sought names and addresses of children receiving puberty blockers, restricted how people can identify their gender on passports, and announced plans affecting service members with a gender-dysphoria diagnosis. Those actions are part of the background for families trying to decide whether to appear publicly in a story.\n\nOne family at the center of the newsletter’s discussion is Sara and Christian Madera, parents of an eleven-year-old who takes puberty blockers. Sara asks whether the United States is out of step with the rest of the world or moving ahead of it. That question reflects a profound disagreement over medical evidence, social policy and who should make decisions for minors.\n\nThe Morning also includes a conversation about criticism directed at the Times’s past coverage. Reporter Harmon says she wanted to hear from people who disagreed with her work as well as those who shared their experiences. We’re keeping this segment close to what the reporting establishes: families describe confusion and fear, while policies and the medical debate continue to change. The lived stakes are clear even where broader political arguments remain unresolved.",
+      "sources": [
+        {
+          "label": "The New York Times · The Morning: Teens in limbo",
+          "url": "https://www.nytimes.com/newsletters/morning-briefing"
+        },
+        {
+          "label": "The New York Times · Amy Harmon’s reporting on transgender teens",
+          "url": "https://www.nytimes.com/2026/12/10/us/transgender-teens-medical-care.html"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia’s chip case widens as its late filing raises new questions",
+      "narration": "Federal prosecutors have charged Shuwei “Sam” Shao in an alleged effort to divert advanced Nvidia chips to China. The indictment says Shao, working for Singapore-based data-center company Megaspeed, conspired with others to obtain restricted chips and send them to China. The case is part of a broader U.S. effort to enforce export controls on powerful processors.\n\nThe allegations are not proof of guilt. The Economist says the charges are the first chip-smuggling case to emerge since an affair became public between Nvidia chief Jensen Huang and Alice Huang, a former Megaspeed executive whom authorities allege was an intelligence asset. The Justice Department is investigating. In its latest filing, Nvidia said “additional matters may come to light” as it reviews its own business and controls.\n\nThe company’s financial disclosures have their own wrinkle. Nvidia’s quarterly filing arrived almost a week late after the company said it had found a material weakness in internal controls. It said the delay did not mean its historic financial results were unreliable. The company also disclosed that Jensen Huang’s annual salary is now one dollar, with no cash incentive or new stock awards planned through fiscal twenty twenty-eight. He gave up roughly one hundred eighty-nine million dollars in awards when he briefly stepped aside.\n\nToday Huang is expected to appear before the House Intelligence Committee for a closed-door briefing, his third congressional appearance in two weeks. That should not be confused with the criminal case. Lawmakers are examining national-security issues; prosecutors have named particular defendants and alleged transactions. The bigger questions for investors are whether Nvidia can tighten oversight, sustain its sales to data-center customers and preserve confidence in its controls while scrutiny grows.",
+      "sources": [
+        {
+          "label": "The Economist · America’s allegations against Megaspeed",
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/09/americas-allegations-against-megaspeed"
+        },
+        {
+          "label": "The Wall Street Journal · Nvidia delays quarterly report over internal controls",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+        },
+        {
+          "label": "Nvidia · SEC filings",
+          "url": "https://investor.nvidia.com/financial-info/sec-filings/default.aspx"
+        }
+      ]
+    },
+    {
+      "title": "The ABA loses its power to accredit law schools",
+      "narration": "The Education Department has revoked the American Bar Association’s authority to accredit law schools, escalating a long-running fight between the Trump administration and the country’s main legal organization.\n\nUnder Secretary of Education Nicholas Kent said the ABA had failed to separate its accrediting council from the rest of the organization, and had allowed political priorities to take precedence over academic quality. The administration has singled out diversity, equity and inclusion standards. The ABA calls the decision legally baseless and says it will appeal.\n\nThe practical consequences are significant. The ABA accredits nearly two hundred law schools. Accreditation is needed for schools to accept federal student loans, and a degree from an ABA-accredited school is required for bar eligibility in many states. The Education Department says schools will have eighteen months to find another accreditor. Many are part of universities and may be able to use an institutional accreditor. Standalone law schools face a tougher path.\n\nDemocrats have raised concerns about students’ benefits. The department says the change will not block veterans from using GI Bill funding for law school; the ABA disputes the decision more broadly. A change to accreditation rules can alter which schools qualify for federal support and which graduates can sit for a state bar exam. That makes this more than a dispute over the ABA’s political views. It puts a federal decision directly in the path students take toward becoming lawyers.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · American Bar Association stripped of accreditation authority",
+          "url": "https://www.wsj.com/us-news/education/american-bar-association-stripped-of-ability-to-accredit-law-schools-7b13da4f"
+        }
+      ]
+    },
+    {
+      "title": "The House passes a stopgap as the shutdown deadline nears",
+      "narration": "With federal funding set to expire at midnight Friday, the House passed a stopgap bill by three hundred forty-four votes to seventy-four. It would keep most of the government funded through March nineteenth. The Senate had just failed to advance its own year-end package, which bundled the temporary extension with other priorities.\n\nThe larger Senate proposal included defense and farming provisions, and Democrats wanted restrictions on spending for the war against Iran. The House plan is narrower. It does not include those limits. That puts pressure on senators to decide whether to take the House bill as written, amend it and risk running out of time, or accept a partial shutdown.\n\nHouse Speaker Mike Johnson says his bill is a straightforward extension. The Economist’s U.S. newsletter calls the Senate package a “mega-bill,” but the procedural reality is simpler: a temporary funding measure has to clear both chambers and reach the president before current money expires. Republicans control the Senate, but the bill needs sixty votes to advance past a filibuster. A Wednesday procedural vote fell short.\n\nThis is a familiar congressional tactic with a short fuse. A deadline concentrates attention, but it also makes the final votes unpredictable. A lapse would interrupt some federal operations, although essential services and programs funded elsewhere can continue. Employees affected by a shutdown could face furloughs or delayed work. As we record this, the House has acted and the Senate has not yet cleared a bill. The next move belongs to senators who must choose speed or leverage.",
+      "sources": [
+        {
+          "label": "Reuters · Senate fails to advance funding package",
+          "url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/"
+        },
+        {
+          "label": "The Economist · The US in Brief: The mega-bill mega-flop",
+          "url": "https://www.economist.com/united-states/2026/12/10/the-mega-bill-mega-flop"
+        },
+        {
+          "label": "Congressional Research Service · Continuing resolution through December 11",
+          "url": "https://www.congress.gov/crs-product/R49353"
+        }
+      ]
+    },
+    {
+      "title": "FBI Director Kash Patel’s trip to Moscow",
+      "narration": "FBI Director Kash Patel made an unannounced trip to Moscow and met with Russian officials, Attorney General Todd Blanche confirmed. It is the first known visit to Russia by an FBI director since Robert Mueller traveled there in twenty thirteen.\n\nThe FBI described Patel’s journey as a series of counterpart engagements aimed at national security and defending the homeland. Blanche said the discussions included cybersecurity and antiterrorism, including issues where the United States and Russia disagree. He did not publicly provide a detailed agenda or identify everyone Patel met.\n\nThe trip is unusual because Washington and Moscow remain at odds on major security issues, and the public learned of the visit only after reports and flight tracking brought it to light. Reuters says Patel has sought law-enforcement partnerships with rivals such as China and Russia to address transnational crimes including fentanyl trafficking, cyber fraud and child exploitation. That rationale offers one explanation for why officials might engage even amid broader confrontation.\n\nStill, counterterrorism cooperation is difficult to evaluate without details about what was discussed, what the FBI expects in return and how information will be shared. The administration’s public description is limited. The fact of the trip is confirmed; the full scope of its purpose remains open. That gap is why this became a story.",
+      "sources": [
+        {
+          "label": "Reuters · FBI director traveled to Moscow and met Russian officials",
+          "url": "https://www.reuters.com/world/us-fbi-director-patel-traveled-moscow-met-russian-officials-axios-reports-2026-12-09/"
+        },
+        {
+          "label": "The Wall Street Journal · FBI director’s trip to Moscow",
+          "url": "https://www.wsj.com/politics/national-security/fbi-director-kash-patel-moscow-trip-2026"
+        }
+      ]
+    },
+    {
+      "title": "A Houthi strike damages Riyadh’s Kingdom Tower",
+      "narration": "A projectile from Yemen’s Houthi movement damaged Riyadh’s Kingdom Tower and injured thirteen people, Saudi authorities said. The ninety-nine-story building is one of the most recognizable landmarks in the Saudi capital. It is known for an inverted arch near the top, and was built by investor Prince Alwaleed bin Talal.\n\nThe Houthis had warned people to evacuate what they called a legitimate target. The attack followed a drone strike on another Riyadh skyscraper, the Faisaliah Tower, days earlier. Saudi officials say the Kingdom Tower damage came during an attack that the country’s defenses were trying to stop. The Houthis are aligned with Iran and are fighting Saudi-backed forces in Yemen’s civil war.\n\nThe episode shows how the conflict is reaching buildings and people far from front lines. The Journal reports that Saudi Arabia is under a major military challenge and its de facto ruler, Crown Prince Mohammed bin Salman, has kept a low profile. The kingdom has been weighing how to respond while it tries to limit the cost of its involvement in Yemen.\n\nThe Houthi statement and Saudi account describe the event from opposing sides. The physical damage and injuries are confirmed, but details of the weapon and the exact path of the attack are not fully public. A second strike on a high-profile tower in the same week makes clear that the Houthis are trying to make their reach visible. It also raises pressure on Saudi Arabia to protect crowded civilian and commercial sites.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Houthis strike landmark skyscraper in Riyadh",
+          "url": "https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27"
+        },
+        {
+          "label": "Reuters · Kingdom Tower damaged, 13 wounded",
+          "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+        }
+      ]
+    },
+    {
+      "title": "The EU prepares a faster response to economic pressure",
+      "narration": "The European Commission has advanced a proposal officials call ReadyEU, a kind of “kill switch” for economic coercion. It would let the Commission respond more quickly if another country retaliates against European trade measures. The tools could include tariffs, export controls, limits on investment and other restrictions.\n\nThe target in mind is China, although the measure could apply to any country. The EU depends on China for key components such as rare-earth magnets, and European officials worry Beijing could use that dependence as leverage. The commission is also working on ways to diversify supply chains and protect data from connected cars and technology transfers.\n\nThe change is procedural as much as political. A similar EU tool approved in twenty twenty-three was never used because it was cumbersome and governments feared provoking retaliation. Under ReadyEU, the Commission could act without first securing agreement from every national capital. Governments could still block a move, but with a higher threshold.\n\nThe proposal is not law yet. It still needs approval from European lawmakers and member governments. Commission officials say they hope its presence will deter retaliation rather than trigger a trade fight. But the package signals a more muscular approach to trade and security. It comes as Europe tries to protect itself from Chinese overcapacity and the risk that supply-chain concentration can be turned into political pressure. That is a major shift for a bloc that has traditionally moved cautiously on trade defense.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Europe readies a ‘kill switch’ to counter Chinese imports",
+          "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304"
+        },
+        {
+          "label": "European Commission · Trade and economic security",
+          "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/trade-defence_en"
+        }
+      ]
+    },
+    {
+      "title": "The Economist asks what Brexit has done for British AI",
+      "narration": "The Economist’s article you uploaded asks whether Britain’s artificial-intelligence boom has benefited from Brexit. It finds a case for regulatory flexibility, but stops short of saying Brexit alone explains the country’s position.\n\nBritain has avoided the European Union’s wide-ranging Artificial Intelligence Act. Instead, regulators apply broad principles such as safety, transparency and fairness. The Economist says that leaves firms with fewer pages of prescriptive rules to navigate than they face in the EU. London also remains a draw for international talent, and British startups are working on autonomous vehicles, specialist chips and other AI products.\n\nThe article points to a recent GDP detail: computer-programming and consultancy work made the largest contribution of any single industry to growth in the three months through September. That does not prove Brexit caused the increase. Britain has strong universities, venture capital and engineering talent, and AI activity is growing around the world. The Economist’s case is that freedom from a broad EU regulatory framework may have given some British firms more room to experiment.\n\nThere is a counterpoint at home. The British government has introduced a European Partnership bill that would make it easier to align some rules with the EU. Many Britons see that as a step toward closer integration. Some technology leaders and ministers worry that renewed alignment could bring back rules that slow product development.\n\nThe article’s subtitle is the key qualification: “But that alone is not enough.” Regulatory freedom can help, but Britain still needs companies able to scale, retain skilled workers and turn research into commercial products. Leaving the EU may have changed the conditions. It did not remove every barrier to growth.",
+      "sources": [
+        {
+          "label": "The Economist · British AI has benefited from Brexit",
+          "url": "https://www.economist.com/britain/2026/12/09/british-ai-has-benefited-from-brexit"
+        }
+      ]
+    },
+    {
+      "title": "Samsung makes a $14.5 billion bet on data-center cooling",
+      "narration": "Samsung Electronics has agreed to buy Wisconsin-based Modexus Solutions for about fourteen and a half billion dollars, its largest acquisition. Modexus makes thermal-management and commercial heating and cooling systems, including equipment used to cool data centers.\n\nThe deal gives Samsung a new way into the infrastructure behind artificial intelligence. A data center packed with high-powered chips generates enormous heat. Cooling is not an accessory; it is part of the system that keeps expensive computing equipment operating. Modexus already sells air and liquid cooling products, and its customer base includes large North American cloud and data-center operators.\n\nSamsung says it will keep Modexus as a standalone subsidiary with its current management and headquarters in Wisconsin. Modexus shareholders would receive two hundred sixty-seven dollars and thirty-five cents per share in cash. That was a substantial premium to the stock’s price before news of a possible deal began circulating. The acquisition still needs approval from shareholders and regulators, and is expected to close in mid-twenty twenty-seven.\n\nThe purchase fits a broader effort by chipmakers and technology companies to capture more of the spending generated by AI. Samsung is known for phones, displays and semiconductors, but it already owns FläktGroup in Europe, another heating and cooling business. Combining that with Modexus would give it a wider global footprint. It is also a large wager that demand for AI computing continues to justify new investment in power and cooling capacity.",
+      "sources": [
+        {
+          "label": "Samsung · Modexus acquisition announcement",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+        },
+        {
+          "label": "Modexus · Transaction terms",
+          "url": "https://investors.modine.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx"
+        }
+      ]
+    },
+    {
+      "title": "Broadcom sees AI chips driving a strong quarter",
+      "narration": "Broadcom expects to report thirty-eight point seven billion dollars in sales for the quarter ending January thirty-first, above analysts’ expectations. It forecasts twenty-six billion dollars from AI chips. Its shares have still fallen by more than a third from their June peak as investors question whether spending on AI infrastructure can keep growing at its current pace.\n\nBroadcom competes with Nvidia in a different way from a direct, one-for-one contest. It helps big customers develop specialized chips for their own needs, including Google’s tensor processing units. Google rents and sells those processors to other AI companies, including Anthropic. That business can grow even if some customers want alternatives to Nvidia’s widely used graphics processors.\n\nThe company’s outlook shows why the market is having trouble separating a slowdown in enthusiasm from a slowdown in actual sales. Broadcom’s forecasts suggest that demand remains large. At the same time, investor worries about the durability of the AI boom have pushed down shares across the industry, including Broadcom’s. Nvidia is also facing scrutiny around its sales controls and U.S. export restrictions.\n\nA strong quarter would support the case that AI spending is still producing revenue for semiconductor suppliers. It would not settle the larger question of whether the businesses buying chips can earn enough from their AI products to justify the investment. Investors are increasingly asking that question of both chipmakers and the cloud companies building out data centers.",
+      "sources": [
+        {
+          "label": "The Economist · Business in Brief: The dot-plot polka",
+          "url": "https://www.economist.com/business/2026/12/10/the-dot-plot-polka"
+        },
+        {
+          "label": "Broadcom · Investor relations",
+          "url": "https://investors.broadcom.com/"
+        }
+      ]
+    },
+    {
+      "title": "New York’s delivery-worker bill puts Amazon in a bind",
+      "narration": "New York City is poised to pass a bill that would change how companies such as Amazon work with third-party delivery firms. Mayor Zohran Mamdani and City Council Speaker Julie Menin reached an agreement on an amended Delivery Protection Act. A council vote is scheduled for December seventeenth.\n\nThe revised bill would bar Amazon from setting delivery routes or hiring, firing or disciplining employees who work for outside delivery companies. The idea is to make clear that contractors, rather than Amazon, are responsible for managing the workers. The proposal follows complaints about unsafe conditions and the degree of control large retailers exercise over delivery contractors.\n\nAmazon says the preliminary bill still has serious problems. The company argues it could put more than forty small delivery businesses and five thousand local jobs at risk. Supporters say the rules protect workers and clarify accountability in an industry where a package may carry Amazon’s label but be delivered by a separate company.\n\nThe change is important because the third-party model gives Amazon capacity and flexibility without hiring every driver directly. The city says the measure would not prohibit delivery contracts; it would draw a line around how much control Amazon can exercise over a contractor’s staff. The council still needs to vote, and the text could change before passage. If enacted, the rules could become a test case for other cities weighing worker protections against the efficiency of app-based delivery networks.",
+      "sources": [
+        {
+          "label": "Reuters · New York set to pass Amazon delivery-worker bill",
+          "url": "https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/"
+        },
+        {
+          "label": "The Wall Street Journal · The 10-Point",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "AfD wins a German state premiership",
+      "narration": "Ulrich Siegmund of the Alternative for Germany party won election as premier of Saxony-Anhalt, a state in eastern Germany. He fell one vote short in the first round, then secured forty-four votes out of eighty-three in the second. The secret ballot suggests five lawmakers from outside his party voted for him.\n\nThe result makes him the first populist-right leader of a German state since the defeat of Nazism in nineteen forty-five. The AfD has built support by campaigning against immigration and the political establishment. Its rise has unsettled mainstream parties, which have often tried to isolate it from government.\n\nGreg Ip’s newsletter frames the shift as the end of postwar Germany’s political settlement. His argument is that postwar democratic institutions gained public trust partly because the economic miracle of the nineteen-fifties delivered visible gains. In his view, economic decline has weakened that trust. Political scientist Yascha Mounk, also cited by Ip, says the AfD is nostalgic for an old Germany but does not offer a workable new economic model.\n\nThat’s analysis, not a forecast of how this state government will perform. The vote does show that a cordon around the far right can weaken when legislators feel pressure from voters or party politics. Saxony-Anhalt is one state, and the national picture is different. But the result is a marker of how far the country’s postwar consensus has moved.",
+      "sources": [
+        {
+          "label": "The Economist · The World in Brief",
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/09/americas-allegations-against-megaspeed"
+        },
+        {
+          "label": "Greg Ip · WSJ Economics: Kevin Warsh Opens Up About the Economy",
+          "url": "https://www.wsj.com/economy/central-banking/kevin-warsh-opens-up-about-the-economy-8a858a72"
+        },
+        {
+          "label": "The Wall Street Journal · Saxony-Anhalt elects AfD premier",
+          "url": "https://www.wsj.com/world/europe/germany-saxony-anhalt-afd-premier-election-2026"
+        }
+      ]
+    },
+    {
+      "title": "Troy Aikman’s Monday Night Football exit starts a crowded search",
+      "narration": "Troy Aikman’s last game alongside Joe Buck is expected to be the Super Bowl in February. His agent’s public statement ended much of the uncertainty about whether the longtime broadcasting partner would return to ESPN. The question now is who ESPN will put next to Buck on Monday nights.\n\nThe Athletic’s Andrew Marchand calls Fox analyst Greg Olsen the favorite, but says no talks have begun and Olsen is not a lock. Olsen had Fox’s top analyst job before Tom Brady took over. He has made it clear that he would like another chance at a number-one booth. Buck is reportedly a fan of his work.\n\nThe field ESPN may explore includes Peyton and Eli Manning, Drew Brees, and Jason and Travis Kelce. Peyton has long been the big prize for networks, but he and Eli like their part-time ManningCast setup and the ability to be home with their families. Jason Kelce already works on ESPN’s Monday Night Countdown. Travis is still playing for Kansas City, so any booth plan is a future conversation. The Athletic says he is on the network’s radar and would likely require a large deal.\n\nESPN has time. Its executives are expected to concentrate on the search after the Super Bowl, which the network will broadcast for the first time. Aikman and Buck worked together for twenty-five seasons, first at Fox and then at ESPN. Their partnership has been one of the strongest parts of the broadcast. The next hire has to be good on football, comfortable with Buck and able to replace a voice fans have heard for a quarter-century.",
+      "sources": [
+        {
+          "label": "The Athletic · As Troy Aikman exits Monday nights, could Greg Olsen, Peyton Manning or Travis Kelce be in?",
+          "url": "https://www.nytimes.com/athletic/848821/2026/12/09/troy-aikman-peyton-manning-greg-olsen-espn-nfl/"
+        }
+      ]
+    },
+    {
+      "title": "College football playoff field is set",
+      "narration": "The twelve-team College Football Playoff field is set, with much less controversy than many fans expected. Yahoo Sports says the biggest debate is around the final at-large selection. The field gives the top four conference champions first-round byes, while the remaining teams play first-round games on campus.\n\nThe bracket brings familiar powers together with teams whose routes have been less predictable. The structure rewards conference champions with a bye, so a team’s path can look quite different from its regular-season ranking. That also means the first-round matchups can carry real home-field advantage instead of neutral-site games from the beginning.\n\nThe format has changed the December conversation. Coaches are no longer trying only to win a conference title or finish in the top four. They have to manage depth through a longer postseason, and the teams facing an opening round get a shorter recovery window. Fans will be looking at the bracket, but selection day also invites a more practical question: which teams are healthiest and who has the line play to survive a month of elimination games?\n\nThe playoff starts this month, and the early matchups will give us a better sense of which contenders are more than a ranking. We’ll keep following Kansas City and the Chiefs in the NFL, but for now the college season has turned from arguments about who belongs to a bracket where one bad night ends it.",
+      "sources": [
+        {
+          "label": "Yahoo Sports AM · The field is set",
+          "url": "https://sports.yahoo.com/"
+        }
+      ]
+    },
+    {
+      "title": "A-hed: Your next car may not have a spare tire",
+      "narration": "A flat tire used to mean opening the trunk and finding a spare. Increasingly, it means opening the trunk and finding a can of sealant.\n\nThe Journal reports that a majority of new vehicles sold for the twenty twenty-five model year did not come with a spare tire. Automakers say that removing the wheel, jack and wrench saves money, cuts weight and frees up cargo space. A spare can weigh about fifty pounds, which can help a car’s fuel economy or an electric vehicle’s range. Hybrid batteries also compete for the space where a tire used to sit.\n\nDrivers often don’t learn about the change until the warning light comes on. The repair kits now supplied with many cars can plug a small puncture long enough to reach a repair shop. They are less useful for a sidewall tear, a larger hole, or a flat far from help. Some replacement tires are temporary “donuts,” and some manufacturers let buyers add a spare as an option.\n\nSo take a look under the trunk floor before your next road trip. It is a lot less stressful to learn at home that the tire well holds a bottle of sealant and a tiny compressor. The old spare was the most reassuring piece of luggage you never packed. And the new kit is a reminder that automakers are betting you would rather have a little more cargo room than a wheel you may need exactly once.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Spare tires are disappearing from cars",
+          "url": "https://www.wsj.com/business/autos/spare-tires-are-disappearing-from-cars-too-bad-drivers-dont-know-it-76340ef8"
+        }
+      ]
+    }
+  ]
+}
