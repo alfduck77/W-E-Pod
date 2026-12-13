@@ -90,11 +90,11 @@
       "sources": [
         {
           "label": "WSJ Technology · The Battle of New York",
-          "url": "https://www.wsj.com/tech/"
+          "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b"
         },
         {
           "label": "WSJ · What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
-          "url": "https://www.wsj.com/tech/"
+          "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b"
         },
         {
           "label": "Politico · NYC Council and Mamdani advance Amazon delivery bill",
@@ -125,8 +125,8 @@
           "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
         },
         {
-          "label": "The 10-Point · Carl Icahn’s Empire in Trouble, best-of selection",
-          "url": "https://www.wsj.com/newsletters"
+          "label": "The 10-Point · Best-of article",
+          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
         }
       ]
     },
@@ -136,11 +136,11 @@
       "sources": [
         {
           "label": "The Wall Street Journal · These Two Women Could Shape Europe’s Political Future",
-          "url": "https://www.wsj.com/world/europe/"
+          "url": "https://www.wsj.com/world/europe/these-two-women-are-driving-europes-rightward-shift-da052af5"
         },
         {
-          "label": "The 10-Point · Carl Icahn’s Empire in Trouble, best-of selection",
-          "url": "https://www.wsj.com/newsletters"
+          "label": "The 10-Point · Best-of article",
+          "url": "https://www.wsj.com/world/europe/these-two-women-are-driving-europes-rightward-shift-da052af5"
         }
       ]
     },
@@ -150,11 +150,11 @@
       "sources": [
         {
           "label": "The Wall Street Journal · How One Family Holds ‘Geriatric Summits’ to Care for Aging Parents",
-          "url": "https://www.wsj.com/lifestyle/"
+          "url": "https://www.wsj.com/personal-finance/inside-the-geriatric-summit-one-familys-solution-to-end-of-life-planning-86819c61"
         },
         {
-          "label": "The 10-Point · Carl Icahn’s Empire in Trouble, best-of selection",
-          "url": "https://www.wsj.com/newsletters"
+          "label": "The 10-Point · Best-of article",
+          "url": "https://www.wsj.com/personal-finance/inside-the-geriatric-summit-one-familys-solution-to-end-of-life-planning-86819c61"
         }
       ]
     },
@@ -178,11 +178,11 @@
       "sources": [
         {
           "label": "The Wall Street Journal · Pricey Sleep Tech Promises a Better Night. Does It Deliver?",
-          "url": "https://www.wsj.com/tech/personal-tech/"
+          "url": "https://www.wsj.com/health/wellness/sleep-tracking-gadgets-test-749be691"
         },
         {
-          "label": "The 10-Point · Carl Icahn’s Empire in Trouble, best-of selection",
-          "url": "https://www.wsj.com/newsletters"
+          "label": "The 10-Point · Best-of article",
+          "url": "https://www.wsj.com/health/wellness/sleep-tracking-gadgets-test-749be691"
         }
       ]
     }
