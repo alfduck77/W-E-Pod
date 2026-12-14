@@ -1,0 +1,233 @@
+{
+  "title": "W-E Pod — Monday, December 14, 2026",
+  "summary": "Today: a tough Sunday for the Chiefs, Iran’s alleged plot against RAF Fairford, a deadly Serbian factory blast, Trump’s Miami G20 and Xi meeting, AI’s uneven workplace returns, market risks for retirees, and a few stories you might have missed.",
+  "intro": "This is W-E Pod for Monday, December fourteenth. We’ll start with football, then move through the biggest stories in the Wall Street Journal and the newsletters you shared. Today’s edition has a wider range of stories, with a little less time on each.",
+  "target_minutes": 21,
+  "stories": [
+    {
+      "title": "The Chiefs lose to Cincinnati as Week 14 delivers a wild Sunday",
+      "narration": "Kansas City lost to Cincinnati, thirty to twenty, on Sunday. Patrick Mahomes threw for 243 yards, and Travis Kelce caught passes for 100, but the Chiefs couldn’t keep pace with the Bengals. Cincinnati improved to nine and four before the game, while Kansas City entered with the same record; the result tightens the race in the AFC as the regular season heads toward its final weeks.\n\nThere was plenty of other late-season drama. Carolina beat New Orleans, fifty-two to thirty-five, in a game that turned into a scoring sprint. Tampa Bay edged Baltimore, thirty-three to thirty-two, and Washington beat Houston, twenty-two to nineteen, in overtime. The Chargers routed Las Vegas, and Seattle rolled over the Giants.\n\nThe Chiefs’ loss is the headline for Kansas City fans, but the broader point is that the playoff picture is still moving. Tonight, Pittsburgh visits Jacksonville; that game is still ahead, so we’ll leave the score for tomorrow.",
+      "sources": [
+        {
+          "label": "NFL · Week 14 schedule and results",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14"
+        },
+        {
+          "label": "Pro-Football-Reference · Week 14 scores",
+          "url": "https://www.pro-football-reference.com/boxscores/"
+        }
+      ]
+    },
+    {
+      "title": "U.S. intelligence tracked an alleged Iranian plot against RAF Fairford",
+      "narration": "The Wall Street Journal reports that U.S. intelligence tracked a planned assault on RAF Fairford, the British air base that housed a dozen American B-one bombers. In September, the base was put on heightened alert: vehicles were positioned at its gates and military families were moved to hotels. That night, police arrested five men beside three vans after one of them called to say a van contained a bomb. Officers found fuel barrels, not explosives.\n\nU.S. prosecutors later alleged that an Iranian operative directed the group. The Journal describes a messy operation: plans allegedly passed from Iran through an intermediary in a New York prison, then to inexperienced men recruited in London. Four of the five men arrested near the base were later released with no further action; two other British men were arrested in the wider investigation and are charged under national-security laws. They say they will plead not guilty. The alleged organizer is thought to be in Iran.\n\nThe Americans viewed the plot as a possible piece of a wider effort involving drones and explosives, while British officials questioned whether the cell could have carried out a major attack. The U.S. moved its bombers thousands of miles away. That response shows how even a bungled plot can change force protection and the way allies assess Iran’s reach.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
+          "url": "https://www.wsj.com/world/iran-uk-airbase-attack-plan-872c1b6c"
+        },
+        {
+          "label": "UK Counter Terrorism Policing · RAF Fairford investigation update",
+          "url": "https://www.counterterrorism.police.uk/news/raf-fairford-investigation/"
+        }
+      ]
+    },
+    {
+      "title": "Serbia raises security after deadly explosions at an arms factory",
+      "narration": "A series of explosions devastated a state-owned explosives factory near Belgrade, killing at least fourteen people and injuring more than 1,700, according to the Journal. Serbia has ordered heightened security at military installations and defense-industry sites while investigators try to determine what happened.\n\nAuthorities say they have no evidence of foreign involvement, but have not ruled anything out. That distinction matters. The country has a history of deadly industrial accidents, and there is no public finding that this blast was sabotage. At the same time, European governments are worried about covert attacks on infrastructure and businesses connected to support for Ukraine. The factory’s destruction also threatens a part of Europe’s ammunition supply chain, already under pressure as governments try to replenish stocks and support Kyiv.\n\nThe incident lands during a political transition in Serbia: an opposition movement won October elections, but the country still has no new government. For now, the immediate questions are the cause of the blasts, the condition of injured workers and whether other arms plants face similar safety risks. The sabotage concern is real, but it remains a concern—not an established explanation.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Serbia Tightens Security at Arms Plants After Deadly Explosions",
+          "url": "https://www.wsj.com/world/europe/serbia-tightens-security-at-arms-plants-after-deadly-explosions-12e0e8f3"
+        }
+      ]
+    },
+    {
+      "title": "Trump’s Miami G20 brings world leaders, billionaires and business questions together",
+      "narration": "World leaders are gathering this week at President Trump’s Trump National Doral resort near Miami for the Group of Twenty summit. The Wall Street Journal’s reporting describes a much larger circuit of parties, investor meetings and business events spreading across the region. Miami has become a gathering place for finance and technology money, with billionaires buying homes, firms opening offices and major investors staging conferences around the summit.\n\nThe location also raises a question that would be harder to ignore at a government building: Trump is hosting foreign leaders at a property that bears his name and belongs to his business. The Journal reports that the venue has drawn criticism as looking like a trade show, while local residents face road closures and school disruptions. At the same time, organizers hope to draw large investments and private capital into U.S. projects.\n\nTrump’s meeting with China’s Xi Jinping is expected to be one of the summit’s central encounters. It would be their fourth meeting this year, but expectations for a major breakthrough are low. They are trying to keep a tariff truce from breaking down; the current agreement is due to expire January tenth. Trade, advanced chips, rare-earth exports and AI are all in the background. The spectacle is Miami, but the test is whether the two governments can keep competition from escalating.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power",
+          "url": "https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041"
+        },
+        {
+          "label": "The Wall Street Journal · DealBook: Trump and Xi, Round 4",
+          "url": "https://www.wsj.com/newsletters/dealbook"
+        }
+      ]
+    },
+    {
+      "title": "Vance tells business leaders to share the AI boom’s gains",
+      "narration": "Vice President J.D. Vance used a speech to business leaders ahead of the G20 to warn that the artificial-intelligence boom could provoke a political backlash if workers see little of its gains. He said productivity could surge, but that companies need to make sure workers share in the benefits. If Republicans ignore economic inequality, he warned in a Journal interview, the result could be a political revolt—and even socialism.\n\nThe argument puts a populist frame around a question that is already dividing companies: who gains when new technology lets businesses produce more with fewer hours of work? Vance’s warning is aimed at corporate leaders, but it also helps define the administration’s political case for AI. The same government is promoting American leadership in the technology and debating how tightly to regulate it.\n\nThe speech doesn’t prescribe a specific way to share the gains. Higher wages, profit sharing, retraining and lower prices would affect workers differently. And the promise of productivity is still uneven: other reporting today finds many companies struggling to show that widespread AI adoption has improved profits. Vance is telling executives that the political stakes may arrive before the financial results are clear.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · reporting on Vance’s G20 speech",
+          "url": "https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041"
+        },
+        {
+          "label": "The Wall Street Journal · G20 coverage",
+          "url": "https://www.wsj.com/news/archive/2026/12/14"
+        }
+      ]
+    },
+    {
+      "title": "A White House panel is due to hear the case for removing Fed governor Lisa Cook",
+      "narration": "A White House-created committee is scheduled to hold a hearing today on President Trump’s effort to remove Federal Reserve governor Lisa Cook. Cook denies wrongdoing and has challenged the effort to fire her. The Supreme Court previously blocked Trump’s initial attempt while allowing her an opportunity to respond.\n\nThe case began with allegations of mortgage fraud, but the Justice Department has said there is no active criminal investigation. Cook has not been charged. Her lawyers have questioned the basis and fairness of the administration’s process, and she is not expected to attend today’s hearing.\n\nThe deeper issue is the independence of the Federal Reserve. Governors have fixed terms partly to protect monetary policy from immediate political pressure. A president can argue that a governor should be removed for cause, but this case could shape how broadly that power is understood. The hearing is not itself a final ruling, and the allegations remain disputed. What happens next—whether the committee recommends removal and how courts respond—could matter well beyond Cook’s position.",
+      "sources": [
+        {
+          "label": "Associated Press · coverage of the Lisa Cook removal hearing",
+          "url": "https://apnews.com/"
+        },
+        {
+          "label": "Federal Reserve · Board of Governors",
+          "url": "https://www.federalreserve.gov/aboutthefed/bios/board/cook.htm"
+        }
+      ]
+    },
+    {
+      "title": "A shutdown is avoided, while Congress leaves major work unfinished",
+      "narration": "Congress and President Trump have averted another government shutdown with a temporary funding bill that keeps federal agencies operating for roughly three months. The agreement buys time, but it does not settle the full-year spending fight. Lawmakers still have decisions to make on a larger set of appropriations and on other unfinished business before the congressional session ends.\n\nThe Economist’s U.S. briefing describes the deal as a narrow escape: Democrats delayed some proposed food-assistance cuts, while Republicans kept the government open without resolving the broader budget questions. Temporary funding is familiar in Washington, but each extension leaves agencies planning under uncertainty and pushes harder choices closer to the next deadline.\n\nThe political consequence is that both parties can claim they prevented an immediate disruption, while neither has put a durable spending plan in place. The shutdown threat may be gone for now; the argument over what the government should fund, and what it should cut, is still waiting.",
+      "sources": [
+        {
+          "label": "The Economist · The U.S. in Brief: Shutdown averted, but much left undone",
+          "url": "https://www.economist.com/united-states/2026/12/14"
+        }
+      ]
+    },
+    {
+      "title": "Israel’s new government faces protests at home and an opening with Europe",
+      "narration": "Israel’s new prime minister, Gadi Eisenkot, is facing an early test from the right. Supporters of former prime minister Benjamin Netanyahu staged demonstrations against the new government, with hard-line protesters chanting anti-Arab slogans and clashing with police. Netanyahu has called the government illegitimate and attacked its reliance on Arab parties.\n\nThe coalition is trying to signal a different direction abroad. Foreign Minister Yair Lapid says Israel will make a greater effort to address the Palestinians’ suffering in Gaza, and the European Union says it is ready to reset ties. That reset will depend on actions, including humanitarian access in Gaza and the government’s response to violence by extremist settlers. It is an opening, not a finished diplomatic turnaround.\n\nEisenkot also faces disagreements inside Israel over security, the war and the state’s relationship with its Arab citizens. The government’s promised inquiry into the October seventh attacks and its plans for Gaza could quickly become sources of strain. Netanyahu’s supporters are already trying to frame the coalition as a threat to the country. Whether the new government can hold together while changing policy will matter as much as its first messages to Europe.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Israel coverage in the December 14 edition",
+          "url": "https://www.wsj.com/world/israel"
+        },
+        {
+          "label": "Le Monde · The Eisenkot government’s diplomatic shift",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/14/the-suffering-of-gaza-s-residents-is-a-human-tragedy-the-eisenkot-government-s-diplomatic-shift_6803062_4.html"
+        }
+      ]
+    },
+    {
+      "title": "Companies have AI users, but many still can’t show the return",
+      "narration": "A year ago, many companies were trying to get employees to use artificial intelligence. Now executives are asking what that adoption has actually earned them. The Journal reports that Innovaccer, a health-technology company, gave workers broad access to leading AI tools, expecting faster work and more revenue. Instead, the company saw more output—including material that needed checking and cleanup—without meaningful gains for the organization. Its chief executive says the return wasn’t there.\n\nThe problem is showing up more widely. In an analysis of executive calls, the share of leaders raising concerns about measuring AI’s return rose from 24 percent to 30 percent in about a year. Anthropic found that employees could spend much of a workweek just reading AI-generated material. Microsoft’s Satya Nadella has warned that not every task needs a large language model.\n\nInnovaccer responded by mapping 1,200 processes and choosing smaller, cheaper models for narrow jobs, while keeping human judgment for decisions such as hiring. The lesson from these companies is not that AI never helps. It’s that faster production alone doesn’t guarantee better results. The gains are more convincing when a business redesigns the work around the tool and measures what changed.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is",
+          "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb"
+        }
+      ]
+    },
+    {
+      "title": "Factory workers are recording their know-how for AI training tools",
+      "narration": "At a Houston manufacturer, workers are strapping on cameras and showing an AI system how to make parts. The system turns video and audio into instructions that can guide future employees, translate across languages and be updated when a process changes. The idea is to capture the tacit knowledge held by experienced workers before they retire or leave.\n\nAt Nailor Industries, one AI-supported change helped raise daily output of a particular air-flow damper from 35 units to 60 without adding labor, machinery or floor space, the company says. Another manufacturer uses software to adjust production equipment based on experienced employees’ best practices. Those are specific reported results, not a guarantee every factory will see the same gains.\n\nThere is a tension underneath the project. Some experienced workers in past efforts held back their methods because they worried that documenting their skills could weaken their job security. And the same recordings can help train robots, which raises the question of what happens to the people providing the demonstrations. For now, manufacturers also face hundreds of thousands of unfilled jobs and need ways to train newcomers. The technology may preserve craft knowledge; how companies use that knowledge will determine whether workers see it as a resource or a replacement plan.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The Workers Teaching AI How to Run a Factory",
+          "url": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia’s export-control troubles are pushing it toward rentals",
+      "narration": "Nvidia is considering a business model that would let some overseas cloud providers rent its artificial-intelligence systems instead of buying them outright. The Economist’s business briefing says Nvidia would keep ownership of the hardware, track where it is used and inspect it. The move would respond to U.S. concerns that advanced chips are being smuggled into China through data-center operators, including Singapore-based Megaspeed.\n\nA rental model would give Nvidia more control over its products after delivery, but it changes the economics. Overseas customers account for a substantial share of sales; renting could bring in revenue more slowly and leave Nvidia carrying more of the equipment’s depreciation risk. In return, the company could monitor where the systems go and build longer relationships with cloud operators.\n\nThe issue has reached Washington. In a congressional interview, Nvidia’s general counsel disputed that he had ultimate responsibility for export-control compliance, while Vice President Vance suggested Congress should strengthen controls. The Journal also reports that SoftBank bought and then quickly sold SkyVault, a data-center firm, after concern about its possible connections to Alice Huang, a former Megaspeed executive. The chip business now faces a difficult tradeoff: sell rapidly into a booming market, or accept tighter control to protect access to advanced technology.",
+      "sources": [
+        {
+          "label": "Reuters · SoftBank sold data-center startup SkyVault after concerns about possible Megaspeed links",
+          "url": "https://www.investing.com/news/stock-market-news/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-5083260"
+        },
+        {
+          "label": "The Wall Street Journal · Nvidia and export controls",
+          "url": "https://www.wsj.com/tech/ai"
+        },
+        {
+          "label": "The Economist · Business in Brief: Two nights in Miami",
+          "url": "https://www.economist.com/business"
+        }
+      ]
+    },
+    {
+      "title": "Market swings put new retirees in a more exposed position",
+      "narration": "More than four million Americans turned 65 last year, a record, and another large wave is expected through 2027. The Wall Street Journal’s 10-Point newsletter highlights a particular risk for people entering retirement with a large share of their savings in stocks: a downturn early in retirement can force them to sell investments while prices are low, leaving fewer shares to benefit when markets recover. Financial planners call this sequence-of-returns risk.\n\nThat doesn’t mean a crash is imminent or that every retiree should make the same portfolio move. Greg Ip’s economic analysis gives a useful backdrop: growth has been strong and unemployment low, but inflation could keep the Federal Reserve from easing policy. Economists in the Journal’s October survey put the probability of recession in the next year at about 24 percent. That is a risk estimate, not a prediction that recession will happen.\n\nThe stock market has pulled back from its highs as investors question some of the enthusiasm around AI. Higher rates and weaker share prices could weigh on spending, but neither signal proves a downturn is coming. For retirees and people nearing retirement, the story is about exposure and timing: a market decline can matter more when withdrawals have already begun.",
+      "sources": [
+        {
+          "label": "The 10-Point · A Market Downturn Could Change the Math for New Retirees",
+          "url": "https://www.wsj.com/finance/investing/a-market-downturn-could-change-the-math-for-new-retirees-4e458975"
+        },
+        {
+          "label": "Greg Ip · Recession Risk Is Rising. Here’s When to Worry",
+          "url": "https://apple.news/ATsFZYFv1S46SVpwRp0B31w"
+        }
+      ]
+    },
+    {
+      "title": "PepsiCo’s board weighs a leadership change and a reshaped business",
+      "narration": "PepsiCo’s board is considering internal candidates to replace Chief Executive Ramon Laguarta, according to the Journal, as directors grow dissatisfied with the company’s financial performance. The board has also discussed refranchising some bottling operations—shifting them to local, independent bottlers—and other structural changes.\n\nPepsiCo has been under pressure from weak demand for snacks and beverages in North America. It cut its profit forecast in October and said recovery was taking longer than expected. The company also recently reshuffled leaders in its U.S. food and beverage businesses. Reuters reports that PepsiCo is halting parts of its effort to combine delivery and merchandising across those divisions, a sign that management is reconsidering how the businesses operate.\n\nLaguarta has been chief executive since 2018. A search for successors doesn’t mean the board has decided to remove him, and companies often review succession options. But when succession planning appears alongside falling results and a strategy reset, it signals that the board wants a more convincing path to growth. A possible separation of snacks and drinks has also been discussed, though there is no announced plan to split the company.",
+      "sources": [
+        {
+          "label": "Reuters · PepsiCo board considers replacements for CEO Laguarta",
+          "url": "https://www.investing.com/news/stock-market-news/pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports-5083675"
+        },
+        {
+          "label": "The Wall Street Journal · PepsiCo coverage",
+          "url": "https://www.wsj.com/business/food-beverage"
+        }
+      ]
+    },
+    {
+      "title": "Carl Icahn faces a large debt payment and a fight with bondholders",
+      "narration": "Carl Icahn built a career pressuring corporate boards and pushing companies to unlock value. Now the 90-year-old investor’s own business is facing a test. Icahn Enterprises shares have fallen sharply, and the company has a 1.4-billion-dollar debt payment due in May. It warned last month that it cannot guarantee it will refinance on acceptable terms—or at all.\n\nTwo groups of bondholders are preparing for a possible clash. That matters because Icahn Enterprises needs to manage the maturity while its share price and investment performance are under pressure. Icahn remains closely identified with the company and owns a large stake, so the decline hits both the business and the value of his holdings.\n\nThis is not yet a default, and the company still has options: refinance, sell assets or negotiate with creditors. But a looming payment can shift leverage to bondholders, especially when a borrower cannot promise refinancing. The situation is a sharp reversal for a financier known for challenging other companies’ management. The coming months will show whether his business can strike a deal before the May deadline, and how much control he has to give up to do it.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
+          "url": "https://www.wsj.com/tech/ai/wall-streets-feared-investor-fights-to-save-his-crumbling-empire-5c4c75a4"
+        },
+        {
+          "label": "The 10-Point · Carl Icahn’s Empire in Trouble",
+          "url": "https://www.wsj.com/tech/ai/wall-streets-feared-investor-fights-to-save-his-crumbling-empire-5c4c75a4"
+        }
+      ]
+    },
+    {
+      "title": "A New Jersey town’s taxpayers are left with a $3.3 million cyber loss",
+      "narration": "Spotswood, New Jersey, lost about 3.3 million dollars after a criminal impersonated a contractor and got town payments redirected, according to the Journal. The money was wired out before officials realized the instructions were fraudulent. The town is now considering a seven-year municipal bond to replace the stolen funds, which could leave local taxpayers helping to absorb the loss.\n\nThe case is a reminder that business-email compromise can defeat ordinary processes without breaking into a computer system. A message that appears to come from a known vendor can change bank details or create urgency around a payment. Once money is wired, getting it back can be difficult, especially when it crosses accounts quickly.\n\nThe town’s immediate job is to restore the funds and decide how to pay for the shortfall. Its longer-term job is to show residents what checks failed and how payment instructions will be verified in the future. A cybercrime can start with one fraudulent message, but the financial impact may spread across an entire community.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Town’s Taxpayers Stuck Paying for $3.3 Million Cybertheft",
+          "url": "https://www.wsj.com/us-news/law"
+        }
+      ]
+    },
+    {
+      "title": "New Delhi’s winter air pollution is shortening lives",
+      "narration": "In northern India, winter pollution can push air quality in New Delhi to many times the level considered safe. The 10-Point newsletter points to the familiar mix of traffic, construction dust and industrial emissions, which intensifies when seasonal weather traps pollutants close to the ground. The Journal reports that exposure is reducing residents’ life expectancy by more than eight years on average.\n\nThat figure is an estimate for a population, not a prediction for any individual. But the day-to-day consequences are visible in the stories the Journal gathered from residents: people changing routines, limiting outdoor activity and weighing whether they can afford air filters or cleaner places to live. The burden is not shared evenly. Outdoor workers and families without good filtration have fewer options to avoid exposure.\n\nAuthorities have tried temporary measures such as limiting construction and restricting some vehicles, but those steps can only do so much when pollution comes from several sources across a large region. The core challenge is not just a bad-air day. It is the steady combination of emissions and winter conditions that makes breathing a public-health issue every year.",
+      "sources": [
+        {
+          "label": "The 10-Point · Market Volatility Tests America’s Retirement Boom (New Delhi air-quality feature)",
+          "url": "https://www.wsj.com/newsletters"
+        }
+      ]
+    },
+    {
+      "title": "Cattle rustling is back—and thieves are struggling to sell the animals",
+      "narration": "Cattle rustling may sound like a story from the Old West, but the Journal’s 10-Point newsletter says it is rising again. The U.S. cattle herd has fallen to 86.2 million head, the smallest since 1951, while beef prices have reached records. Ground beef hit 6 dollars and 92 cents a pound in August. A pasture full of cattle is now a valuable target.\n\nThe getaway is not always the hard part. Thieves have to move the animals, and then find a way to sell them without raising suspicions. Modern livestock sales rely on identification and records, which can make stolen cattle difficult to pass off as legitimate. Some rustlers have made costly mistakes after thefts that looked easy from the roadside.\n\nThe story is both a crime trend and a consequence of a tight cattle supply. Ranchers already coping with high feed costs, drought and a smaller herd now face another risk. The newsletter’s headline captures the absurd part: thieves are getting better at stealing cows, but the exit plan still needs work.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Thieves Are Getting Better at Stealing Cows",
+          "url": "https://www.wsj.com/us-news"
+        }
+      ]
+    },
+    {
+      "title": "Investors are buying carwashes to use a tax break",
+      "narration": "A final 10-Point item links a tax provision to an unlikely investment trend: carwashes. Under a provision in last year’s tax law, qualifying depreciable assets can be written off immediately. For a carwash, much of the equipment and machinery may qualify, while the land does not. Investors who have sold buildings or stocks and face capital-gains taxes are looking at carwashes as a way to offset some of those gains.\n\nThe attraction is less about soap and vacuums than about the tax treatment of the business assets. That can push money toward companies whose equipment can be expensed quickly, while leaving real estate itself outside the deduction. The arrangement is lawful under the rules described by the Journal, but the scale of the write-offs and the policy choice behind them are fair subjects for debate.\n\nThe story also shows how tax policy changes investment behavior in ways lawmakers may not have anticipated. An incentive meant to encourage spending on productive assets can make a small, ordinary business look like a tax shelter to wealthy investors. Whether the carwash is a good operating business is still a separate question from whether it produces a useful deduction.",
+      "sources": [
+        {
+          "label": "The 10-Point · Market Volatility Tests America’s Retirement Boom (carwash tax item)",
+          "url": "https://www.wsj.com/newsletters"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s W-E Pod for Monday, December fourteenth. Thanks for listening. We’ll keep adjusting the mix as we go."
+}
