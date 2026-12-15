@@ -1,0 +1,301 @@
+{
+  "title": "W-E Pod — Tuesday, December 15, 2026",
+  "summary": "The tanker crew’s twelve-hour ordeal in Hormuz, the G20’s business-first agenda, Greg Ip on diplomacy and tariffs, plus the Fed, AI spending, China, Israel and sports.",
+  "intro": "This is W-E Pod for Tuesday, December fifteenth. We have a lot of ground to cover today, including a remarkable account from a tanker crew caught in the Strait of Hormuz, the final day of the G-twenty summit, and two useful pieces from Wall Street Journal columnist Greg Ip. We’ll also get to business, technology, the courts, and a little sports.",
+  "target_minutes": 21,
+  "stories": [
+    {
+      "title": "Jacksonville handles Pittsburgh; Oregon State wins its first soccer title",
+      "narration": "Jacksonville beat Pittsburgh, twenty-seven to nine, on Monday night. The Jaguars controlled the game in rainy conditions and improved to nine and four, opening a four-game lead in their division. Pittsburgh’s offense continues to look unsettled since moving on from Aaron Rodgers. The Steelers managed only three field goals, while Jacksonville kept the pressure on and turned the game into a comfortable win.\n\nThere was a major college-sports celebration, too. Oregon State won its first men’s soccer national championship, beating Marshall one to zero in the College Cup final. Aidan Marquez scored with about five minutes left, capping a late run that gave the Beavers the title. Oregon State finished fifteen-four-and-six. The university’s athletic department says it is the first national championship in the program’s history.",
+      "sources": [
+        {
+          "label": "Yahoo Sports AM · Beavers win the title",
+          "url": "https://sports.yahoo.com/college-sports/articles/y-sports-am-beavers-win-125324505.html"
+        },
+        {
+          "label": "Oregon State Athletics · Beavers are national champions",
+          "url": "https://d3164imkzcru7c.cloudfront.net/news/2026/12/14/mens-soccer-beavers-are-national-champions"
+        }
+      ]
+    },
+    {
+      "title": "A tanker crew’s twelve hours trapped in a burning ship",
+      "narration": "The Wall Street Journal’s lead story today is an unusually close account of an attack on the Tara Gas, a seven-hundred-thirty-seven-foot tanker carrying propane and butane through the Strait of Hormuz. The crew says the first missile struck near the engine room at night, knocking out the ship’s power and steering. The sailors gathered and decided to stay aboard. They thought a second attack was unlikely, and they feared Iran might target lifeboats.\n\nA man identifying himself as an Iranian naval officer warned over the radio that nobody would rescue them. In the morning, three more missiles hit—at the stern, the middle and the bow. Fire spread across the ship and the water around it. Crew members found the lifeboats and life buoys melted. Some burned their hands on the railings before jumping roughly forty feet into the sea.\n\nAll twenty-five sailors eventually abandoned ship, about twelve hours after the first attack. Fishing boats carried them toward Oman, where they were rescued. One crew member, the third officer, died. Two others were hurt. The attack shows what the global energy trade asks of the people moving fuel: ships are still transiting a war zone because the cargo matters, and the crews often have little say in the risk.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+          "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3"
+        },
+        {
+          "label": "WSJ The 10-Point · 12 Hours of Terror in the Strait of Hormuz",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "Putin denies invading Ukraine as G20 leaders confront one another",
+      "narration": "The G20 summit in Miami is wrapping up, and the diplomatic exchanges have been unusually pointed. Vladimir Putin appeared by video and said Russia did not invade Ukraine. He argued that Ukrainian elections should come before a peace agreement. Germany’s chancellor, Friedrich Merz, pushed back, saying Putin could end the war himself. The United States has not invited South Africa, and its absence has become another point of friction.\n\nThe summit also has a second, more transactional track. President Trump has signed trade agreements with India and Vietnam, and is scheduled to meet China’s Xi Jinping over dinner today. It would be the fourth meeting between the two leaders this year. Their tariff truce is due to expire January tenth. Trump says he expects it to be extended, but the main points of disagreement remain: tariffs, Chinese exports, and limits on advanced chips.\n\nThe gathering is supposed to be a forum for the world’s largest economies to coordinate. This year, it is also a display of how hard coordination has become when leaders are publicly challenging each other while trying to strike deals on the side.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · World Leaders Spar Over Ukraine War, Tariffs at G-20 Summit",
+          "url": "https://www.wsj.com/world"
+        },
+        {
+          "label": "The Economist · The World in Brief: Putin addresses the G20",
+          "url": "https://www.economist.com/the-world-in-brief"
+        },
+        {
+          "label": "Reuters · Trump and Xi take centre stage at G20",
+          "url": "https://www.investing.com/news/world-news/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry-5086557"
+        }
+      ]
+    },
+    {
+      "title": "Greg Ip: At this G20, business is overtaking diplomacy",
+      "narration": "Greg Ip’s lead essay in the Wall Street Journal’s Economics newsletter argues that the G20 has become a business event as much as a diplomatic one. The White House and the Business Roundtable organized a gathering of executives alongside the summit. Cabinet members and presidential advisers pitched the administration’s policies, while CEOs met with leaders from countries including Canada, Australia, Mexico and Germany. Finance and deal-making events filled out the schedule. One former summit organizer described it as largely a trade show.\n\nIp’s point is not simply that business leaders are present. It is that diplomacy has become less effective at resolving the conflicts that normally dominate a summit—Ukraine, Iran, Chinese industrial overcapacity and tariffs. Meanwhile, governments are increasingly reaching into corporate decisions. The administration has pressured companies over investment plans and technology policy, and executives can see that access to the president may carry economic consequences.\n\nThat changes the atmosphere. Leaders are still in the room, but the signal many companies take away is that political relationships may matter as much as the rules. Ip’s description gives us a way to understand why this summit looks unusually commercial: the business agenda is not a side event. It has become one of the main ways countries are engaging with each other.",
+      "sources": [
+        {
+          "label": "Greg Ip · At G-20, It’s Business Over Diplomacy",
+          "url": "https://www.wsj.com/economy/at-g-20-its-business-over-diplomacy-088b6aa9"
+        },
+        {
+          "label": "The Wall Street Journal · The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power",
+          "url": "https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041"
+        }
+      ]
+    },
+    {
+      "title": "Greg Ip: Companies want tariff stability, but Trump still controls the uncertainty",
+      "narration": "Greg Ip’s second useful point today is that the pushback against tariffs is coming from both foreign leaders and businesses. Brazil’s president, Luiz Inácio Lula da Silva, has warned that tariffs can mean shortages, inflation and unemployment. China’s Xi and Canada’s Mark Carney have also criticized the policy. The Supreme Court’s decision against a major part of the administration’s tariff program has reduced some of Trump’s leverage, but it has not removed the uncertainty.\n\nExecutives at the summit are asking for something straightforward: predictable rules. U.S. officials have tried to reassure them, but the president is not bound by those assurances. And major trade agreements with neighboring countries Mexico and Canada are still unresolved. So even as Trump celebrates deals with India and Vietnam and prepares to see Xi, companies are left planning around the possibility that tariff rates could change again.\n\nThis is a practical business problem, not just an argument about trade theory. Companies need to decide where to build factories, where to source components, and whether to pass added costs to customers. When the policy can shift quickly, waiting can seem safer than investing. Ip’s analysis helps explain why the tariff question is still central to the G20, even when leaders are talking about a broader commercial partnership.",
+      "sources": [
+        {
+          "label": "Greg Ip · WSJ Economics: The Business of America’s G-20 Is Business",
+          "url": "https://www.wsj.com/economy/at-g-20-its-business-over-diplomacy-088b6aa9"
+        },
+        {
+          "label": "Reuters · Trump and Xi take centre stage at G20",
+          "url": "https://www.investing.com/news/world-news/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry-5086557"
+        }
+      ]
+    },
+    {
+      "title": "Trump’s G20 performance raises questions about diplomacy at his own resort",
+      "narration": "The Economist’s U.S. briefing describes an awkward scene at the summit. During gala remarks, President Trump called the visiting leaders generally great, then said there were a few he did not respect in the slightest. He repeatedly closed his eyes while leaders were speaking. South Africa was absent after not being invited. The event is taking place at Trump National Doral, his own resort, where a fifteen-foot gold statue of the president is part of the setting.\n\nEach detail might be dismissed as theater on its own. Together, they raise a more serious question about the boundary between the office of the president and a private business. Hosting foreign leaders at a property owned by the president creates a direct appearance of personal benefit, even while the meeting is official diplomacy. It also shapes the image of the United States: the summit’s setting, hospitality and pageantry all carry Trump’s brand.\n\nThe G20 has always mixed formal meetings with spectacle. This year, the business presence and the venue make that mix unusually visible. The question is whether the summit produces durable agreements—or mostly creates opportunities for leaders and companies to be seen together.",
+      "sources": [
+        {
+          "label": "The Economist · The U.S. in Brief: The president’s eyebrow-raising G20",
+          "url": "https://www.economist.com/united-states/"
+        },
+        {
+          "label": "The Wall Street Journal · G20 summit coverage",
+          "url": "https://www.wsj.com/news/archive/2026/12/15"
+        }
+      ]
+    },
+    {
+      "title": "Vance proposes worker ownership as a way to share the AI boom",
+      "narration": "Vice President J.D. Vance is urging companies to give workers a direct stake in the wealth created by artificial intelligence. His argument is that the technology could raise productivity while leaving workers feeling they have lost control or opportunity. If the gains go mainly to executives and investors, he warned, political anger could grow.\n\nThe proposal could mean stock ownership or other ways of sharing profits. That raises a real design question: issuing new shares can dilute existing investors, while profit sharing can be difficult to sustain when results turn down. The Wall Street Journal’s 10-Point notes that the ownership idea could reduce current shareholders’ stakes. And it is not yet a detailed policy plan.\n\nVance’s message is still notable because it treats worker compensation as part of the political debate over AI. Companies have spent heavily on the technology, but many are still trying to prove that it produces lasting productivity gains. The administration wants U.S. businesses to move quickly on AI and is also warning them that the economic benefits will have to be shared more broadly. The tension between those goals is only beginning to surface.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Vance urges AI executives to share wealth with workers",
+          "url": "https://www.wsj.com/business/vance-urges-ai-executives-to-share-wealth-with-workers-25d29196"
+        },
+        {
+          "label": "The Wall Street Journal · Why Vance’s call to hand more stock to workers divides CEOs and investors",
+          "url": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc"
+        },
+        {
+          "label": "WSJ The 10-Point · 12 Hours of Terror in the Strait of Hormuz",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "Lisa Cook’s hearing tests Trump’s effort to remove a Fed governor",
+      "narration": "A White House-created committee is weighing whether President Trump has grounds to remove Federal Reserve governor Lisa Cook. Cook did not attend Monday’s closed-door hearing. Her lawyers said she would not participate unless the committee changed one of its members and released the evidence. The Justice Department says there is no active criminal investigation, and Cook has not been charged.\n\nThe committee is expected to send findings and a recommendation to Trump. This is an administrative process, not a court ruling, and Cook disputes both the allegations and the fairness of the procedure. The larger issue is the independence of the Federal Reserve. A president’s ability to remove a governor could affect how much protection monetary policymakers have from political pressure.\n\nGreg Ip also notes a separate personnel development at the Fed under new chairman Kevin Warsh: Beth Anne Wilson, who leads the international finance division, plans to retire next spring, and former Mastercard executive Tim Murphy has been selected to run Reserve Bank operations and payment systems. Turnover can be routine. But when the new chair has talked about regime change, staff appointments and departures will draw closer scrutiny.",
+      "sources": [
+        {
+          "label": "CBS News · Lisa Cook hearing",
+          "url": "https://www.cbsnews.com/news/lisa-cook-hearing-trump-federal-reserve/"
+        },
+        {
+          "label": "The Washington Post · White House panel considers Cook removal",
+          "url": "https://www.washingtonpost.com/politics/2026/12/15/lisa-cook-hearing-fed/"
+        },
+        {
+          "label": "Greg Ip · WSJ Economics newsletter",
+          "url": "https://www.wsj.com/economy/at-g-20-its-business-over-diplomacy-088b6aa9"
+        }
+      ]
+    },
+    {
+      "title": "The Supreme Court leaves school Ten Commandments laws in place for now",
+      "narration": "The Supreme Court declined to hear challenges to laws in Texas and Louisiana requiring the Ten Commandments to be displayed in public-school classrooms. That leaves the laws in effect for now, but it does not create a nationwide ruling that settles the constitutional question. Lower courts have reached different conclusions, and future challenges could bring the issue back to the justices.\n\nThe dispute turns on the relationship between government and religion. Supporters of the displays say the commandments have historical significance and can be shown without requiring students to observe a faith. Opponents argue that placing them in classrooms signals official endorsement of religion and pressures students who do not share it.\n\nThe court’s decision not to take the cases is narrower than a ruling on the merits. A similar Kentucky law was struck down in 1980, but the legal framework has changed since then. For schools, the practical picture remains uneven: state law may require a display, while court decisions and further lawsuits could still change what districts are allowed to do.",
+      "sources": [
+        {
+          "label": "The Economist · The Evening: Justices avoid commandments fight",
+          "url": "https://www.economist.com/united-states/"
+        },
+        {
+          "label": "The Wall Street Journal · U.S. Supreme Court coverage",
+          "url": "https://www.wsj.com/news/archive/2026/12/15"
+        }
+      ]
+    },
+    {
+      "title": "Britain blames a Russian intelligence unit for a cyberattack on energy infrastructure",
+      "narration": "Britain says a Russian military intelligence unit was almost certainly behind a cyberattack on its energy sector. The attack had limited impact, according to the government, but officials say it is the first publicly attributed Russian state attack of this kind against Britain’s energy infrastructure. London has imposed sanctions on people and organizations it says are connected to the operation.\n\nThe attribution matters because it turns an incident that might otherwise be treated as ordinary cybercrime into a charge against a state. The government identifies the unit as Centre 16, part of Russia’s FSB security service. Attribution is difficult in cyber operations, so the British government’s language is carefully qualified. It says almost certain, rather than presenting the claim as a courtroom finding.\n\nEnergy systems are attractive targets because even a brief interruption can cause cascading problems for households and industry. The limited impact suggests defenses worked or the attackers did not achieve their full aims. But the public accusation signals that Britain wants allies and companies to treat the threat as part of the wider confrontation with Russia—not as an isolated technical nuisance.",
+      "sources": [
+        {
+          "label": "UK Government · Sanctions against Russian spies behind cyberattack on Britain",
+          "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+        },
+        {
+          "label": "The Wall Street Journal · UK says Russia attacked energy sector",
+          "url": "https://www.wsj.com/world/europe"
+        }
+      ]
+    },
+    {
+      "title": "Israel’s new government moves to break with Netanyahu’s policies",
+      "narration": "Israel’s new government is moving quickly to distinguish itself from Benjamin Netanyahu’s. It has announced a state commission to investigate the October seventh attacks, a step Netanyahu opposed. The government is also restoring administrative detention for Jewish extremist settlers, a power Israeli authorities have used against Palestinians. That decision has prompted criticism from the political right.\n\nThe shift does not mean the new coalition has resolved the major disputes over security or Gaza. The Journal reports that Israeli military actions in Gaza continue despite a cease-fire, and that the government’s approach to the Palestinian territories remains under pressure at home and from foreign governments. The new leadership is trying to show that it can change policies while maintaining security; its critics say the moves threaten national unity.\n\nThe commission could become one of the most consequential decisions. It may examine the failures that allowed the October seventh attack to happen and who should be held responsible. That investigation could reach senior political leaders and reshape the country’s debate about the war. For now, the new government’s early actions send a clear message: it intends to open questions Netanyahu wanted closed.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Israel’s New Government Moves Quickly to Break With Netanyahu",
+          "url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c"
+        },
+        {
+          "label": "The Economist · The World in Brief",
+          "url": "https://www.economist.com/the-world-in-brief"
+        }
+      ]
+    },
+    {
+      "title": "General Atomics is reopening its Reaper drone production line",
+      "narration": "General Atomics is reopening a production line for its MQ-9 Reaper drone after heavy losses in the war with Iran. The company is expected to invest about six hundred million dollars in the effort. The U.S. Air Force may have lost as many as forty Reapers since the conflict began—roughly a quarter of its airworthy fleet, according to Reuters.\n\nThe decision is a reminder that remotely piloted aircraft are not disposable when they cost millions of dollars and take time to build. Reapers have been used for surveillance and strikes for years, but in a conflict with air defenses and drones on both sides, they are vulnerable. The production line had been winding down as the Pentagon debated whether to buy upgraded Reapers or shift to cheaper systems.\n\nReopening the line buys time and restores capacity, but it does not settle that procurement debate. The military has to balance endurance, payload and reliability against cost and the danger of losing aircraft. The 10-Point picked this as one of the day’s notable stories because the decision links battlefield losses to a longer industrial question: how quickly can the United States replace equipment when a war consumes it faster than expected?",
+      "sources": [
+        {
+          "label": "Reuters · General Atomics to reopen Reaper production after U.S. losses in Iran war",
+          "url": "https://www.reuters.com/business/aerospace-defense/general-atomics-reopen-reaper-production-after-us-losses-iran-war-2026-12-15/"
+        },
+        {
+          "label": "The Wall Street Journal · General Atomics to Reopen Reaper Drone Production",
+          "url": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e"
+        }
+      ]
+    },
+    {
+      "title": "Oracle’s cloud growth is impressive; its cash needs are enormous",
+      "narration": "Oracle reported a strong quarter for cloud demand. Revenue rose thirty-eight percent to twenty-two-point-one billion dollars, while cloud revenue climbed eighty percent to fourteen-point-three billion. But the company’s net income fell nineteen percent, and it reported negative free cash flow of about twenty-four-point-four billion dollars. Oracle also carries roughly one hundred thirty-five billion dollars in debt, plus large lease obligations.\n\nThat combination captures the current argument about the artificial-intelligence buildout. Demand is real, and Oracle says its investment plan is fully funded. But data centers, chips and power infrastructure cost enormous sums before they generate returns. The company’s results beat expectations, but investors are asking whether fast growth will produce cash quickly enough to justify the borrowing and spending.\n\nThe recent market reaction to AI companies has been less forgiving. Investors are no longer satisfied with a promise that demand will eventually arrive; they want to see who pays, when facilities are completed, and whether customers can support the bills. Oracle’s quarter shows both sides of the story: a cloud business growing rapidly and an investment cycle that consumes cash on a historic scale.",
+      "sources": [
+        {
+          "label": "Oracle · Quarterly earnings release",
+          "url": "https://investor.oracle.com/financial-reporting/quarterly-results/default.aspx"
+        },
+        {
+          "label": "The New York Times DealBook · Oracle, A.I. savior?",
+          "url": "https://www.nytimes.com/newsletters/dealbook"
+        }
+      ]
+    },
+    {
+      "title": "AI spending is beginning to push up borrowing costs and rates",
+      "narration": "A Wall Street Journal analysis in the Data-Center Rate Squeeze newsletter looks at a less obvious cost of the AI boom: financing. Companies building data centers need enormous amounts of electricity, chips and construction. That demand is putting pressure on borrowing costs. The newsletter says developers are paying a premium to borrow, while bonds issued by AI-related companies yield more than similarly rated debt elsewhere.\n\nThe concern is broader than a single company’s balance sheet. The AI buildout is now large enough to affect demand for power, equipment and capital. If inflation stays elevated, central banks have less room to cut interest rates. Investors are also weighing how much of today’s spending will turn into profits, rather than capacity that is expensive to maintain.\n\nThere are counterexamples to the idea that AI is only hype. Some firms report measurable efficiency gains, and productivity data have improved. But the benefits are uneven and the costs arrive up front. The economic question is whether the new infrastructure earns enough over time to cover debt service, power bills and the risk of equipment becoming obsolete. In this phase of the boom, enthusiasm is being tested by the invoice.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The AI Spending Spree Is Biting Back",
+          "url": "https://www.wsj.com/tech/ai/the-ai-spending-spree-is-biting-back-2198dbbd"
+        },
+        {
+          "label": "The Economist · Business in Brief: Head in the cloud",
+          "url": "https://www.economist.com/business-in-brief/"
+        }
+      ]
+    },
+    {
+      "title": "China’s growth is slowing, even as its trade surplus keeps expanding",
+      "narration": "China’s latest figures show a widening gap between its export strength and domestic weakness. Retail sales rose just half a percent in November, below expectations. Industrial output grew four-point-six percent, slower than in October. Fixed-asset investment fell nearly nine percent in the first eleven months of the year, and property investment was down twenty-two percent.\n\nThe economy is still producing goods for global markets, but Chinese households are not spending with the same confidence. The property slump continues to weigh on wealth and construction, and weak consumption makes it harder for Beijing to rebalance growth toward domestic demand. That tension is part of the background to today’s meeting between Trump and Xi: China wants continued access to export markets, while the United States is focused on tariffs and technology controls.\n\nThe trade surplus has reached a record level, which helps support factories but also reinforces complaints from trading partners about overcapacity. Those two facts—soft domestic activity and booming exports—are connected. If Chinese consumers do not absorb more production, manufacturers have stronger incentives to sell abroad, intensifying trade disputes.",
+      "sources": [
+        {
+          "label": "The Economist · The World in Brief: Putin addresses the G20",
+          "url": "https://www.economist.com/the-world-in-brief"
+        },
+        {
+          "label": "Reuters · China data and G20 trade discussions",
+          "url": "https://www.reuters.com/world/china/"
+        }
+      ]
+    },
+    {
+      "title": "A remote Chinese desert airfield is becoming a drone-warfare laboratory",
+      "narration": "The 10-Point reports that China is expanding a remote desert airfield called Malan into a testing ground for drone warfare. The site is isolated, which makes it useful for developing and testing aircraft away from public view. The report describes a broad fleet of unmanned systems, not one prototype: different sizes and capabilities that could work together in reconnaissance or combat.\n\nThe importance is strategic. Drones can be used to gather information, overwhelm defenses or carry out attacks at a lower cost than sending pilots into danger. Building a full range of systems—and testing how they coordinate—could change what other militaries have to defend against. The label “Monster of Malan” is a dramatic nickname, but the underlying point is serious: China is investing in a place where it can experiment with an integrated drone force.\n\nThe United States and its allies are also expanding unmanned capabilities. The competition is not just about who has the fastest aircraft. It is about sensors, communications, software and the ability to keep systems working when an opponent tries to jam or destroy them. A remote test site gives China room to build and refine that system.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare",
+          "url": "https://www.wsj.com/world/china/on-the-edge-of-a-remote-desert-china-expands-a-laboratory-for-drone-warfare-5c62871c"
+        },
+        {
+          "label": "WSJ The 10-Point · 12 Hours of Terror in the Strait of Hormuz",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "McDonald’s makeover is testing franchisees’ margins",
+      "narration": "McDonald’s is asking U.S. franchisees to spend heavily on new equipment and restaurant upgrades, and some owners say the demands are squeezing their profits. The makeover includes new décor and technology, and the company has promoted hand-breaded chicken as it expands the menu. Some locations may also need to change play areas and kitchen layouts.\n\nThe stakes are large because franchisees operate about ninety-six percent of McDonald’s U.S. restaurants. They are independent business owners, but the company sets brand standards and decides which products restaurants must support. New equipment can help McDonald’s compete and improve the customer experience. It also means owners need to spend hundreds of thousands of dollars per location at a time when labor and food costs are high.\n\nThat can strain the long-running relationship between a powerful brand and its franchise operators. McDonald’s wants a consistent experience across thousands of restaurants; franchisees need a reasonable return on the capital they are told to invest. The dispute is a reminder that a major corporation’s strategy can look very different depending on whether you own the brand or the local restaurant.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · McDonald’s Franchise Investments Are Squeezing Operators",
+          "url": "https://www.wsj.com/articles/mcdonalds-franchise-investments-meals-11948581"
+        },
+        {
+          "label": "WSJ The 10-Point · McDonald’s makeover plan",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "AI and finance firms are driving record rents for trophy offices",
+      "narration": "Manhattan’s most desirable office buildings are entering what the Journal calls a new golden era. AI companies and financial firms are competing for a limited supply of top-tier space, and some rents have reached three hundred dollars per square foot. Eleven companies signed leases at that level this year—more than in the previous four years combined.\n\nThis does not mean the entire office market has recovered. Demand is concentrated in a small group of newer or recently renovated buildings. Companies competing for engineers, investors and clients want offices that signal status and make it easier to recruit people back in person. Owners of the best properties can benefit, while older buildings in weaker locations may still struggle.\n\nThe contrast is important. Headlines about empty offices can make it sound as if every building faces the same fate. Instead, the market is splitting between a scarce premium product and a much larger pool of space that is harder to lease. AI is contributing to the demand, but it is also changing how people think about where work happens and what a company is willing to pay for a central address.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Manhattan’s High-End Office Market Is Entering a New Golden Era",
+          "url": "https://www.wsj.com/real-estate/commercial/manhattans-high-end-office-market-is-entering-a-new-golden-era-f06f790e"
+        },
+        {
+          "label": "WSJ The 10-Point · Manhattan trophy offices",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "AI is also weakening loans to software companies",
+      "narration": "A separate 10-Point item looks at private loans to software companies. In the second quarter, fourteen percent of those loans were marked down by at least twenty percent, and nine percent had lost at least half their value. The concern is that artificial intelligence could disrupt software businesses that once looked dependable to lenders.\n\nPrivate credit funds lend to companies outside the traditional bank bond market. Their investors include insurers, pension funds and university endowments. When a loan is marked down, that does not automatically mean the borrower has defaulted or the lender has lost the full amount. It does mean that investors believe the chance of repayment has worsened or that the loan is worth less than it was.\n\nThe risk is that some software firms borrowed heavily based on recurring subscription revenue. If AI tools make it easier for customers to build their own alternatives or reduce how many licenses they need, those companies may face pressure on sales and valuation at the same time. The figures are an early warning, not a final verdict on the industry, but they show that the AI boom has winners and potential casualties even within technology.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Risky Loans to Software Companies Are Getting Battered",
+          "url": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0"
+        },
+        {
+          "label": "WSJ The 10-Point · AI boom and software-company debt",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "Young adults are finding friends at senior living communities",
+      "narration": "One of the lighter stories in today’s 10-Point describes young adults who visit senior living communities for afternoon karaoke, bingo and coffee. The appeal is not a formal program so much as a chance to make friends and have a place to go. Some residents welcome the company, and the age gap can make the conversations more interesting than another night scrolling alone.\n\nThe story lands in a country where loneliness is widely reported, especially among younger adults. A senior living center already has regular activities and a shared space; visitors bring new energy and conversation. The arrangement can benefit both sides, although it depends on residents and staff being comfortable with the visits and on younger people treating the community respectfully.\n\nIt is a modest solution to a large problem. It does not replace close friendships or family, and it will not work for everyone. But the idea is appealing because it uses something that already exists: a place where people gather. Sometimes the answer to loneliness is less about a new app and more about showing up at three in the afternoon for coffee and a round of bingo.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Gen Z Finds Friendship With Senior Citizens",
+          "url": "https://www.wsj.com/lifestyle/relationships/gen-z-senior-citizen-friends-1445d8f0"
+        },
+        {
+          "label": "WSJ The 10-Point · A surprising antidote to loneliness",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s W-E Pod for Tuesday, December fifteenth. Today’s stories connected the G20’s business agenda with the human cost of conflict, and the promise of AI with the financial and political questions it creates. Thanks for listening. I’ll be back with the next on-demand edition."
+}
