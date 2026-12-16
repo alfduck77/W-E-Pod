@@ -23,8 +23,8 @@
       ]
     },
     {
-      "title": "Chinese military organizations keep seeking Nvidia chips",
-      "narration": "The Wall Street Journal’s lead China story draws on previously unpublished research from two American think tanks. Researchers examined procurement records and other government documents. They found repeated orders for Nvidia products by Chinese military organizations and affiliated companies, despite U.S. restrictions on selling advanced technology to the Chinese military.\n\nThe reporting points to a distinction between the broad public debate over the most powerful chips and the practical availability of other products. Some of the chips in the records fall below the thresholds for broader U.S. export controls. The Journal says requests range from relatively ordinary graphics processors to products intended for artificial intelligence research. An order in a procurement document does not by itself establish that a buyer received the equipment.\n\nWashington faces a difficult policy choice. Expanding restrictions could slow access to American technology, while also inviting retaliation over materials that manufacturers need. The story is especially timely because the U.S. and China are discussing future chip sales as the two countries’ leaders meet.",
+      "title": "Nvidia faces scrutiny over China and its leadership",
+      "narration": "The Wall Street Journal’s lead China story draws on previously unpublished research from two American think tanks. Researchers examined procurement records and other government documents. They found repeated orders for Nvidia products by Chinese military organizations and affiliated companies, despite U.S. restrictions on selling advanced technology to the Chinese military.\n\nThe reporting points to a distinction between the broad public debate over the most powerful chips and the practical availability of other products. Some of the chips in the records fall below the thresholds for broader U.S. export controls. The Journal says requests range from relatively ordinary graphics processors to products intended for artificial intelligence research. An order in a procurement document does not by itself establish that a buyer received the equipment.\n\nWashington faces a difficult policy choice. Expanding restrictions could slow access to American technology, while also inviting retaliation over materials that manufacturers need. The story is especially timely because the U.S. and China are discussing future chip sales following the two countries’ leaders’ meeting.\n\nNew York Attorney General Letitia James is investigating what Nvidia’s board and senior leaders knew about chief executive Jensen Huang’s relationships and his dealings with a customer suspected by U.S. officials of diverting chips to China, the Journal reports. Investigators subpoenaed Nvidia last month, according to people familiar with the matter. An investigation does not establish wrongdoing.\n\nThe New York Times reports that Huang told lawmakers in a closed briefing that he had relationships with additional foreign nationals. The Times says there is no indication that those other women had intelligence ties. A spokesman for Huang said his congressional testimony was consistent. President Trump and Attorney General Todd Blanche have said there is no evidence Huang broke the law.\n\nThe question for investors is how much the scrutiny could affect a company central to the AI industry. DealBook reports that Nvidia’s shares have fallen roughly by half since their October sixth record close. The fall reflects a market confronting several uncertainties at once, including export policy and the cost and pace of the AI buildout.",
       "sources": [
         {
           "label": "The Wall Street Journal · China’s Military Orders Nvidia AI Chips Despite U.S. Bans",
@@ -33,13 +33,7 @@
         {
           "label": "WSJ The 10-Point",
           "url": "https://www.wsj.com/newsletters/the-10-point"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia’s board faces a New York investigation",
-      "narration": "New York Attorney General Letitia James is investigating what Nvidia’s board and senior leaders knew about chief executive Jensen Huang’s relationships and his dealings with a customer suspected by U.S. officials of diverting chips to China, the Journal reports. Investigators subpoenaed Nvidia last month, according to people familiar with the matter. An investigation does not establish wrongdoing.\n\nThe New York Times reports that Huang told lawmakers in a closed briefing that he had relationships with additional foreign nationals. The Times says there is no indication that those other women had intelligence ties. A spokesman for Huang said his congressional testimony was consistent. President Trump and Attorney General Todd Blanche have said there is no evidence Huang broke the law.\n\nThe question for investors is how much the scrutiny could affect a company central to the AI industry. DealBook reports that Nvidia’s shares have fallen roughly by half since their October sixth record close. The fall reflects a market confronting several uncertainties at once, including export policy and the cost and pace of the AI buildout.",
-      "sources": [
+        },
         {
           "label": "The Wall Street Journal · New York probes Nvidia over Huang",
           "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e"
@@ -51,8 +45,8 @@
       ]
     },
     {
-      "title": "The G20 closes with a Trump and Xi dinner",
-      "narration": "President Trump and China’s leader Xi Jinping had dinner at Mar-a-Lago after the G-twenty summit in Florida. It was their fourth meeting this year. Chinese state media said they discussed artificial intelligence, Taiwan and the possibility of more American chip exports. The leaders did not announce an extension of their trade truce, which is due to expire next month.\n\nThe summit itself produced trade announcements with India and Vietnam. The Journal reports that India plans to buy five hundred billion dollars of American goods over five years. The countries gave few details about the final U.S. tariff rate on Indian goods, and parts of the arrangements remain to be negotiated. Washington and Ottawa also still have unresolved trade differences.\n\nThe gathering was held at Trump’s Doral resort, with other events at Mar-a-Lago. The Times describes the spectacle around the president’s properties, including a fifteen-foot gold-leafed statue. Beyond the setting, the more consequential question is which commitments will turn into enforceable agreements.",
+      "title": "The G20 closes with trade talks and regional alliances",
+      "narration": "President Trump and China’s leader Xi Jinping had dinner at Mar-a-Lago after the G-twenty summit in Florida. It was their fourth meeting this year. Chinese state media said they discussed artificial intelligence, Taiwan and the possibility of more American chip exports. The leaders did not announce an extension of their trade truce, which is due to expire next month.\n\nThe summit itself produced trade announcements with India and Vietnam. The Journal reports that India plans to buy five hundred billion dollars of American goods over five years. The countries gave few details about the final U.S. tariff rate on Indian goods, and parts of the arrangements remain to be negotiated. Washington and Ottawa also still have unresolved trade differences.\n\nThe gathering was held at Trump’s Doral resort, with other events at Mar-a-Lago. The Times describes the spectacle around the president’s properties, including a fifteen-foot gold-leafed statue. Beyond the setting, the more consequential question is which commitments will turn into enforceable agreements.\n\nThe leaders of Canada, Mexico and Brazil met on the sidelines of the G-twenty and pledged closer cooperation on trade, security, climate and critical minerals supply chains. The Journal describes the meeting as a response to strains with Washington as well as an effort to strengthen ties among the three countries.\n\nCanada and Mexico are negotiating unresolved trade questions with the United States. Brazil has also faced American tariffs, including duties on many goods that Trump linked to the prosecution of former president Jair Bolsonaro. The three governments reaffirmed their support for a rules-based multilateral trading system.\n\nThe meeting did not produce a replacement for the enormous volume of trade with the United States. It did show how countries can use a summit hosted by Washington to coordinate their own response to American policy. The practical test will be whether the governments follow through on the areas they identified.",
       "sources": [
         {
           "label": "The Wall Street Journal, December 16 · Summit Was the Trump Show, But Many Leaders Tuned Out",
@@ -65,6 +59,10 @@
         {
           "label": "The Economist · The World in Brief",
           "url": "https://www.economist.com/the-world-in-brief"
+        },
+        {
+          "label": "The Wall Street Journal, December 16 · Canada, Mexico, Brazil Bolster Relations",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
         }
       ]
     },
@@ -88,7 +86,7 @@
     },
     {
       "title": "The House blocks the defense authorization bill",
-      "narration": "The House voted two hundred sixteen to two hundred twelve against advancing the National Defense Authorization Act, according to the Economist. The measure would set defense policy and authorize about one point one four trillion dollars for the Pentagon. The annual bill has passed every year since nineteen sixty-one.\n\nMost Democrats opposed the measure in part because they wanted more limits on the administration’s war with Iran. Four Republicans also voted against it. Texas Republican Tim Burchett complained about the short time lawmakers had to read the lengthy legislation. The reasons for the other Republican votes were less clear in the initial reporting.\n\nA failed vote does not necessarily end the bill. House leaders could try to bring a revised version back, although the year-end calendar is tight. Authorization sets policy and identifies funding levels. Congress still has separate work to do to appropriate money. The immediate question is whether leaders can find enough votes for another attempt.",
+      "narration": "The House voted two hundred sixteen to two hundred twelve against advancing the National Defense Authorization Act, according to the Economist. The measure would set defense policy and authorize about one point one four trillion dollars for the Pentagon. The annual bill has passed every year since nineteen sixty-one.\n\nMost Democrats opposed the measure in part because they wanted more limits on the administration’s war with Iran. Four Republicans also voted against it. Tennessee Republican Tim Burchett complained about the short time lawmakers had to read the lengthy legislation. The reasons for the other Republican votes were less clear in the initial reporting.\n\nA failed vote does not necessarily end the bill. House leaders could try to bring a revised version back, although the year-end calendar is tight. Authorization sets policy and identifies funding levels. Congress still has separate work to do to appropriate money. The immediate question is whether leaders can find enough votes for another attempt.",
       "sources": [
         {
           "label": "The Economist · The U.S. in Brief",
@@ -116,7 +114,7 @@
     },
     {
       "title": "How playoff football teams built their rosters",
-      "narration": "Yahoo Sports examined how much this season’s twelve College Football Playoff teams got from players who transferred in. Its analysis adapts a measure of player value to college football. By that estimate, transfers supplied roughly one-third of the value on the average playoff team.\n\nThe differences were striking. Texas Tech got about fifty-seven percent of its value from transfers and Wake Forest about fifty-four percent. Georgia was below six percent, Notre Dame around ten percent and Boise State around seventeen percent. Those three schools also recruited all five of the headline players Yahoo singled out for each team.\n\nSeven playoff teams start a quarterback who began his college career somewhere else. Transfers supplied a larger share of production at offensive skill positions than in blocking, on average. The numbers are estimates, and the results depend on how value is assigned. They offer a useful look at how different recruiting strategies can lead to the same playoff field.",
+      "narration": "Yahoo Sports examined how much this season’s twelve College Football Playoff teams got from players who transferred in. Its analysis adapts a measure of player value to college football. By that estimate, transfers supplied roughly one-third of the value on the average playoff team.\n\nThe differences were striking. Texas Tech got about fifty-seven percent of its value from transfers and Wake Forest about fifty-four percent. Georgia was below six percent, Notre Dame around ten percent and Boise State around seventeen percent. Those three schools also recruited all five of the headline players Yahoo singled out for each team.\n\nSeven playoff teams start a quarterback who began his college career somewhere else. Transfers supplied a larger share of production at offensive skill positions than in blocking, on average. The numbers are estimates, and the results depend on how value is assigned. They offer a useful look at how different recruiting strategies can lead to the same playoff field.\n\nIn other football news, Texas Tech quarterback Thomas Castellanos was ruled ineligible shortly before the playoff game against Miami, after the NCAA won an appeal of a Kentucky court injunction.",
       "sources": [
         {
           "label": "Yahoo Sports AM · How CFP teams were built",
@@ -189,26 +187,6 @@
       ]
     },
     {
-      "title": "Dutch officials push back on U.S. chip restrictions",
-      "narration": "The Journal reports that the Netherlands is frustrated with U.S. efforts to police the chip industry’s dealings with China. The dispute reflects the importance of Dutch company A-S-M-L, whose equipment is central to advanced semiconductor manufacturing. Washington wants to restrict China’s access to certain technology, and Dutch officials have their own economic and diplomatic interests to weigh.\n\nExport controls are complicated because the supply chain crosses several countries. Restrictions on a finished chip can have consequences for the companies that supply manufacturing equipment, and governments may disagree about how far their rules should reach. The Journal describes tensions over American efforts to oversee transactions involving China.\n\nThe issue also connects to the wider G-twenty trade talks. Countries that cooperate with the United States on security still need to consider the costs to their own exporters. The result can be friction even among governments that share concerns about technology transfers.",
-      "sources": [
-        {
-          "label": "The Wall Street Journal, December 16 · The Dutch Are Mad at the U.S. For Policing China Chip Interests",
-          "url": "https://www.wsj.com/news/archive/2026/12/16"
-        }
-      ]
-    },
-    {
-      "title": "Canada, Mexico and Brazil look to deepen ties",
-      "narration": "The leaders of Canada, Mexico and Brazil met on the sidelines of the G-twenty and pledged closer cooperation on trade, security, climate and critical minerals supply chains. The Journal describes the meeting as a response to strains with Washington as well as an effort to strengthen ties among the three countries.\n\nCanada and Mexico are negotiating unresolved trade questions with the United States. Brazil has also faced American tariffs, including duties on many goods that Trump linked to the prosecution of former president Jair Bolsonaro. The three governments reaffirmed their support for a rules-based multilateral trading system.\n\nThe meeting did not produce a replacement for the enormous volume of trade with the United States. It did show how countries can use a summit hosted by Washington to coordinate their own response to American policy. The practical test will be whether the governments follow through on the areas they identified.",
-      "sources": [
-        {
-          "label": "The Wall Street Journal, December 16 · Canada, Mexico, Brazil Bolster Relations",
-          "url": "https://www.wsj.com/news/archive/2026/12/16"
-        }
-      ]
-    },
-    {
       "title": "Venezuela’s prisoner releases raise hopes and questions",
       "narration": "Venezuela’s acting president, Delcy Rodríguez, has promised to release more than a thousand activists and military officers accused of plotting against the government. Human-rights groups told the Journal that about a hundred seventy people had been freed so far, nearly half from a notorious military detention facility.\n\nThe announcement comes after Nicolás Maduro was removed in a U.S. military raid in January. Rodríguez has developed a close relationship with Washington and promised political and economic changes. Opposition leader María Corina Machado has returned to Venezuela, and some public protests are taking place with less immediate backlash than before.\n\nRights advocates caution that much of the security and judicial apparatus associated with the previous government remains in place. The distinction between a promised release and a completed one matters for families. The next measure of change will be whether remaining prisoners are freed and whether legal restrictions on those released are lifted.",
       "sources": [
@@ -237,8 +215,8 @@
       ]
     },
     {
-      "title": "AstraZeneca bets on a rare obesity treatment",
-      "narration": "AstraZeneca has agreed to buy Rhythm Pharmaceuticals for up to eleven-point-two billion dollars. The British drugmaker is offering a substantial premium to Rhythm’s share price before reports of a possible deal emerged. The Journal reports that Rhythm’s approved medicine, Imcivree, treats certain rare forms of obesity.\n\nThe acquisition gives AstraZeneca a larger position in rare diseases. It follows the company’s much bigger purchase of Alexion in twenty twenty-one. Rhythm also has other treatments in clinical development, so part of the value depends on future trial results and approvals.\n\nThe deal does not put AstraZeneca directly into the mass market for the best-known weight-loss drugs sold by Eli Lilly and Novo Nordisk. Rare genetic conditions can involve very different patients, pricing and research needs. For investors, the question is how much the approved drug and the development pipeline can contribute over time.",
+      "title": "AstraZeneca expands in rare obesity while Pfizer faces patent losses",
+      "narration": "AstraZeneca has agreed to buy Rhythm Pharmaceuticals for up to eleven-point-two billion dollars. The British drugmaker is offering a substantial premium to Rhythm’s share price before reports of a possible deal emerged. The Journal reports that Rhythm’s approved medicine, Imcivree, treats certain rare forms of obesity.\n\nThe acquisition gives AstraZeneca a larger position in rare diseases. It follows the company’s much bigger purchase of Alexion in twenty twenty-one. Rhythm also has other treatments in clinical development, so part of the value depends on future trial results and approvals.\n\nThe deal does not put AstraZeneca directly into the mass market for the best-known weight-loss drugs sold by Eli Lilly and Novo Nordisk. Rare genetic conditions can involve very different patients, pricing and research needs. For investors, the question is how much the approved drug and the development pipeline can contribute over time.\n\nPfizer expects lower revenue and adjusted earnings in twenty twenty-seven as the loss of exclusivity on older products outweighs gains from newer medicines. The company projected adjusted earnings of two dollars and seventy cents to two dollars and ninety cents a share, compared with its twenty twenty-six forecast of two dollars and ninety-five cents to three dollars and five cents.\n\nPfizer said the loss of exclusivity could reduce revenue by about five billion dollars. Softer demand for Covid products, pricing pressures and currency effects add to the challenge. The company expects growth from recently launched and acquired products, but that growth will not fully offset the headwinds in its forecast.\n\nPatent expirations are a recurring problem for large drugmakers. Once competitors can enter, prices and market share often fall. The question for Pfizer is whether its newer portfolio can grow quickly enough to replace the revenue coming off exclusivity.",
       "sources": [
         {
           "label": "AstraZeneca · acquisition presentation",
@@ -247,13 +225,7 @@
         {
           "label": "The Wall Street Journal, December 16 · AstraZeneca to Buy Rhythm",
           "url": "https://www.wsj.com/news/archive/2026/12/16"
-        }
-      ]
-    },
-    {
-      "title": "Pfizer sees patent losses weighing on 2027",
-      "narration": "Pfizer expects lower revenue and adjusted earnings in twenty twenty-seven as the loss of exclusivity on older products outweighs gains from newer medicines. The company projected adjusted earnings of two dollars and seventy cents to two dollars and ninety cents a share, compared with its twenty twenty-six forecast of two dollars and ninety-five cents to three dollars and five cents.\n\nPfizer said the loss of exclusivity could reduce revenue by about five billion dollars. Softer demand for Covid products, pricing pressures and currency effects add to the challenge. The company expects growth from recently launched and acquired products, but that growth will not fully offset the headwinds in its forecast.\n\nPatent expirations are a recurring problem for large drugmakers. Once competitors can enter, prices and market share often fall. The question for Pfizer is whether its newer portfolio can grow quickly enough to replace the revenue coming off exclusivity.",
-      "sources": [
+        },
         {
           "label": "The Wall Street Journal, December 16 · Pfizer Lowers 2027 Forecast",
           "url": "https://www.wsj.com/news/archive/2026/12/16"
@@ -325,30 +297,6 @@
         {
           "label": "WSJ The 10-Point",
           "url": "https://www.wsj.com/newsletters/the-10-point"
-        }
-      ]
-    },
-    {
-      "title": "Japan’s trade figures show a widening deficit",
-      "narration": "Japan’s exports rose eleven-point-five percent in November from a year earlier, down from twenty-point-five percent growth in October, according to the Economist. The result was weaker than analysts expected. Export volumes fell, suggesting that higher prices accounted for much of the increase in the value of shipments.\n\nImports rose twenty-seven-point-five percent, widening the trade deficit to about one-point-two trillion yen. The figures arrive as central banks in several major economies prepare to set rates this week. Japan’s business activity had been relatively strong in the latest purchasing managers’ readings, while activity in France contracted sharply.\n\nThe distinction between the value and volume of exports is useful here. Higher prices can make the headline export number look healthy even when fewer goods are moving. Policymakers will be watching whether domestic demand and wages can support growth if external demand softens.",
-      "sources": [
-        {
-          "label": "The Economist · Business in Brief, December 16",
-          "url": "https://www.economist.com/business"
-        }
-      ]
-    },
-    {
-      "title": "Lionel Messi wins a third straight MLS MVP",
-      "narration": "Lionel Messi has been named Major League Soccer’s most valuable player for the third consecutive season, Yahoo Sports reports. He is the first player to win the award three times. Before Messi, the only repeat winner was Kansas City’s Preki, who won in nineteen ninety-seven and two thousand three.\n\nThe award adds another distinction to a career that has already produced a long list of individual honors. It also underlines how unusual sustained dominance can be in a league where the award has historically gone to many different players.\n\nElsewhere in football, Texas Tech quarterback Thomas Castellanos was ruled ineligible just days before the Red Raiders’ playoff game against Miami, after the NCAA won an appeal of a Kentucky court injunction. The timing leaves Texas Tech with a significant roster decision as the playoff begins.",
-      "sources": [
-        {
-          "label": "Yahoo Sports AM · How CFP teams were built",
-          "url": "https://sports.yahoo.com/"
-        },
-        {
-          "label": "The Wall Street Journal, December 16 · College football coverage",
-          "url": "https://www.wsj.com/news/archive/2026/12/16"
         }
       ]
     }
