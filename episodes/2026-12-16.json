@@ -1,0 +1,357 @@
+{
+  "title": "W-E Pod — Wednesday, December 16, 2026",
+  "summary": "The charges in the Alex Pretti case, Nvidia and China, the G20 aftermath, a quiet hiring freeze, markets, health and college football.",
+  "intro": "This is W-E Pod for Wednesday, December sixteenth. Today we begin in Minneapolis, then look at the widening scrutiny of Nvidia, what came out of the G-twenty summit, and why artificial intelligence may be changing hiring before it changes the layoff numbers. We’ll also get to the markets, medicine, and college football.",
+  "target_minutes": 21,
+  "stories": [
+    {
+      "title": "Minnesota charges a federal agent in Alex Pretti’s death",
+      "narration": "Minnesota prosecutors have charged Border Patrol agent Jesus Ochoa with second-degree murder in the January shooting death of Alex Pretti, a thirty-seven-year-old intensive-care nurse. The Hennepin County attorney’s office filed two counts, one alleging intentional murder without premeditation and the other alleging felony murder. A nationwide arrest warrant has been issued. The charges are allegations, and Ochoa is entitled to a presumption of innocence.\n\nThe Wall Street Journal reports that bystander footage showed Pretti recording federal officers during the Minneapolis immigration operation. Prosecutors say he intervened when an officer shoved a woman. Several officers then restrained him. According to the complaint, another agent removed the legally carried handgun from Pretti’s waistband before Ochoa fired. Prosecutors allege Ochoa fired additional shots after Pretti fell. The other officer who fired has not been charged.\n\nThe Department of Homeland Security has asserted that federal officers acting in their official duties should be investigated and charged by federal authorities. That dispute could shape the case. The Economist notes that federal officers can seek to move a state prosecution into federal court and may raise an immunity defense. Pretti’s parents have also asked the federal government to release evidence they say has been withheld from local prosecutors.",
+      "sources": [
+        {
+          "label": "Hennepin County Attorney’s Office · charges and complaint",
+          "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+        },
+        {
+          "label": "The Wall Street Journal, December 16 · Agent Who Shot Pretti Charged With Murder",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "The Economist · The U.S. in Brief",
+          "url": "https://www.economist.com/the-world-in-brief"
+        }
+      ]
+    },
+    {
+      "title": "Chinese military organizations keep seeking Nvidia chips",
+      "narration": "The Wall Street Journal’s lead China story draws on previously unpublished research from two American think tanks. Researchers examined procurement records and other government documents. They found repeated orders for Nvidia products by Chinese military organizations and affiliated companies, despite U.S. restrictions on selling advanced technology to the Chinese military.\n\nThe reporting points to a distinction between the broad public debate over the most powerful chips and the practical availability of other products. Some of the chips in the records fall below the thresholds for broader U.S. export controls. The Journal says requests range from relatively ordinary graphics processors to products intended for artificial intelligence research. An order in a procurement document does not by itself establish that a buyer received the equipment.\n\nWashington faces a difficult policy choice. Expanding restrictions could slow access to American technology, while also inviting retaliation over materials that manufacturers need. The story is especially timely because the U.S. and China are discussing future chip sales as the two countries’ leaders meet.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · China’s Military Orders Nvidia AI Chips Despite U.S. Bans",
+          "url": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6"
+        },
+        {
+          "label": "WSJ The 10-Point",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia’s board faces a New York investigation",
+      "narration": "New York Attorney General Letitia James is investigating what Nvidia’s board and senior leaders knew about chief executive Jensen Huang’s relationships and his dealings with a customer suspected by U.S. officials of diverting chips to China, the Journal reports. Investigators subpoenaed Nvidia last month, according to people familiar with the matter. An investigation does not establish wrongdoing.\n\nThe New York Times reports that Huang told lawmakers in a closed briefing that he had relationships with additional foreign nationals. The Times says there is no indication that those other women had intelligence ties. A spokesman for Huang said his congressional testimony was consistent. President Trump and Attorney General Todd Blanche have said there is no evidence Huang broke the law.\n\nThe question for investors is how much the scrutiny could affect a company central to the AI industry. DealBook reports that Nvidia’s shares have fallen roughly by half since their October sixth record close. The fall reflects a market confronting several uncertainties at once, including export policy and the cost and pace of the AI buildout.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · New York probes Nvidia over Huang",
+          "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e"
+        },
+        {
+          "label": "The New York Times · DealBook, December 16",
+          "url": "https://www.nytimes.com/newsletters/dealbook"
+        }
+      ]
+    },
+    {
+      "title": "The G20 closes with a Trump and Xi dinner",
+      "narration": "President Trump and China’s leader Xi Jinping had dinner at Mar-a-Lago after the G-twenty summit in Florida. It was their fourth meeting this year. Chinese state media said they discussed artificial intelligence, Taiwan and the possibility of more American chip exports. The leaders did not announce an extension of their trade truce, which is due to expire next month.\n\nThe summit itself produced trade announcements with India and Vietnam. The Journal reports that India plans to buy five hundred billion dollars of American goods over five years. The countries gave few details about the final U.S. tariff rate on Indian goods, and parts of the arrangements remain to be negotiated. Washington and Ottawa also still have unresolved trade differences.\n\nThe gathering was held at Trump’s Doral resort, with other events at Mar-a-Lago. The Times describes the spectacle around the president’s properties, including a fifteen-foot gold-leafed statue. Beyond the setting, the more consequential question is which commitments will turn into enforceable agreements.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · Summit Was the Trump Show, But Many Leaders Tuned Out",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "The New York Times · At the G20 summit",
+          "url": "https://www.nytimes.com/section/briefing"
+        },
+        {
+          "label": "The Economist · The World in Brief",
+          "url": "https://www.economist.com/the-world-in-brief"
+        }
+      ]
+    },
+    {
+      "title": "Russia and Ukraine begin a large prisoner exchange",
+      "narration": "Russia and Ukraine have begun their largest prisoner exchange of the war. Five hundred people from each side were exchanged in Belarus, and the Economist reported that more than three thousand prisoners in total were expected to be exchanged by the end of Wednesday. The United States helped broker the arrangement.\n\nThe exchange followed the latest round of peace talks in November. It is a concrete result for the families waiting for news, even as the larger negotiations remain unsettled. The Journal reports that European leaders at the G-twenty criticized Russia’s war and pledged continued support for Ukraine. Vladimir Putin joined by video. Ukrainian President Volodymyr Zelensky was not invited.\n\nTrump suggested Zelensky should step down if that would help end the war. Zelensky had earlier said he would be willing to leave if it brought peace. The exchange offers a limited indication that the sides can implement an agreement while fighting continues. It leaves the central disagreements over territory and security unresolved.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · Moscow, Kyiv Swap Prisoners",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "The Economist · The World in Brief",
+          "url": "https://www.economist.com/the-world-in-brief"
+        },
+        {
+          "label": "The New York Times · At the G20 summit",
+          "url": "https://www.nytimes.com/section/briefing"
+        }
+      ]
+    },
+    {
+      "title": "The House blocks the defense authorization bill",
+      "narration": "The House voted two hundred sixteen to two hundred twelve against advancing the National Defense Authorization Act, according to the Economist. The measure would set defense policy and authorize about one point one four trillion dollars for the Pentagon. The annual bill has passed every year since nineteen sixty-one.\n\nMost Democrats opposed the measure in part because they wanted more limits on the administration’s war with Iran. Four Republicans also voted against it. Texas Republican Tim Burchett complained about the short time lawmakers had to read the lengthy legislation. The reasons for the other Republican votes were less clear in the initial reporting.\n\nA failed vote does not necessarily end the bill. House leaders could try to bring a revised version back, although the year-end calendar is tight. Authorization sets policy and identifies funding levels. Congress still has separate work to do to appropriate money. The immediate question is whether leaders can find enough votes for another attempt.",
+      "sources": [
+        {
+          "label": "The Economist · The U.S. in Brief",
+          "url": "https://www.economist.com/the-world-in-brief"
+        },
+        {
+          "label": "The Wall Street Journal, December 16 · Washington coverage",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    },
+    {
+      "title": "College sports bill passes the House with new limits",
+      "narration": "The House has passed a revised Protect College Sports Act after an earlier version stalled last week. The measure would establish national rules for athlete compensation and transfers and give college sports organizations some protection from antitrust lawsuits. The Senate passed an earlier version in October, so senators must now decide whether to accept the House changes.\n\nThe revisions add a limit on international athletes as a share of a team roster and cap a fired coach’s buyout at one year of base salary. The Journal reports that major college football programs owe fired coaches around one hundred fifty million dollars in buyouts this season alone. Michigan’s coaching change helped illustrate why lawmakers are focused on those contracts.\n\nSupporters say a national framework could reduce the legal uncertainty schools face. Critics worry about restrictions on athletes’ earning opportunities and movement. The measure has not become law, and the new limits could make the Senate’s final decision harder.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · Protect College Sports Act Faces a Tight Senate Deadline",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "Associated Press · House passes revised college sports bill",
+          "url": "https://apnews.com/article/20e3ee484d0ce86b483244d8fc14ca28"
+        }
+      ]
+    },
+    {
+      "title": "How playoff football teams built their rosters",
+      "narration": "Yahoo Sports examined how much this season’s twelve College Football Playoff teams got from players who transferred in. Its analysis adapts a measure of player value to college football. By that estimate, transfers supplied roughly one-third of the value on the average playoff team.\n\nThe differences were striking. Texas Tech got about fifty-seven percent of its value from transfers and Wake Forest about fifty-four percent. Georgia was below six percent, Notre Dame around ten percent and Boise State around seventeen percent. Those three schools also recruited all five of the headline players Yahoo singled out for each team.\n\nSeven playoff teams start a quarterback who began his college career somewhere else. Transfers supplied a larger share of production at offensive skill positions than in blocking, on average. The numbers are estimates, and the results depend on how value is assigned. They offer a useful look at how different recruiting strategies can lead to the same playoff field.",
+      "sources": [
+        {
+          "label": "Yahoo Sports AM · How CFP teams were built",
+          "url": "https://sports.yahoo.com/college-football/"
+        },
+        {
+          "label": "The Wall Street Journal, December 16 · College football coverage",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    },
+    {
+      "title": "Buffalo’s Josh Allen finds his rhythm",
+      "narration": "Buffalo’s Josh Allen helped turn a difficult Sunday night against Green Bay into a forty to thirty-seven comeback win. After throwing an interception, Allen led five consecutive touchdown drives. He threw four touchdown passes and ran for the winning score, the Journal reports.\n\nThe turnaround came after a stretch in which Allen had thrown an interception in seven straight games. The Bills had kept winning many of them, but the offensive problems became harder to overlook after an upset loss to New England. Against Green Bay, Allen concentrated on shorter throws and quick decisions. He completed twenty-eight of thirty passes that traveled fifteen yards or less downfield and missed all four longer attempts.\n\nHe also used his legs, including a late quarterback sneak. Buffalo’s performance showed how much an offense can gain by staying on schedule and letting its quarterback create extra yards. For the Chiefs and the rest of the AFC, it was a reminder of what a productive Allen can do.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · Josh Allen Breaks Out of Funk",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "Yahoo Sports · NFL coverage",
+          "url": "https://sports.yahoo.com/nfl/"
+        }
+      ]
+    },
+    {
+      "title": "The Dow and Nasdaq give back their year’s gains",
+      "narration": "Tuesday was a rough day on Wall Street. The Dow fell about one-point-six percent, and the Nasdaq composite dropped about nine-tenths of a percent. Both finished below where they began the year. The S and P five hundred fell one-point-three percent to six thousand eight hundred ninety-three, though it remained slightly ahead for the year.\n\nInvestors were weighing inflation and the huge spending required for artificial intelligence. Core producer prices rose more than expected, the Times reports. Higher costs can squeeze corporate margins if companies cannot raise prices, and persistent inflation can make further interest-rate increases more likely. Market expectations about the next Federal Reserve meeting shifted accordingly.\n\nOracle rose after its earnings report, but that gain did not reverse the wider weakness. The market has become more sensitive to how quickly AI investments generate cash. A single session cannot settle the question, and the indexes may move again before year-end.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · Nasdaq, Dow Erase All Gains For 2026",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "The New York Times · DealBook, December 16",
+          "url": "https://www.nytimes.com/section/briefing"
+        },
+        {
+          "label": "The Economist · Business in Brief",
+          "url": "https://www.economist.com/business"
+        }
+      ]
+    },
+    {
+      "title": "AI’s quiet effect on hiring",
+      "narration": "The Journal reports that artificial intelligence is reducing job opportunities in ways that are easy to miss. Some employers leave vacancies unfilled, hold staffing levels steady or stretch out interviews. A position that never opens produces no layoff announcement, yet it can be a real loss for someone looking for work.\n\nServiceNow’s chief executive said the company would have added about ninety-five hundred employees this year under its earlier pattern of growth. Instead, he said, productivity improvements helped keep head count roughly flat. The company had expanded its workforce by double-digit percentages in each of the preceding five years.\n\nThe effects differ across workers. A study cited by the Journal found a decline of a hundred fifty-nine thousand entry-level jobs in the two and a half years after ChatGPT’s release, concentrated in certain occupations. That timing alone cannot prove AI caused the entire decline. The broader labor market also matters. The Journal’s reporting describes employees who took on extra duties and found the workload exhausting, even with new tools.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · AI Spurs A Silent Hiring Freeze",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "WSJ The 10-Point · hiring freeze",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "China’s domestic economy loses momentum",
+      "narration": "China’s latest official figures show a weakening domestic economy even as exports remain strong. Retail sales rose only half a percent in November from a year earlier. Fixed-asset investment fell eight-point-nine percent over the first eleven months, compared with a year earlier. Property investment dropped twenty-two-point-one percent over the same period.\n\nThe Journal reports that real estate accounted for about seventy percent of Chinese family wealth before the downturn began in twenty twenty-one, according to a Nomura research note. Falling home values have hurt household confidence. Local governments that relied on land sales have also lost an important source of revenue.\n\nChina is on track to exceed last year’s enormous trade surplus. Export strength supports factories, while weak spending at home leaves more production looking for buyers abroad. That puts pressure on trading partners and complicates the government’s effort to make domestic consumption a stronger source of growth.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · China’s Economy Sputters Further",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "The Economist · Business in Brief",
+          "url": "https://www.economist.com/business"
+        }
+      ]
+    },
+    {
+      "title": "Dutch officials push back on U.S. chip restrictions",
+      "narration": "The Journal reports that the Netherlands is frustrated with U.S. efforts to police the chip industry’s dealings with China. The dispute reflects the importance of Dutch company A-S-M-L, whose equipment is central to advanced semiconductor manufacturing. Washington wants to restrict China’s access to certain technology, and Dutch officials have their own economic and diplomatic interests to weigh.\n\nExport controls are complicated because the supply chain crosses several countries. Restrictions on a finished chip can have consequences for the companies that supply manufacturing equipment, and governments may disagree about how far their rules should reach. The Journal describes tensions over American efforts to oversee transactions involving China.\n\nThe issue also connects to the wider G-twenty trade talks. Countries that cooperate with the United States on security still need to consider the costs to their own exporters. The result can be friction even among governments that share concerns about technology transfers.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · The Dutch Are Mad at the U.S. For Policing China Chip Interests",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    },
+    {
+      "title": "Canada, Mexico and Brazil look to deepen ties",
+      "narration": "The leaders of Canada, Mexico and Brazil met on the sidelines of the G-twenty and pledged closer cooperation on trade, security, climate and critical minerals supply chains. The Journal describes the meeting as a response to strains with Washington as well as an effort to strengthen ties among the three countries.\n\nCanada and Mexico are negotiating unresolved trade questions with the United States. Brazil has also faced American tariffs, including duties on many goods that Trump linked to the prosecution of former president Jair Bolsonaro. The three governments reaffirmed their support for a rules-based multilateral trading system.\n\nThe meeting did not produce a replacement for the enormous volume of trade with the United States. It did show how countries can use a summit hosted by Washington to coordinate their own response to American policy. The practical test will be whether the governments follow through on the areas they identified.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · Canada, Mexico, Brazil Bolster Relations",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    },
+    {
+      "title": "Venezuela’s prisoner releases raise hopes and questions",
+      "narration": "Venezuela’s acting president, Delcy Rodríguez, has promised to release more than a thousand activists and military officers accused of plotting against the government. Human-rights groups told the Journal that about a hundred seventy people had been freed so far, nearly half from a notorious military detention facility.\n\nThe announcement comes after Nicolás Maduro was removed in a U.S. military raid in January. Rodríguez has developed a close relationship with Washington and promised political and economic changes. Opposition leader María Corina Machado has returned to Venezuela, and some public protests are taking place with less immediate backlash than before.\n\nRights advocates caution that much of the security and judicial apparatus associated with the previous government remains in place. The distinction between a promised release and a completed one matters for families. The next measure of change will be whether remaining prisoners are freed and whether legal restrictions on those released are lifted.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · Venezuelans Sense Hint of Democracy",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "The New York Times · The latest news",
+          "url": "https://www.nytimes.com/section/briefing"
+        }
+      ]
+    },
+    {
+      "title": "FDA approves a broad cancer screening blood test",
+      "narration": "The Food and Drug Administration has approved Galleri, a prescription blood test designed to look for signals from multiple cancers in adults fifty and older who are not already being evaluated for suspected cancer. Developer Grail says the test can look for signs associated with about a hundred cancer types and suggest where a signal originated.\n\nThe Journal reports that the test could help identify cancers for which routine screening options are limited. Its approval comes with an important evidence question. Studies have shown that it can detect cancer signals, but no study has shown that screening with Galleri reduces cancer deaths across a wider population. False positives can lead to follow-up testing, and a negative result cannot rule out cancer.\n\nGrail said it would lower the self-pay price to seven hundred ninety-nine dollars from nine hundred forty-nine. Insurance coverage remains uncertain. The FDA says the test is intended to complement recommended screening for individual cancers. A clinician can help patients weigh the potential benefits and limitations.",
+      "sources": [
+        {
+          "label": "FDA · Galleri approval and intended use",
+          "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
+        },
+        {
+          "label": "The Wall Street Journal, December 16 · Blood Test That Looks for Many Cancer Types Gets FDA Approval",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    },
+    {
+      "title": "AstraZeneca bets on a rare obesity treatment",
+      "narration": "AstraZeneca has agreed to buy Rhythm Pharmaceuticals for up to eleven-point-two billion dollars. The British drugmaker is offering a substantial premium to Rhythm’s share price before reports of a possible deal emerged. The Journal reports that Rhythm’s approved medicine, Imcivree, treats certain rare forms of obesity.\n\nThe acquisition gives AstraZeneca a larger position in rare diseases. It follows the company’s much bigger purchase of Alexion in twenty twenty-one. Rhythm also has other treatments in clinical development, so part of the value depends on future trial results and approvals.\n\nThe deal does not put AstraZeneca directly into the mass market for the best-known weight-loss drugs sold by Eli Lilly and Novo Nordisk. Rare genetic conditions can involve very different patients, pricing and research needs. For investors, the question is how much the approved drug and the development pipeline can contribute over time.",
+      "sources": [
+        {
+          "label": "AstraZeneca · acquisition presentation",
+          "url": "https://www.astrazeneca.com/content/dam/az/Investor_Relations/events/AstraZeneca-to-acquire-rhythm-pharmaceuticals-presentation-20261215.pdf"
+        },
+        {
+          "label": "The Wall Street Journal, December 16 · AstraZeneca to Buy Rhythm",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    },
+    {
+      "title": "Pfizer sees patent losses weighing on 2027",
+      "narration": "Pfizer expects lower revenue and adjusted earnings in twenty twenty-seven as the loss of exclusivity on older products outweighs gains from newer medicines. The company projected adjusted earnings of two dollars and seventy cents to two dollars and ninety cents a share, compared with its twenty twenty-six forecast of two dollars and ninety-five cents to three dollars and five cents.\n\nPfizer said the loss of exclusivity could reduce revenue by about five billion dollars. Softer demand for Covid products, pricing pressures and currency effects add to the challenge. The company expects growth from recently launched and acquired products, but that growth will not fully offset the headwinds in its forecast.\n\nPatent expirations are a recurring problem for large drugmakers. Once competitors can enter, prices and market share often fall. The question for Pfizer is whether its newer portfolio can grow quickly enough to replace the revenue coming off exclusivity.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · Pfizer Lowers 2027 Forecast",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        },
+        {
+          "label": "The Economist · The World in Brief",
+          "url": "https://www.economist.com/the-world-in-brief"
+        }
+      ]
+    },
+    {
+      "title": "French regulators fine Meta over advertising practices",
+      "narration": "France’s competition authority has fined Meta two hundred seventy-five million euros, saying the company abused its dominant position in online display advertising on social media. The Journal reports that the case began in twenty twenty-two after a complaint from the ad-verification company then known as Adloox.\n\nIndependent verification firms help advertisers and agencies assess how their spending performs. The regulator said Meta imposed unfair conditions on firms seeking access to its platforms. It had introduced interim measures in twenty twenty-three, and Meta later changed aspects of its partnership program.\n\nMeta said it was disappointed by the decision and would consider its options. The case illustrates how access to a large advertising platform can affect both advertisers and the smaller businesses that provide measurement services. The regulator’s decision closes this proceeding, although the company may still challenge it.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · France Fines Meta Nearly $300 Million Over Ads",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    },
+    {
+      "title": "GM promotes an executive seen as a possible successor",
+      "narration": "General Motors has expanded the responsibilities of product chief Sterling Anderson, whom investors and people inside the company have viewed as a possible future chief executive. The moves take effect January eleventh. Veteran executive Mark Reuss is also being promoted to vice chairman.\n\nAnderson previously worked at Tesla, where he led development of the Model X and worked on its driver-assistance technology. GM has been trying to strengthen its technology leadership while managing the demands of a large traditional automaker. The Journal reports that Reuss and finance chief Paul Jacobson have also been considered potential candidates for the top job.\n\nChief executive Mary Barra has said she is not retiring imminently. The changes therefore do not establish a succession date. They do offer a view of the experience GM is positioning for future leadership as the company works through its product and technology plans.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · GM Elevates Former Tesla Executive",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    },
+    {
+      "title": "A soldier testifies about a prediction-market case",
+      "narration": "Army Master Sergeant Gannon Van Dyke testified in Manhattan federal court that he used public information to bet on the capture of Venezuelan leader Nicolás Maduro. Prosecutors allege that he used confidential information obtained through his military work and made more than four hundred thousand dollars on a series of prediction-market trades. He faces five charges and has denied using classified information.\n\nVan Dyke told jurors he had read newspaper articles and President Trump’s social-media posts. He said a teammate introduced him to the market and that he stopped betting after Maduro was captured. Prosecutors say the timing and his access to information support their case.\n\nThe Journal describes this as the first case of its kind involving prediction-market trades to reach trial. The jury is expected to deliberate this week. The testimony is one side of a disputed account, and the verdict remains open.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal, December 16 · Soldier: Bets Used Public Information",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    },
+    {
+      "title": "New York City moves against personalized pricing",
+      "narration": "New York City has passed a law banning a form of personalized pricing, the Economist reports. The practice uses information about individual consumers to offer different prices for the same item. Seattle passed a similar ban in October, and other jurisdictions are considering restrictions.\n\nThe concern is that a retailer could infer how much a particular person is willing to pay and charge that person more. The issue becomes harder to evaluate when prices also change for ordinary reasons, such as demand, timing or a publicly offered discount. The details of what a law covers will matter to businesses and consumers.\n\nThe Economist also points to Disney World as an example of how businesses segment customers through different products and prices. That broader pricing strategy can be visible to everyone. Personalized prices based on personal data raise a separate question about what information a seller should be allowed to use.",
+      "sources": [
+        {
+          "label": "The Economist · Business in Brief, December 16",
+          "url": "https://www.economist.com/business"
+        }
+      ]
+    },
+    {
+      "title": "Aviation regulators investigate reports of blue residue",
+      "narration": "The Journal reports that pilots and regulators are checking small aircraft for a blue residue associated with possible engine power loss. Its investigation identified roughly eight thousand planes that could be affected. Flight schools, private pilots and organizations operating large fleets have been paying attention to the issue.\n\nThe Civil Air Patrol sent a notice to more than five thousand pilots in early December about the potential for power fluctuations. European and other aviation authorities said they were investigating reports or planning to do so. The Federal Aviation Administration has said manufacturers have taken interim steps and that it will act if needed to protect the flying public.\n\nThe reporting does not mean every aircraft in the affected population has experienced a failure. The immediate issue is how widely the problem occurs and what the regulators and manufacturers conclude about its cause. We’ll leave any aircraft-specific action to the official safety guidance.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Hunt for Mystery Blue Goo",
+          "url": "https://www.wsj.com/business/airlines/hunt-for-mystery-blue-goo-in-small-planes-grips-pilots-and-regulators-a6099686"
+        }
+      ]
+    },
+    {
+      "title": "The debate over the future of academic tenure",
+      "narration": "The Journal’s 10-Point newsletter highlights the long decline in tenure-track employment. It points to financial pressures from smaller generations of college applicants, skepticism about tuition costs and political disputes over faculty governance. Some states have restricted tenure protections at public institutions.\n\nSupporters argue that job security helps faculty pursue research and teach controversial subjects without fear of retaliation. Critics argue that tenure can make it difficult to address poor performance and can reinforce ideological conformity. The mix of pressures varies by institution, and a decline in tenure-track hiring does not mean tenure has disappeared everywhere.\n\nFor students, one practical question is how changes in staffing affect access to instructors, advising and the continuity of programs. Colleges also have to balance budgets and decide how much of their teaching will be done by full-time faculty. The newsletter’s summary raises the issue, and the Journal’s longer reporting explores the national trend.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · U.S. College University Tenure Track",
+          "url": "https://www.wsj.com/us-news/education/us-college-university-tenure-track-8c029ef2"
+        },
+        {
+          "label": "WSJ The 10-Point",
+          "url": "https://www.wsj.com/newsletters/the-10-point"
+        }
+      ]
+    },
+    {
+      "title": "Japan’s trade figures show a widening deficit",
+      "narration": "Japan’s exports rose eleven-point-five percent in November from a year earlier, down from twenty-point-five percent growth in October, according to the Economist. The result was weaker than analysts expected. Export volumes fell, suggesting that higher prices accounted for much of the increase in the value of shipments.\n\nImports rose twenty-seven-point-five percent, widening the trade deficit to about one-point-two trillion yen. The figures arrive as central banks in several major economies prepare to set rates this week. Japan’s business activity had been relatively strong in the latest purchasing managers’ readings, while activity in France contracted sharply.\n\nThe distinction between the value and volume of exports is useful here. Higher prices can make the headline export number look healthy even when fewer goods are moving. Policymakers will be watching whether domestic demand and wages can support growth if external demand softens.",
+      "sources": [
+        {
+          "label": "The Economist · Business in Brief, December 16",
+          "url": "https://www.economist.com/business"
+        }
+      ]
+    },
+    {
+      "title": "Lionel Messi wins a third straight MLS MVP",
+      "narration": "Lionel Messi has been named Major League Soccer’s most valuable player for the third consecutive season, Yahoo Sports reports. He is the first player to win the award three times. Before Messi, the only repeat winner was Kansas City’s Preki, who won in nineteen ninety-seven and two thousand three.\n\nThe award adds another distinction to a career that has already produced a long list of individual honors. It also underlines how unusual sustained dominance can be in a league where the award has historically gone to many different players.\n\nElsewhere in football, Texas Tech quarterback Thomas Castellanos was ruled ineligible just days before the Red Raiders’ playoff game against Miami, after the NCAA won an appeal of a Kentucky court injunction. The timing leaves Texas Tech with a significant roster decision as the playoff begins.",
+      "sources": [
+        {
+          "label": "Yahoo Sports AM · How CFP teams were built",
+          "url": "https://sports.yahoo.com/"
+        },
+        {
+          "label": "The Wall Street Journal, December 16 · College football coverage",
+          "url": "https://www.wsj.com/news/archive/2026/12/16"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s W-E Pod for Wednesday, December sixteenth. The full script and source links are saved in the W-E Pod repository. Thanks for listening, and we’ll be back with the next edition."
+}
