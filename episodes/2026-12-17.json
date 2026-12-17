@@ -1,0 +1,309 @@
+{
+  "title": "W-E Pod · December 17, 2026",
+  "summary": "Thirty stories on the Fed, Washington, global affairs, business, technology and football, with Greg Ip’s economic analysis.",
+  "intro": "Welcome to the W E Pod for Thursday, December seventeenth. Today, Greg Ip on the Federal Reserve and the politics of interest rates, new reporting on Commerce Secretary Howard Lutnick, and a look at the pressures reshaping Cuba. We have thirty stories, including football at the end. You’ll find the reporting linked in the show notes. Let’s get started.",
+  "target_minutes": 30,
+  "stories": [
+    {
+      "title": "Greg Ip on pressure on the Fed",
+      "narration": "Treasury Secretary Scott Bessent is again making the case for lower interest rates, pointing to signs of weakness in parts of the economy. In his WSJ Economics newsletter, Greg Ip traces how the argument has changed. In January, Bessent wanted the Fed to help spur investment. In April, he argued that inflation was coming down. Since then, core inflation has risen, with price pressures spreading beyond energy and artificial intelligence. Fed Chair Kevin Warsh has raised rates twice since taking the job in May. Ip sees a risk in the political pressure itself. Officials might feel compelled to demonstrate their independence by taking a tougher stance than they otherwise would. That is a possibility he raises, not a claim about what motivated any particular vote. The practical issue for borrowers and investors is that repeated public demands can make it harder to tell whether a rate decision reflects the economic data. The Fed’s credibility is part of what makes its inflation policy work. Bessent has continued to press the case even as the Fed has raised rates. President Trump has blamed the central bank for the falling stock market, and trade adviser Peter Navarro has singled out Warsh in his criticism. Ip points out that Warsh has also been in regular contact with the president. The question is whether that access gives the Fed room to act or creates more doubts about its independence.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Greg Ip on pressure on the Fed",
+          "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178"
+        }
+      ]
+    },
+    {
+      "title": "Energy costs reach beyond the gas pump",
+      "narration": "One of the most interesting pieces of evidence in Greg Ip’s newsletter comes from a Federal Reserve staff paper. The researchers estimate that higher prices for refined petroleum products since January have already added about four tenths of a percentage point to core personal consumption expenditures inflation. Core inflation excludes food and energy prices directly, but businesses still pay for diesel, shipping and other energy-intensive inputs. Those costs can show up in the prices of goods and services that remain in the core measure. Ip notes that refined-product prices have come down since September. If they had stayed at September’s level, the paper suggested the indirect effect would grow further. This helps explain why central bankers face a tricky judgment when energy prices jump. The persistence and spread of the shock matter, especially when inflation was already proving stubborn. The measure the researchers used is the personal consumption expenditures price index, which the Fed watches closely. The finding also illustrates why simply subtracting the energy component does not remove every consequence of an oil shock from the inflation data.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Energy costs reach beyond the gas pump",
+          "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178"
+        }
+      ]
+    },
+    {
+      "title": "The recession and America’s birthrate",
+      "narration": "Another piece of research highlighted by Ip looks back at the financial crisis. The U.S. fertility rate fell from about 2.1 children per woman in 2007 to 1.9 in 2013, and it kept falling afterward. By 2025 it was around 1.6. Researchers led by Geer Ang at UCLA estimate that the 2007-to-2009 recession explains roughly a quarter of the overall decline they study. Their finding points especially to Hispanic women. They suggest the collapse in construction employment, which hit Hispanic men particularly hard, may help explain the pattern. That is a proposed explanation rather than proof of what drove every family’s decision. The research offers a reminder that a downturn can leave a mark on household decisions long after the unemployment numbers improve. The researchers estimate that Hispanic women accounted for about forty-nine percent of the decline between 2007 and 2019, despite representing about eighteen percent of women of childbearing age. Ip emphasizes that the pattern is concentrated, which is why the construction downturn is relevant to the researchers’ interpretation.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The recession and America’s birthrate",
+          "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178"
+        }
+      ]
+    },
+    {
+      "title": "Corporate boards and the Epstein files",
+      "narration": "Greg Ip also highlights research on the network of corporate executives and directors mentioned in the Epstein files. The researchers examined nearly 100,000 chief executives and people who served on U.S. corporate boards starting in 2006. About fifteen percent appeared at least once in the files, although some references may be passing mentions or cases of people sharing a name. After filtering common names, the researchers identified roughly 2,300 people who appeared to have had at least one documented contact. For about 640 directors in frequent contact, their companies reported around twenty percent more misconduct incidents during the years of contact. The researchers found a stronger association where exchanges were more confidential. The study describes a statistical relationship. Being named in a file or having contact does not establish wrongdoing.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Corporate boards and the Epstein files",
+          "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178"
+        }
+      ]
+    },
+    {
+      "title": "Lutnick faces questions over chip export enforcement",
+      "narration": "Commerce Secretary Howard Lutnick is due before the Senate Banking Committee today. The Journal reports that his staff warned him in March that billions of dollars of advanced Nvidia chips were being diverted illegally to China. According to the Journal’s reporting, officials subsequently held up regulations intended to curb the flow. The reporting draws on people familiar with the department’s deliberations. Treasury Secretary Scott Bessent has also publicly expressed frustration with the pace of enforcement. The hearing puts the question of who knew what, and when, in front of lawmakers from both parties. Lutnick has said the hearing will exonerate him and his department. The New York Times DealBook newsletter also flags questions about possible conflicts involving his former firm, Cantor Fitzgerald, where his sons now hold senior roles. Lutnick has denied a separate report about brokering a connection with a cryptocurrency executive. Those allegations and the export-control questions should be assessed on their own evidence. The Journal says it interviewed more than a dozen current and former Commerce officials, as well as others familiar with the matter. Some career officials had privately raised concerns. Lutnick has pushed back on criticism, arguing that the department has worked to prevent American-made chips from reaching China.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Lutnick faces questions over chip export enforcement",
+          "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6"
+        }
+      ]
+    },
+    {
+      "title": "Trump vetoes the Epstein records bill",
+      "narration": "President Trump vetoed legislation that would have required the Justice Department to release more records concerning Jeffrey Epstein. The announcement came minutes before the measure would otherwise have become law, according to the New York Times. Trump argued that the legislation risked harming victims and witnesses. Supporters say more disclosure is needed, and the bill had passed with overwhelming bipartisan support. Republican Representative Thomas Massie said the House planned to vote Thursday on overriding the veto. An override requires two thirds in each chamber. The measure would also penalize officials who improperly withhold information. The immediate questions are whether lawmakers can maintain that support in an override vote and what protections will be in place for victims if further documents are released. The debate comes after earlier disclosures left many records unavailable. Lawmakers from both parties have said they intend to try to override the veto. The votes will test whether the original coalition remains intact when members are asked to challenge the president directly.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Trump vetoes the Epstein records bill",
+          "url": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1"
+        }
+      ]
+    },
+    {
+      "title": "Cuba’s fuel squeeze reshapes trade",
+      "narration": "The New York Times Morning newsletter leads with the crisis in Cuba. Its reporting describes widespread blackouts, canceled surgeries, disrupted transportation and food shortages. Fuel scarcity has made it harder for farmers to run equipment and for water systems to operate. Food-security experts cited by the Times say as many as half of Cubans regularly skip meals. Washington has used sanctions and tariff threats to discourage other countries from supplying the island. Yet the United States has become Cuba’s largest trading partner, according to the report, and its only outside fuel source. Through October, U.S. exports to Cuba doubled to a record 1.3 billion dollars. Private shops and businesses have expanded, but many residents earn pesos and cannot afford imported goods priced in dollars. The Times describes a widening divide between people with access to dollars and those without. Cuba’s leaders have so far resisted Washington’s pressure for political change. The Times’ correspondent Jack Nicas describes private grocers selling imported products and entrepreneurs working with U.S. licenses. Outside one shop, men playing dominoes told him they could not afford the goods inside. Many people he met were dissatisfied with Cuba’s government but also wary of an American takeover.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Cuba’s fuel squeeze reshapes trade",
+          "url": "https://www.wsj.com/world/the-u-s-cut-cuba-off-from-the-worlds-oil-now-it-runs-on-american-fuel-d8f26a9a"
+        }
+      ]
+    },
+    {
+      "title": "Supreme Court takes up the Carroll appeal",
+      "narration": "The Supreme Court has agreed to hear the Trump administration’s challenge to the defamation judgment won by writer E. Jean Carroll. The jury award at issue was 83.3 million dollars. The case concerns statements Trump made in 2019, while he was president, after Carroll publicly accused him of sexual assault. He denied her allegations. The Justice Department argues that his response fell within his official duties and that the federal government should have been substituted as defendant under the Westfall Act. Carroll’s lawyers have disputed the immunity argument and say it was not properly raised at trial. Arguments are expected in the spring. The court’s decision to hear the appeal leaves the underlying legal questions unresolved. The case is separate from the earlier jury finding and award concerning the alleged assault itself. The Westfall Act can protect federal employees from certain civil claims arising from actions within the scope of their employment. The dispute is over whether Trump’s comments about Carroll fall within that protection and whether the government can take his place in the case.",
+      "sources": [
+        {
+          "label": "Reuters · Supreme Court takes up the Carroll appeal",
+          "url": "https://www.reuters.com/world/supreme-court-takes-up-justice-department-appeal-trump-loss-e-jean-carroll-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "title": "Google settles child privacy claims",
+      "narration": "Google agreed to a one-billion-dollar settlement with the Federal Trade Commission over allegations involving children’s privacy and its artificial-intelligence tools. Regulators accused the company of collecting information from children using its Gemini chatbot without adequate parental consent. As part of the agreement, Google will allow schools and parents to use a version of search without AI overviews or AI mode. The Journal had reported on the company’s use of its large Chromebook presence in classrooms to introduce AI features. Google says it still believes the technology can help students and will continue working with schools on different options. The FTC described the penalty as a record for a child-privacy violation. For school districts, the practical change is the ability to choose a search experience without those built-in AI features. The settlement follows the Journal’s reporting on how the company introduced AI tools through its presence in schools. The FTC’s allegations included claims that parents and schools had not been adequately informed. The change gives educators a concrete choice over the search features students see.",
+      "sources": [
+        {
+          "label": "Federal Trade Commission · Google settles child privacy claims",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+        }
+      ]
+    },
+    {
+      "title": "States challenge advanced AI development",
+      "narration": "Four states have sued major AI developers, seeking court intervention over what they describe as insufficient safeguards. The bipartisan group includes Kentucky, New Hampshire, New Mexico and Rhode Island. The defendants include Alphabet, Anthropic, Meta, OpenAI and SpaceX, along with several Chinese companies. The states argue that increasingly capable models could threaten privacy and vital infrastructure. The complaint includes statements from former employees of several technology companies who say safety concerns received too little attention. The states want restrictions on developing or releasing advanced models without stronger oversight. These are allegations and requested remedies, and the court has yet to decide them. The case adds another front to the debate over who should set AI safety rules, as lawmakers in Washington consider competing approaches. The states’ request would put independent oversight between developers and the release of the most advanced systems. The suit comes as House Democrats are preparing an agenda that includes model reviews, disclosures when AI affects important decisions, and oversight of data centers.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · States challenge advanced AI development",
+          "url": "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3"
+        }
+      ]
+    },
+    {
+      "title": "A facial recognition mistake leads to an arrest",
+      "narration": "A Journal investigation looks at people arrested after police relied on incorrect facial-recognition matches. In one Florida case, officers searching for a man accused of approaching an eleven-year-old girl arrested Robert Dillon after a system reported a strong similarity to a surveillance image. The match was wrong. Criminal-justice groups cited by the Journal have identified at least sixteen Americans wrongfully arrested following bad matches in recent years. The reporting highlights the consequences of treating a software score as reliable identification. A number that looks precise can obscure uncertainty about image quality and whether the person is actually the same individual. The larger policy question is what independent evidence police should require before making an arrest. The article follows the human cost of errors as more departments adopt these tools. The Journal’s example raises a basic question about police procedure. A possible match can be a lead to investigate, but an arrest can have lasting consequences even when the person is later cleared. The reported cases put renewed attention on how departments verify a match.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · A facial recognition mistake leads to an arrest",
+          "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34"
+        }
+      ]
+    },
+    {
+      "title": "Shipping attacks expand around Hormuz",
+      "narration": "Iran has widened its campaign against shipping around the Strait of Hormuz, the Journal reports. The attacks have spread beyond the narrow passage to vessels operating in surrounding waters, including ships transferring oil between tankers. Shipping trackers recorded several strikes on Monday alone. The aim, analysts say, appears to be increasing the costs and risks of maintaining oil traffic despite the confrontation with Washington. Commercial flows have continued, and transfers in the Gulf of Oman have grown as operators try to keep supplies moving. That does not mean the danger is negligible. Insurers and shipowners can change their decisions quickly if attacks persist. For consumers, the most immediate link is the price of crude and the cost of moving it to market. The longer the disruption lasts, the greater the uncertainty for energy buyers. The Washington Institute for Near East Policy counted thirty-seven confirmed or reported attacks in October and thirty-three in November. It had counted at least nineteen so far in December. The figures cover commercial shipping in and around the strait.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Shipping attacks expand around Hormuz",
+          "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
+        }
+      ]
+    },
+    {
+      "title": "Israeli fire hits a U.N. position in Syria",
+      "narration": "A United Nations position in southern Syria was hit by Israeli fire on Wednesday. The U.N. said Nepalese peacekeepers were killed and others injured. Israel said the strike was inadvertent, expressed regret and announced an investigation. Syria condemned the incident, while Nepal called for accountability. The attack comes shortly after Gadi Eisenkot became Israel’s prime minister. Israeli forces have occupied parts of southern Syria since the fall of Bashar al Assad in 2024. The incident raises questions about the safety of international peacekeepers and how the new Israeli government will handle relations with its neighbors. The U.N. and the governments involved have called attention to the need to establish what happened. The governments’ descriptions diverge sharply. Israel says the U.N. facility was hit by mistake. Syria characterizes the strike as a dangerous escalation, and Nepal wants those responsible identified and held accountable.",
+      "sources": [
+        {
+          "label": "United Nations · Israeli fire hits a U.N. position in Syria",
+          "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
+        }
+      ]
+    },
+    {
+      "title": "Health spending reaches 18.5 percent of the economy",
+      "narration": "U.S. healthcare spending rose 7.6 percent in 2025 to about 5.7 trillion dollars, according to federal figures published in Health Affairs. That works out to roughly 16,667 dollars per person. Spending grew faster than the overall economy for a third consecutive year. Healthcare accounted for 18.5 percent of gross domestic product, a share exceeded only during the pandemic year of 2020 in the historical comparison cited by the Journal. Hospitals and prescription drugs were important drivers. The sector’s growth supports employment and raises pay for some workers, while also drawing labor and resources away from other parts of the economy. Harvard health policy professor Michael Chernew argues that waste and inefficiency mean the country is likely devoting more resources to healthcare than it should. The challenge is deciding which spending improves care and which can be avoided. The increase in spending was driven mainly by greater use of healthcare, according to the federal data. Healthcare prices rose, but more slowly than prices across the economy. The federal government is the largest sponsor of spending, in part through Medicare and Medicaid.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Health spending reaches 18.5 percent of the economy",
+          "url": "https://www.wsj.com/health/healthcare/see-the-relentless-rise-of-americas-healthcare-spending-6d9839f2"
+        }
+      ]
+    },
+    {
+      "title": "Tenure comes under pressure at universities",
+      "narration": "Falling enrollment and tighter budgets are changing the prospects for tenured professors. At Eastern Michigan University, undergraduate enrollment has fallen by nearly half over a decade to 9,345. The school has about a fifth fewer tenured professors than it did ten years ago, according to its data. This year it offered buyouts to faculty with at least a decade of service, according to the local faculty association. The Journal describes the uncertainty for professors who built careers around the expectation of long-term employment. Tenure developed partly to protect academic freedom, while administrators face pressure to shift resources toward courses students want. Some longtime faculty also describe frustration over students’ use of AI and the time spent redesigning assignments. A researcher cited by the Journal found that the annual share of postsecondary educators aged 55 and older leaving their jobs rose from fourteen percent in 2022 to twenty percent in 2024. He suspects AI may be one factor. At Eastern Michigan, sociologist Tricia McTague considered taking the buyout and ultimately decided to stay. Her experience captures the uncertainty of choosing between a payout now and an academic job whose long-term future is unclear.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Tenure comes under pressure at universities",
+          "url": "https://www.wsj.com/us-news/education/us-college-university-tenure-track-8c029ef2"
+        }
+      ]
+    },
+    {
+      "title": "The wait for scan results grows",
+      "narration": "A shortage of radiologists is delaying medical scan results. The Journal reports that the average turnaround for outpatient imaging nearly tripled between 2022 and 2024, reaching 6.2 hours. Some patients wait much longer. A Pennsylvania man who was having balance and cognitive problems waited six weeks for his brain MRI results. The Harvey L. Neiman Health Policy Institute found that the annual rate at which radiologists left the field more than doubled between 2014 and 2022. The American College of Radiology’s career site lists more than 1,700 openings. Demand is growing as older patients need more imaging and scans are used for additional purposes. Hospitals are feeling the cost of hiring specialists. Artificial intelligence may eventually help with portions of the workload, but the shortage is expected to persist without a significant change in supply or demand. The annual exit rate for radiologists rose from about 1.1 percent in 2014 to 2.5 percent in 2022, according to the Neiman Institute. That change compounds the effect of more scans, including imaging used to monitor patients receiving newer Alzheimer’s treatments.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · The wait for scan results grows",
+          "url": "https://www.wsj.com/health/healthcare/radiologist-shortage-scan-results-ee7099ff"
+        }
+      ]
+    },
+    {
+      "title": "Software borrowers put private credit under pressure",
+      "narration": "Loans to software companies are showing signs of strain as investors reassess the effect of artificial intelligence on the industry. The Journal reports that write-downs on information technology company debt have reached a six-year high. Many software firms borrowed from private-credit funds, which lend directly to businesses outside the traditional bank loan market. That makes the issue relevant to investors who hold these funds as well as to the companies themselves. The concern is that AI tools could change how much customers pay for existing software or how easily competitors can build alternatives. A write-down is a change in the lender’s estimate of what a loan is worth. It does not necessarily mean the borrower has stopped paying. The distinction matters when comparing individual troubled loans with the performance of private-credit funds as a whole. Private credit is less visible than the market for publicly traded bonds. The Journal notes that a broad index tracking private-credit fund returns still gained in the second quarter. The software losses therefore need to be read alongside the performance of the wider market.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Software borrowers put private credit under pressure",
+          "url": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0"
+        }
+      ]
+    },
+    {
+      "title": "AI investment helps lift the dollar",
+      "narration": "The U.S. dollar has staged a comeback. The Journal’s dollar index has climbed about five percent this year, bringing the currency near a two-year high against the euro. One reason is the international money flowing into American technology and the broader U.S. market. Foreign investors put a net 1.1 trillion dollars into U.S. stocks and bonds through October, according to the Journal. Buying dollar-denominated assets generally creates demand for dollars. Expectations that artificial intelligence investment will lift American growth have also helped. The currency’s strength contrasts with the selloff that followed the tariff announcement in April of last year. For Americans traveling abroad a stronger dollar can make purchases cheaper. For U.S. exporters it can make products more expensive for foreign buyers. The direction from here depends partly on whether the investment boom continues to justify current expectations. Higher U.S. interest rates have also made dollar assets more attractive to some investors. The combination of technology investment and relatively appealing yields helps explain why the currency has strengthened despite periods of concern about the stock market.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · AI investment helps lift the dollar",
+          "url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b"
+        }
+      ]
+    },
+    {
+      "title": "Apple signs a memory chip deal with Micron",
+      "narration": "Apple has committed to buying 8.5 billion dollars of specialized memory chips from Micron Technology. Micron plans to spend about one billion dollars expanding its Virginia plant to meet the demand. The chips are for cellular modems, which let mobile devices communicate with wireless networks. The Journal notes that these are different from the main system memory chips whose prices have risen sharply amid tight supply. Micron shares jumped nearly eight percent Wednesday, while Apple shares slipped slightly. The agreement gives Apple a domestic manufacturing source for this component and gives Micron a large customer for its expansion. It also fits the administration’s push for more semiconductor production in the United States. The companies have announced a purchase commitment and investment plan, with the actual expansion still ahead. The distinction between modem memory and the main memory used by computers matters here. Tight supplies of the latter have pushed up costs across consumer electronics. This deal does not directly resolve that broader shortage.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Apple signs a memory chip deal with Micron",
+          "url": "https://www.wsj.com/tech/micron-to-invest-more-than-1-billion-in-virginia-expansion-under-apple-deal-1cba2256"
+        }
+      ]
+    },
+    {
+      "title": "TSMC picks Texas for a major chip campus",
+      "narration": "Taiwan Semiconductor Manufacturing plans to invest 22.6 billion dollars in a chipmaking campus in Brazos County, Texas. Governor Greg Abbott said the project is expected to create about 2,100 jobs. The state awarded more than 261 million dollars in grants. TSMC is the world’s largest contract chipmaker and manufactures chips for customers including Nvidia and Apple. The Texas project expands its U.S. footprint beyond Arizona. The announcement is another sign of the scale of investment going into semiconductor production as technology companies build out computing capacity. The announced jobs and spending are projections tied to the project. For the region, the next questions are the construction timeline, infrastructure needs and how much of the supply chain will locate nearby. The state’s grant commitment is substantial, but it covers only part of the planned investment. The project adds another location to TSMC’s U.S. expansion and shows how states are competing to attract manufacturing tied to the technology industry.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · TSMC picks Texas for a major chip campus",
+          "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9"
+        }
+      ]
+    },
+    {
+      "title": "Volkswagen and German workers remain divided",
+      "narration": "Volkswagen and its German labor representatives ended their latest pay talks without an agreement. Management wants longer working hours without a corresponding pay increase over the longer term, arguing that the company needs to stay competitive. The union objects to asking employees to accept the changes without comparable sacrifices from management. Around 4,000 workers demonstrated at the site Tuesday, according to the union. A no-strike agreement expires at the end of December, and labor representatives say they are prepared for industrial action in January. The dispute reflects a broader challenge for German manufacturers as they compete with lower-cost producers and adapt to changes in the car market. The 35-hour workweek has long been an important achievement for German industrial labor, making changes particularly contentious. Management said temporarily reducing hours and pay could lower costs when production needs are weak. The union’s objection is that the longer-term proposal asks workers to put in more time without an equivalent pay adjustment. Its bargaining commission is due to meet December 21.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Volkswagen and German workers remain divided",
+          "url": "https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1"
+        }
+      ]
+    },
+    {
+      "title": "Federal probes into bank account closures may end",
+      "narration": "A report from Washington’s U.S. attorney suggests federal investigations into the closing of bank accounts may be winding down. Prosecutor Jeanine Pirro said large banks including JPMorgan Chase had discriminated against Trump and other Americans in providing services, but she said the banks had not broken the law by closing the accounts. The report describes JPMorgan executives discussing Trump’s relationship with the bank after the January 6 attack on the Capitol. The bank declined to provide investigators with a presentation used in that discussion. The investigations followed an executive order and Trump’s complaints about being denied banking services. Trump and his family have also brought private lawsuits. The distinction between the prosecutor’s criticism and her assessment of the law is important for understanding what the federal inquiry has established. The report says JPMorgan executives had been managing the risks of banking Trump and his businesses for years. After the Capitol attack, a group of executives met to review the relationship and decided to exit accounts where he was the beneficial owner.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Federal probes into bank account closures may end",
+          "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d"
+        }
+      ]
+    },
+    {
+      "title": "A French mayor disrupts the presidential race",
+      "narration": "Cannes Mayor David Lisnard is turning a long-shot campaign into a serious complication for France’s presidential election next April. The conservative candidate promises deregulation, tax cuts and lower public spending. He has made a show of shredding copies of government rule books at campaign events, a performance designed to travel well on social media. The Journal reports that his rise is challenging a contest previously dominated by Marine Le Pen on the right and Jean-Luc Mélenchon on the left. One Ifop poll put Lisnard level with Le Pen in a hypothetical runoff. Polls can change considerably before an election, but the result suggests he may be attracting voters unhappy with the established choices. Former prime ministers also remain in the race. Lisnard’s campaign is targeting voters who dislike the current political establishment but are uncomfortable with either of the more ideological candidates. In the poll cited by the Journal, he was close to Mélenchon in the first round.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · A French mayor disrupts the presidential race",
+          "url": "https://www.wsj.com/world/europe/the-french-milei-disrupting-the-two-horse-presidential-race-877479d3"
+        }
+      ]
+    },
+    {
+      "title": "Britain proposes a new BBC funding model",
+      "narration": "British Prime Minister Andy Burnham has proposed replacing the BBC’s annual television licence fee with a levy on almost every household. The proposed charge would be 150 pounds, down from the current 180-pound licence. Burnham argues that most people use BBC services while a smaller share pay the fee. Critics say a nearly universal levy would charge households even if they do not use the broadcaster. The proposal is part of a wider effort by Burnham to set out his plans for Britain’s next decade. The funding change still needs to be worked through, including how exceptions would be handled and how much revenue it would provide. Burnham’s argument is that a broad levy would spread the cost of a public service used by most households. Opponents have compared it to a poll tax. The debate is part of a wider conversation about how Britain should pay for public broadcasting.",
+      "sources": [
+        {
+          "label": "BBC · Britain proposes a new BBC funding model",
+          "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2"
+        }
+      ]
+    },
+    {
+      "title": "The U.N. leadership search stalls",
+      "narration": "The search for the next United Nations secretary-general may produce a temporary caretaker if the Security Council cannot agree on a successor to António Guterres. The Economist reports that two leading candidates face objections from permanent members. Rebeca Grynspan, a former Costa Rican vice president, faces resistance from the United States and Russia. Britain objects to Emirati diplomat Lana Nusseibeh, according to the report. A candidate needs nine votes on the fifteen-member council and must avoid a veto from any of the five permanent members. The closed nature of the deliberations makes it hard to know whether governments will change their positions. A caretaker would give the council more time to reach agreement. The permanent members are China, France, Russia, the United Kingdom and the United States. Any one of them can block a candidate. The selection process therefore gives a small number of governments considerable influence over the outcome.",
+      "sources": [
+        {
+          "label": "Financial Times · The U.N. leadership search stalls",
+          "url": "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d"
+        }
+      ]
+    },
+    {
+      "title": "Senate backs a long ban on Chinese vehicles",
+      "narration": "The U.S. Senate has passed a bill that would block the importation, manufacture or sale of Chinese vehicles through 2042. The measure also covers vehicles from Russia, Iran and North Korea. Supporters cite national security concerns. American automakers have backed restrictions as they face the prospect of competition from lower-cost Chinese manufacturers. The bill includes an exception intended to protect non-Chinese carmakers with small Chinese shareholders. Senate passage is one step in the legislative process. The final rules and their effects on manufacturers will depend on what becomes law and how the provisions are implemented. The measure also addresses production inside the United States, so its reach would extend beyond vehicles arriving at the border. The proposed carve-out recognizes that a minority Chinese investment in a foreign automaker is different from a vehicle company based in China.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Senate backs a long ban on Chinese vehicles",
+          "url": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046"
+        }
+      ]
+    },
+    {
+      "title": "Eli Lilly’s weight-loss pill wins European approval",
+      "narration": "The European Commission has authorized Eli Lilly’s GLP-1 pill Foundayo for weight management and treatment of adults with type 2 diabetes. Lilly says the decision makes it the first pill approved in the European Union for both obesity and type 2 diabetes. The company said trials found that patients taking it alongside diet and exercise lost weight and maintained the loss. Lilly expects to begin European launches before the end of the year. Availability will vary by country because national pricing and reimbursement decisions still matter. The approval expands the set of options in a fast-growing market for medicines that help people manage weight. The company said the approval builds on authorizations in other regions. For patients, a European marketing decision is only part of the process. National systems still determine pricing and whether public or private coverage will pay for the medicine.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Eli Lilly’s weight-loss pill wins European approval",
+          "url": "https://www.wsj.com/health/pharma/eli-lillys-glp-1-pill-receives-approval-to-treat-type-2-diabetes-in-europe-ea6d180c"
+        }
+      ]
+    },
+    {
+      "title": "Apartment landlords face a renewal dilemma",
+      "narration": "Apartment owners have benefited from renters staying put. RealPage data show that 56 percent of tenants whose leases expired in the third quarter renewed, five percentage points above the average from 2015 through 2019. But the Journal’s Heard on the Street column points to a risk. In some markets, landlords are offering much better deals to new tenants than to existing residents. Mid-America Apartment Communities raised renewal rents by 5.3 percent from a year earlier while cutting new lease rents by six percent. If existing tenants notice the gap, they may decide to move. The owners then lose some of the pricing advantage that high renewal rates have given them. The column’s concern is especially relevant in markets with plenty of available apartments. A renewal increase may work while moving is inconvenient. A large discount on a similar vacant unit can change that calculation for a tenant.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Apartment landlords face a renewal dilemma",
+          "url": "https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4"
+        }
+      ]
+    },
+    {
+      "title": "Can anyone catch Brock Purdy for MVP?",
+      "narration": "Yahoo Sports has San Francisco quarterback Brock Purdy as the clear favorite for NFL most valuable player. He has 29 touchdown passes against five interceptions and a league-leading completion rate of 71.3 percent. Over his last four games he has thrown twelve touchdowns without an interception. San Francisco is 12 and 1 heading into tonight’s game against the Chargers. But the newsletter makes a case for looking beyond quarterbacks. Seattle receiver Jaxon Smith-Njigba is on pace to challenge the single-season receiving yardage record. Detroit running back Jahmyr Gibbs has nineteen scrimmage touchdowns and is approaching a historic yardage total. Quarterbacks have won thirteen straight MVP awards. No wide receiver has ever won it, which makes Smith-Njigba’s path especially steep. Smith-Njigba has fourteen receiving touchdowns and is on pace for just over two thousand receiving yards. Gibbs missed last week with an ankle injury but is still on pace to approach Chris Johnson’s single-season scrimmage-yardage record. Purdy’s team is also trying to hold off Chicago for the NFC’s top seed.",
+      "sources": [
+        {
+          "label": "Yahoo Sports · Can anyone catch Brock Purdy for MVP?",
+          "url": "https://sports.yahoo.com/nfl/articles/brock-purdy-mvp-ain-t-130000509.html"
+        }
+      ]
+    },
+    {
+      "title": "College playoff opener brings an eligibility fight",
+      "narration": "The college football playoff begins Friday with Indiana visiting BYU. Saturday brings Iowa at Tennessee, Boise State at Texas, and Texas Tech at Miami. The Texas Tech game comes with a dispute over quarterback Thomas Castellanos. The playoff says the team would forfeit if it plays him while he is ineligible. Castellanos plans another lawsuit seeking reinstatement after a series of court rulings over eligibility. Texas Tech has said it will pursue options to get him on the field. The winner of each first-round game advances to a quarterfinal against one of the four teams with byes. Georgia, Utah, Notre Dame and Wake Forest are waiting for their opponents. Friday’s game starts at eight Eastern. On Saturday, Tennessee hosts Iowa, Texas hosts Boise State, and Miami hosts Texas Tech. The four first-round winners move on to face the top seeds in the quarterfinals on December 30 and January 1.",
+      "sources": [
+        {
+          "label": "Reuters · College playoff opener brings an eligibility fight",
+          "url": "https://www.reuters.com/sports/eligible-or-not-texas-tech-plans-play-qb-thomas-castellanos-cfp--flm-2026-12-16/"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s the W E Pod for today. The source links are in the show notes if you’d like to read further. Thanks for listening."
+}
