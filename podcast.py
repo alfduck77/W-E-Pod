@@ -60,8 +60,8 @@ def input_episode(episode):
     if type(target_minutes) is not int or not 10 <= target_minutes <= 60:
         raise ValueError("target_minutes must be a whole number from 10 to 60.")
     stories = data["stories"]
-    if not 10 <= len(stories) <= 20:
-        raise ValueError("Use 10 to 20 stories.")
+    if not 10 <= len(stories) <= 35:
+        raise ValueError("Use 10 to 35 stories.")
     titles = [story["title"].strip().casefold() for story in stories]
     if any(not title for title in titles) or len(set(titles)) != len(titles):
         raise ValueError("Story titles must be distinct and nonempty.")
