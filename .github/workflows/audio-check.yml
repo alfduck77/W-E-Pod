@@ -1,0 +1,63 @@
+name: Audio compatibility check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audio-check.yml'
+      - '.github/workflows/publish.yml'
+      - 'requirements.txt'
+      - 'podcast.py'
+      - 'speech_prep.py'
+  pull_request:
+    paths:
+      - '.github/workflows/audio-check.yml'
+      - '.github/workflows/publish.yml'
+      - 'requirements.txt'
+      - 'podcast.py'
+      - 'speech_prep.py'
+permissions:
+  contents: read
+jobs:
+  audio-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+          cache: pip
+      - uses: actions/cache@v5
+        with:
+          path: ~/.cache/huggingface/hub
+          key: kokoro-82m-am-liam-v1
+      - name: Offline speech regression tests
+        run: python -m unittest -v test_speech_prep
+      - name: Install candidate audio stack
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg espeak-ng
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Render and validate scratch MP3 without publishing
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          import torch
+          from podcast import render
+          assert torch.__version__.split('+')[0] == '2.15.0', torch.__version__
+          data = {
+              "intro": "This is a test of the podcast audio system.",
+              "stories": [{"narration": "The audio renderer must pronounce these words and create a valid MP3."}],
+              "outro": "This concludes the compatibility check.",
+              "target_minutes": 0.25,
+          }
+          with TemporaryDirectory() as folder:
+              directory = Path(folder)
+              target = directory / "audio-check.mp3"
+              seconds = render(data, target, directory)
+              assert seconds > 0 and target.stat().st_size > 0
+          PY
