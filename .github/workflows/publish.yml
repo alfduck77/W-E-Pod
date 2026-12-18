@@ -47,7 +47,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends ffmpeg espeak-ng
-          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.7.1
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
           python -m pip install -r requirements.txt
       - name: Build and validate episode
         id: episode
