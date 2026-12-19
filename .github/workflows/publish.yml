@@ -43,6 +43,12 @@ jobs:
         id: pages
       - name: Offline speech regression tests
         run: python -m unittest -v test_speech_prep
+      - name: Check story ownership and final review
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          python -m unittest -v test_story_check
+          python story_check.py --request
       - name: Install Kokoro and MP3 tools
         run: |
           sudo apt-get update
