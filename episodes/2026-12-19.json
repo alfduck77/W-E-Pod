@@ -1,0 +1,313 @@
+{
+  "title": "W-E Pod · December 19, 2026",
+  "summary": "Thirty stories on cyber risk, the economy, the Fed, world affairs, business, technology and college sports. Includes two Greg Ip analyses.",
+  "intro": "Welcome to the W E Pod for Saturday, December nineteenth. Today, chief executives prepare for cyber disruption, the bond market grapples with A I borrowing, and BYU knocks out the defending football champions. We have thirty stories, with links in the show notes. Let’s get started.",
+  "target_minutes": 30,
+  "stories": [
+    {
+      "title": "CEOs prepare for cyber disruption",
+      "narration": "A growing number of American chief executives are preparing for a cyberattack as a crisis that could spread well beyond the information technology department. The Wall Street Journal reports that some executives are keeping outside crisis specialists on retainer and making sure essential records can be reached even if computer systems go down. The concern surfaced at a gathering of chief executives at Yale. Leaders described the difficulty of knowing how much disruption to expect and how quickly a company could recover. Artificial intelligence is adding another source of uncertainty because it can accelerate work on both sides of the security contest. The practical question for a board is who makes decisions when normal communications and operations are interrupted. That can involve finance, legal, operations and customer service all at once. The Journal describes executives sharing lessons across industries, a recognition that a problem first encountered by one business can offer useful warnings to another. The preparations also carry a cost, including time spent rehearsing responses that everyone hopes will never be needed. The Journal’s newsletter describes one law firm so overwhelmed with requests that it effectively turned away new business by raising its prices tenfold. Other executives are printing important records so they can work if digital systems become unavailable. The examples show how a company’s contingency plan can involve very ordinary materials alongside expensive outside expertise.",
+      "sources": [
+        {
+          "label": "WSJ · 10-Point / Cyber crisis planning",
+          "url": "https://www.wsj.com/pro/cybersecurity/ai-cyber-risk-spurs-top-u-s-ceos-to-build-cross-industry-crisis-plans-2f213477"
+        }
+      ]
+    },
+    {
+      "title": "Unemployment offices face cyberattacks",
+      "narration": "Cyberattacks have affected unemployment offices in nearly forty states, according to the Journal. The systems handle claims from people who may be counting on the next payment to cover basic expenses. Some states took systems offline while they investigated or updated defenses. Others suspended suspicious payments, leaving administrators to sort legitimate claims from possible fraud. The scale matters because unemployment programs are administered by states, which operate with different technology and resources. A disruption in one state does not automatically mean the same thing happened everywhere else. The Journal reported that tens of thousands of payments were suspended in some cases. The people responsible for the attacks and the full extent of the damage were still unclear. For claimants, the immediate issue is whether they can file, receive a response and get paid. For state officials, there is a difficult balance between keeping benefits moving and preventing fraudulent claims from draining public funds. The impact reaches beyond the initial interruption. When an office pauses payments to investigate, people with legitimate claims may have to wait while cases are reviewed. States have to communicate what claimants should do during an outage, while keeping records of which payments have been processed and which remain on hold.",
+      "sources": [
+        {
+          "label": "WSJ · State unemployment cyberattacks",
+          "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI changes its safety reporting lines",
+      "narration": "OpenAI is reversing part of a summer reorganization of its safety work after clashes among researchers, the Journal reports. Safety leader Saachi Jain is now reporting to chief research officer Mark Chen. The earlier arrangement had placed safety and research responsibilities under Mia Glaese. Glaese continues to oversee other research, including work on alignment and post-training. The dispute involved how researchers would approach safety questions and access for outside evaluators, according to the reporting. These organizational details matter because the people testing a model need a clear route for raising concerns as a release approaches. A change in reporting lines alone cannot tell us how a future model will perform. It does show that the company is revisiting decisions made only months ago. OpenAI has been under pressure to develop increasingly capable products while explaining how it evaluates their risks. The next question is how the revised structure affects the work that gets done and the concerns that reach senior leadership.",
+      "sources": [
+        {
+          "label": "WSJ · Berber Jin and Maxwell Zeff",
+          "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a"
+        }
+      ]
+    },
+    {
+      "title": "El Niño reaches the checkout counter",
+      "narration": "The New York Times DealBook newsletter takes a look at how El Niño is showing up in business results. David Gelles reports that the current event is the strongest on record. Unseasonably warm weather has delayed purchases of coats and sweaters, with Gap, Burlington and Ross among the retailers pointing to the weather. Off Peru, warmer water sent anchovies toward cooler depths. Peru canceled its anchovy season in October. Fish meal prices have risen as much as forty percent in recent months, and fish oil prices climbed faster. That matters to salmon farmers and makers of supplements. Heavy rain has also damaged crops. Mango shipments were expected to be sixty-four percent lower than a year earlier over the next couple of weeks, according to the National Mango Board. Gelles cites research suggesting a strong El Niño can push food commodity prices higher for months. The size and timing of the effects remain uncertain, but investors are watching weather reports alongside earnings calls. Gelles also cites a European Central Bank study estimating that a strong El Niño could raise global food commodity prices by as much as nine percent, with the effect peaking around sixteen months later. That estimate is about commodities. The eventual impact on a supermarket bill depends on processing, transport and the share of the final price that comes from the farm.",
+      "sources": [
+        {
+          "label": "NYT DealBook · David Gelles",
+          "url": "https://www.nytimes.com/column/dealbook"
+        }
+      ]
+    },
+    {
+      "title": "AI borrowing weighs on bond funds",
+      "narration": "Corporate bond investors have had a difficult year, and the Journal points to the enormous financing needs of artificial intelligence companies as one reason. The largest cloud and technology companies have issued hundreds of billions of dollars in debt. The Journal puts the total for the group at about three hundred twenty-five billion dollars. That new supply competes for the same investor dollars as bonds from other companies. When buyers demand higher yields, prices of existing bonds can fall. A broad investment-grade corporate bond index was down about one point nine percent for the year in the Journal’s account. Some investors are also asking how quickly spending on data centers will translate into cash flow. Morgan Stanley analysts expect borrowing by the large technology companies to rise again next year, to roughly four hundred ten billion dollars. That is a forecast, and companies can change their plans. For savers who own diversified bond funds, the story illustrates how a technology investment cycle can reach a portfolio far beyond technology stocks. One example is BlackRock’s large corporate bond exchange traded fund, known by the ticker L Q D. It was down about one point eight percent for the year, roughly twice the average loss for the corporate bond funds tracked by Morningstar. The fund follows an index, so it added much of the new debt as it entered that benchmark. An active manager could choose to hold less.",
+      "sources": [
+        {
+          "label": "WSJ · Corporate bond market",
+          "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491"
+        }
+      ]
+    },
+    {
+      "title": "Mangione receives a federal sentence",
+      "narration": "Luigi Mangione has been sentenced in federal court for his role in the killing of UnitedHealthcare executive Brian Thompson. The sentence is more than thirty-five years, the Associated Press reports. Mangione had pleaded guilty to federal charges involving stalking and the killing. The judge imposed a sentence above the range recommended by federal guidelines, according to the AP. The proceeding also included statements from Thompson’s family. The judge described the killing as an ideological assassination while declining to characterize it as terrorism. The federal case is separate from the prosecution in New York state court. Mangione has pleaded not guilty there, and the state trial is scheduled for February ninth. The distinction matters because the two courts are considering separate charges and the outcome in one does not automatically end the other. The federal sentencing brings one major part of the case to a close, while the state proceedings remain ahead.",
+      "sources": [
+        {
+          "label": "Associated Press · Mangione sentencing",
+          "url": "https://apnews.com/article/ee1e853f43af4cd3f3f21c3b84447299"
+        }
+      ]
+    },
+    {
+      "title": "U.S. population growth slows sharply",
+      "narration": "The United States population grew by only about half a million people in the year through June, according to Census Bureau estimates reported by the Journal. The total reached about three hundred forty-two million. The increase was roughly fifteen hundredths of one percent. The biggest change was migration. The estimates show slightly more people leaving the country than arriving, after a substantial net gain the year before. Births still exceeded deaths by about five hundred thirty-six thousand. The national figure conceals big differences among states. Twenty-six states recorded net losses through international migration, and large states including Texas, California and Florida accounted for a substantial share of the decline. The slowdown has implications for employers trying to hire and for states planning schools, housing and infrastructure. It also complicates interpretation of monthly job reports. With fewer new workers entering the economy, the number of jobs needed to keep unemployment steady can be lower than it was during a period of rapid population growth. The Census estimates show the birthrate fell from a year earlier in thirty-nine states and Washington, D.C. In thirteen states, deaths exceeded births. The Journal notes that the next census, in twenty thirty, will determine how House seats are distributed among states. Population estimates can suggest which states are gaining or losing relative ground, although the final allocation will depend on the actual census.",
+      "sources": [
+        {
+          "label": "WSJ · Census population estimates",
+          "url": "https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0"
+        }
+      ]
+    },
+    {
+      "title": "Washington targets more chip-related firms",
+      "narration": "The United States added fifty-one entities to a trade restriction list on Friday, as the dispute over access to advanced chips continues. More than forty were connected to semiconductors or cloud computing, according to the Journal. The additions included businesses in Asia, among them entities associated with Aolani and Megaspeed. Companies seeking to supply listed entities may need a government license. The action follows a contentious hearing in which Commerce Secretary Howard Lutnick faced questions about how the administration handled suspected diversion of advanced chips to China. Lawmakers from both parties pressed him on the timing of decisions. The larger issue is how to enforce export restrictions when computing services and equipment cross national borders. China also has leverage through its role in supplies of critical materials. The new listings show Washington taking another step, but the hearing left unresolved questions about which officials made earlier decisions and whether the government acted quickly enough. The new list includes the Singapore and Malaysia subsidiaries of Aolani Cloud and the Indonesian subsidiary of Megaspeed. People familiar with the matter told the Journal that several companies had been flagged by government staff more than a year ago. Aolani did not respond to the Journal’s request for comment. The timing is one reason lawmakers have been asking about the process for making these decisions.",
+      "sources": [
+        {
+          "label": "WSJ · Chip export restrictions",
+          "url": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5"
+        }
+      ]
+    },
+    {
+      "title": "Supreme Court and Justice Department clash over leak inquiry",
+      "narration": "A newly reported memo offers a view of the friction between the Supreme Court and the Justice Department over the investigation of the leaked draft abortion ruling in twenty twenty-two. The New York Times reports that the court sent prosecutors an October memo setting limits on what former or current law clerks could discuss. The court also hired its own lawyer, Beth Wilkinson, to advise it on dealing with the department. The dispute involved how far investigators could go in seeking information about work inside the court. The leak disclosed the draft opinion before the justices formally announced their decision overturning Roe versus Wade. The court had already conducted its own inquiry, which did not publicly identify the person responsible. The later exchange shows how questions about confidentiality became questions about the independence of the judicial branch. The memo is evidence of the court’s position in that exchange. It does not establish who leaked the draft or resolve every question about the department’s investigation. The court’s own public report in January twenty twenty-three said investigators had been unable to identify the person responsible for the disclosure. The draft had circulated within the court before publication. The new reporting concerns the later relationship between the court and federal prosecutors, a separate stage of the inquiry.",
+      "sources": [
+        {
+          "label": "NYT · Schmidt and Kantor",
+          "url": "https://www.nytimes.com/2026/12/19/politics/supreme-court-memo-dobbs-leak-doj.html"
+        }
+      ]
+    },
+    {
+      "title": "Trump weighs the future of Fed governor Lisa Cook",
+      "narration": "President Trump said he would like to remove Federal Reserve governor Lisa Cook, while indicating that he had not made a final decision. The Journal reports that Cook did not attend a White House committee hearing connected to allegations about her mortgage paperwork. The dispute places the central bank’s independence back in the spotlight. Governors have long terms, and the president’s power to remove one is constrained by law. The specific circumstances and any legal challenge would matter if the administration moved forward. The broader economic question is whether investors believe interest-rate decisions will continue to be driven by the Fed’s assessment of inflation and employment. Political criticism of the central bank is familiar, but an effort to remove a governor raises a different set of institutional questions. For now, the president’s comments signal his preference. They do not themselves change the membership of the Federal Reserve board or the interest rates households and businesses pay. Cook’s lawyer had said before the hearing that she would not attend. Trump also linked his criticism to the direction of interest rates, saying the Fed should lower them. Questions about the allegations and about the president’s authority to remove a governor are separate matters, and the president’s comments did not establish wrongdoing by Cook.",
+      "sources": [
+        {
+          "label": "WSJ · Lisa Cook",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Japan raises interest rates to a three-decade high",
+      "narration": "The Bank of Japan raised its policy rate to one point five percent on Friday, its highest level since nineteen ninety-five. The move from one point two five percent was the third increase this year. The central bank has been gradually moving away from the exceptionally low rates that shaped Japanese financial markets for decades. The latest inflation reading gave officials another reason to move. Core inflation reached two point six percent in November, a one-year high. A weak yen makes imported goods more expensive, adding to the pressure on households. At the same time, the bank’s business survey showed optimism among large manufacturers at a thirty-five-year high. A planned reduction in the sales tax on food next April could give consumers some relief. Policymakers will be watching whether wages and domestic spending can support further increases. Even a rate that sounds modest by American standards represents a significant change for borrowers and investors in Japan. Governor Kazuo Ueda indicated that he was inclined to continue raising rates in twenty twenty-seven. Some economists cited by the Journal expected another increase to one point seven five percent as soon as March. The yen was relatively steady after Friday’s widely expected decision, though it remained close to a four-decade low against the dollar.",
+      "sources": [
+        {
+          "label": "Bank of Japan · Policy decision",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        }
+      ]
+    },
+    {
+      "title": "France gets a budget through",
+      "narration": "France has managed to pass a budget after a prolonged struggle in Parliament. The Economist’s World in Brief reports that the government survived repeated attempts to bring it down during the negotiations. The number of no-confidence motions reached fourteen. The political bargaining illustrates the difficulty of governing without a dependable parliamentary majority. Budget decisions force parties to make choices about taxes, spending and pensions, each of which creates opponents. The government made concessions on pensions as it sought support. Passage gives businesses and households a clearer picture of the immediate fiscal plan, although the arguments about France’s longer-term finances remain. Investors have been watching the political debate because the country needs to manage its borrowing while maintaining public services. A budget agreement can calm one source of uncertainty. It does not settle the competing demands that made the negotiations so difficult in the first place. Prime Minister Sébastien Lecornu’s minority government used a constitutional provision that allows a budget measure to advance unless lawmakers pass a no-confidence motion. Reuters reports that the final votes failed on Friday. The agreement was a relief for investors watching France’s debt and political uncertainty ahead of the presidential election.",
+      "sources": [
+        {
+          "label": "Reuters · French budget",
+          "url": "https://www.reuters.com/world/europe/french-government-passes-budget-after-surviving-all-no-confidence-votes-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "title": "King Charles raises questions about the Lords",
+      "narration": "British Prime Minister Andy Burnham wants to replace the House of Lords, and Buckingham Palace has raised questions about the proposal. Burnham briefed King Charles before presenting the plan to Parliament. The palace then issued an unusually direct statement asking for clarity about how the strengths of the existing chamber would be protected. The Lords is an unelected upper house that reviews legislation and can send changes back to the elected Commons. Under Burnham’s proposal, a new senate would have no more than four hundred members. Parties would choose members according to their share of the vote, and members would serve limited terms. Burnham offered more details on Friday as questions continued. The Journal notes how unusual it is for the monarchy to enter a debate like this publicly. The episode puts attention on who should serve in the upper chamber and how they should be selected. The palace asked for reassurance that the existing chamber’s strengths would survive the change. A constitutional specialist at University College London described the intervention as unprecedented in modern British democracy. Burnham said on Friday that he would address concerns from the palace and others. The proposal still has to move through the political process.",
+      "sources": [
+        {
+          "label": "WSJ · House of Lords",
+          "url": "https://www.wsj.com/world/uk/burnhams-plan-to-abolish-the-house-of-lords-has-run-into-a-problem-king-charles-084577f8"
+        }
+      ]
+    },
+    {
+      "title": "Washington increases pressure on Cuba",
+      "narration": "The United States is sending Marines to the naval station at Guantanamo Bay for a training exercise in the coming weeks, the Journal reports. U.S. officials described the movement as training. The reporting says some officials could not rule out a further decision by President Trump, although no operation against Cuba had been announced. Secretary of State Marco Rubio announced additional sanctions on Friday. According to the Journal, Rubio favors longer-term pressure aimed at securing political and economic concessions. The Cuban government remains in power despite the intensified pressure from Washington. In its own economic estimate, the Cuban government said the economy would contract by about twelve percent this year, blaming the American fuel blockade. Those figures and the competing explanations for the crisis deserve careful attention. The immediate developments are the announced sanctions and the planned exercise. Any prediction about a larger change in U.S. policy would go beyond what officials have confirmed. The Economist reports the Cuban government’s estimate of a roughly twelve percent contraction this year. The government blamed the U.S. fuel blockade. The figure is an estimate from Cuban authorities, and the reasons for the downturn are politically contested. For the administration, the pressure campaign has yet to produce the change in government that some officials have discussed.",
+      "sources": [
+        {
+          "label": "WSJ · U.S. and Cuba",
+          "url": "https://www.economist.com/the-world-in-brief"
+        }
+      ]
+    },
+    {
+      "title": "Investors question Nvidia’s steady margins",
+      "narration": "A Journal analysis asks why Nvidia’s gross profit margin has been so remarkably steady. Over four quarters, the figures were seventy-five percent, seventy-four point nine, seventy-five and seventy-four point eight. Each matched or exceeded the midpoint of the company’s earlier guidance. The question has taken on greater importance as investors scrutinize management after recent controversies. Nvidia disclosed weaknesses in accounting processes but said they had not produced errors in its reported numbers. It also disclosed investigations by authorities, including a Securities and Exchange Commission examination of its accounting. The government has not accused the company of accounting violations, according to the analysis. One area the Journal examines is the effect of inventory charges and reversals. Those can reflect changes in expected demand, export rules or the introduction of new products. They also involve estimates. The column argues that confidence in those estimates depends partly on confidence in management’s explanations.",
+      "sources": [
+        {
+          "label": "WSJ · Nvidia analysis",
+          "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138"
+        }
+      ]
+    },
+    {
+      "title": "Greg Ip on the risks of pressuring the Fed",
+      "narration": "In his Thursday WSJ Economics newsletter, Greg Ip examines Treasury Secretary Scott Bessent’s criticism of the Federal Reserve. Bessent suggested the central bank was looking too much at past data when it raised rates, pointing to pockets of weakness. Ip notes that Bessent had argued for lower rates throughout the year, offering different reasons along the way. In January he wanted the Fed to help spur investment. In April he argued that core inflation was coming down. Since then, Ip writes, core inflation has risen, particularly in recent months. He sees price pressure spreading beyond energy and the artificial intelligence investment boom. His concern is about the credibility of monetary policy. Forecasting is difficult, and the Treasury secretary could turn out to be right. But public pressure from officials can make an economic argument sound self-serving, creating the appearance of political influence over the central bank.",
+      "sources": [
+        {
+          "label": "WSJ Economics · Greg Ip",
+          "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178"
+        }
+      ]
+    },
+    {
+      "title": "Stocks finish the week higher",
+      "narration": "U.S. stocks ended the week on a positive note as investors welcomed improved consumer sentiment and renewed enthusiasm about artificial intelligence. The Journal also points to constructive comments on trade discussions with China. Markets can respond quickly to changes in expectations, especially when large technology companies account for so much of the major indexes. The latest news from Oracle helped renew interest in spending on computing infrastructure. Investors have been weighing the prospect of strong demand against the cost of building new capacity. The rally offers a contrast with the pressure on corporate bonds from all that borrowing, which we covered earlier. A move in stocks over a day or a week can reflect several forces at once. The next test will be whether company results and economic data support the optimism that returned to the market at the end of the week. The central bank raised its policy rate by a quarter of a percentage point at its December meeting. New York Fed president John Williams has since indicated that further tightening will probably be appropriate next year. The timing remains dependent on incoming data. In his column, Ip is asking how public commentary from political leaders affects the credibility of that process.",
+      "sources": [
+        {
+          "label": "WSJ · U.S. stocks",
+          "url": "https://www.wsj.com/news/archive/2026/12/19"
+        },
+        {
+          "label": "Federal Reserve · December policy statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        }
+      ]
+    },
+    {
+      "title": "Housing suppliers are outperforming the housing market",
+      "narration": "U.S. stocks rallied on Friday as consumer sentiment improved and investors returned to some of the companies tied to artificial intelligence. The Dow rose about one point two percent, the S and P five hundred gained one point five percent, and the Nasdaq climbed one point nine percent. The S and P closed above seven thousand three hundred. The University of Michigan’s consumer sentiment index rose for a second straight month, reaching its highest level since before the conflict with Iran began in February. The Journal reports that results from Oracle helped reassure investors after earlier worries about the sustainability of demand for computing infrastructure. China also described talks with Washington on computing and semiconductors as constructive. The Nasdaq recovered enough from its November low to move out of correction territory. The week had begun with renewed doubts about the technology trade, showing how quickly expectations can shift.",
+      "sources": [
+        {
+          "label": "WSJ · Housing-related stocks",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
+        }
+      ]
+    },
+    {
+      "title": "Olive Garden helps lift Darden sales",
+      "narration": "Darden Restaurants reported higher sales, with Olive Garden helping lead the improvement. Comparable sales increased about three percent across the company, and eight of its nine brands posted gains on that measure. Revenue rose about six percent to roughly three point three billion dollars. Quarterly profit increased to about two hundred fifty million dollars from two hundred thirty-seven million a year earlier. The results give a useful look at how consumers are spending on meals away from home. Restaurant chains have to balance menu prices, traffic, labor and food costs, and sales growth can reflect more than one of those factors. Darden has also been expanding delivery through a relationship with Uber Eats. The company is using the service to reach customers who might otherwise order from another restaurant. Investors will be watching whether delivery adds profitable orders while the dining rooms continue to attract customers. The Journal’s housing analysis makes a distinction between the number of transactions and the work done on the existing housing stock. A household that stays put may still need siding or a new deck. For suppliers, the age and condition of homes can matter alongside mortgage rates and new construction.",
+      "sources": [
+        {
+          "label": "WSJ · Darden earnings",
+          "url": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598"
+        }
+      ]
+    },
+    {
+      "title": "Cruise bookings stretch into 2028",
+      "narration": "Carnival says demand for cruises is strong enough that customers are booking vacations further ahead than usual. The company reported record booking volumes over the past three months, with strength extending into twenty twenty-eight. Management said bookings for both twenty twenty-seven and twenty twenty-eight were at historically high prices when measured in constant currency. Fourth-quarter revenue rose to six point four six billion dollars from six point three three billion a year earlier. Profit fell to two hundred fifty-seven million dollars from four hundred twenty-two million. Higher fuel expenses helped push operating costs up. Adjusted earnings per share nevertheless beat the analysts’ estimate cited by the Journal. Carnival raised its quarterly dividend to twenty cents a share from fifteen cents. The combination of strong bookings and higher costs is worth watching. A full ship can still face pressure on its margins when fuel and other expenses rise faster than ticket revenue.",
+      "sources": [
+        {
+          "label": "WSJ · Carnival earnings",
+          "url": "https://www.wsj.com/business/earnings/carnival-sales-rise-on-cruise-demand-df7226da"
+        }
+      ]
+    },
+    {
+      "title": "Greg Ip on recession risk and the Fed",
+      "narration": "In a column published last weekend, Greg Ip asked when the rising risk of recession deserves more attention. His starting point was that output was growing strongly and unemployment was low. The reason for concern was inflation and the Fed’s willingness to keep raising rates to bring it down. Ip noted that recessions are difficult to predict. In an October Wall Street Journal survey, economists put the average probability of a recession over the coming year at twenty-four percent. He compared that with a historical chance of roughly fifteen percent in a twelve-month period. Those figures describe uncertainty, and the survey was taken before the latest rate decision. The question he poses is how much restraint the economy can absorb before weakness spreads. Housing is one sector to watch because it often turns down before the broader economy does.",
+      "sources": [
+        {
+          "label": "WSJ · Greg Ip",
+          "url": "https://www.wsj.com/economy/central-banking/recession-risk-is-rising-heres-when-to-worry-bc968558"
+        }
+      ]
+    },
+    {
+      "title": "JPMorgan emerges well placed in Optimum bankruptcy",
+      "narration": "JPMorgan Chase is positioned to recover more than three billion dollars it lent to Optimum Communications, even as some rival creditors could recover only about half of what they are owed. That is the expected outcome described by people familiar with the restructuring, the Journal reports. Optimum filed for bankruptcy on Wednesday. The bank had backed financing transactions that other creditors challenged. Optimum itself had also sued the bank, and rival lenders accused it of helping facilitate improper transfers. Those are allegations, and the bankruptcy process determines the treatment of competing claims. The episode is notable because complex deals that change creditors’ relative positions have often been driven by specialist distressed debt investors. A large commercial bank taking an active role illustrates how central those disputes have become to corporate finance. The eventual recoveries will depend on the final restructuring terms.",
+      "sources": [
+        {
+          "label": "WSJ Pro Bankruptcy · Optimum",
+          "url": "https://www.wsj.com/news/archive/2026/12/19"
+        }
+      ]
+    },
+    {
+      "title": "Schumer challenges StubHub’s dispute rules",
+      "narration": "Senator Chuck Schumer is asking StubHub to reverse changes to its customer agreement that would make some disputes more expensive to pursue. Under the proposed rules, a customer initiating arbitration could face a two hundred twenty-five dollar fee. The Journal reports that StubHub previously covered the fee on request for claims below ten thousand dollars. Schumer asked the company to respond by the end of December and said he would seek a Federal Trade Commission investigation if it refused to reverse course. The dispute comes after complaints from customers about ticket delivery and replacements. The company’s terms determine the process a buyer must follow when a transaction goes wrong. A fee that is small relative to a large claim can be significant for someone seeking a refund on a single ticket. The change is scheduled to take effect in January. The proposed reorganization would cut funded debt to about seven point four billion dollars from roughly twenty-five point three billion. Optimum says the reduction would give it more flexibility to invest in its network and services. The plan would also end billionaire Patrick Drahi’s control of the U.S. business.",
+      "sources": [
+        {
+          "label": "Senate Democrats · StubHub / WSJ",
+          "url": "https://www.wsj.com/pro/bankruptcy/daily-briefing-jpmorgans-optimum-debt-deal-pays-off-0456ec17"
+        }
+      ]
+    },
+    {
+      "title": "Tesla offers Cybercab sales to select buyers",
+      "narration": "Tesla has begun offering its Cybercab to a select group of customers, according to the Journal. The company has been trying to turn its ambitions for autonomous transportation into a business. The initial offer includes a price of twenty-nine thousand nine hundred ninety dollars and a monthly charge of two hundred ninety-nine dollars for the relevant service. The terms are limited to eligible customers, so the announcement does not mean the vehicle is broadly available. For investors, the important questions include how quickly production can expand and what revenue the company can earn after a sale. Customers also need to understand the terms of the service and where it can be used. The Journal’s reporting places the offer against a wider competition over automated driving. A sales announcement is one milestone, with the scale of adoption still to be seen. Schumer’s request followed complaints about the handling of tickets around the World Cup, including canceled or undelivered purchases and replacement seats. The Senate office asked whether the company had considered how many consumers might abandon a dispute because of the cost. A buyer’s ability to recover money can depend on the terms accepted at checkout.",
+      "sources": [
+        {
+          "label": "WSJ · Cybercab buyers",
+          "url": "https://www.wsj.com/us-news/leaf-blower-ban-complaints-noise-cf49eee7"
+        }
+      ]
+    },
+    {
+      "title": "Amazon tests smart glasses on delivery routes",
+      "narration": "Amazon delivery drivers are trying smart glasses that put route information into their field of view. The Journal follows a driver in Philadelphia who can see a map and customer instructions in the right lens. The glasses can also flag the presence of a dog. A button on the driver’s vest lets him photograph a delivered package. He told the Journal that the glasses free up a hand and can be quicker than using a handheld device that sometimes asks him to retake a blurry picture. Drivers on dense routes can make more than two hundred twenty stops a day. Small savings at each stop could add up, especially during the holiday rush. There are also questions about comfort and how much information a driver can comfortably take in while moving. Amazon says the technology is intended to help with navigation and other hazards of the job. The Journal spoke with an Austin real estate agent who said he made the decision to buy in about ten minutes. Another early buyer lives in New Jersey, where the vehicle probably will not be usable for some time. The gap between buying the vehicle and being able to use it locally is part of the early customer experience.",
+      "sources": [
+        {
+          "label": "WSJ · Amazon delivery glasses",
+          "url": "https://squawknews.com/news/1110190-will-these-glasses-help-amazon-deliver-your-packages-faster-wsj"
+        }
+      ]
+    },
+    {
+      "title": "Leaf blowers divide neighborhoods",
+      "narration": "A growing number of communities are wrestling with the noise of leaf blowers. The Journal describes disputes over local restrictions and the awkward business of enforcing them. Roughly a hundred eighty municipalities have adopted some form of ban, according to the reporting. In Arlington, Massachusetts, residents have taken an active role in reporting violations. That can make an ordinary disagreement over yard work feel personal. Towns with limited staff may depend on complaints rather than sending inspectors out to look for violations. The rules vary, with some communities focusing on particular seasons or types of equipment. Landscapers and homeowners still have to find a way to clear leaves within the local rules. The debate brings together noise, the convenience of powered equipment and the question of how much one neighbor should be able to dictate what another does outdoors.",
+      "sources": [
+        {
+          "label": "WSJ · Leaf blower restrictions",
+          "url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8"
+        }
+      ]
+    },
+    {
+      "title": "When should businesses let AI decide?",
+      "narration": "In DealBook, consultants Mike Walsh and Nitin Mittal argue that businesses are spending too much time measuring artificial intelligence by the hours it saves. Their book, Abundant Intelligence, asks managers to look at the decisions people make and where better information might change the outcome. Consider a hotel that offers self-service check-in. Some guests want to get to their rooms quickly. Others need a person who can handle an unusual request or reassure them when something has gone wrong. The consultants’ point is that the best division of work depends on the decision and the customer. Managers may resist handing decisions to a system because they worry about losing control. A useful starting exercise, they suggest, is to map decisions and identify where human judgment matters most. That is their recommendation, and companies still have to test whether the approach improves results. Arlington received five hundred sixty-seven formal complaints between March twenty twenty-five and December eighth this year. Officials said they issued three hundred forty-nine warnings and a hundred fines, of which only thirty-eight were paid. One landscaping company said it spent forty-five thousand dollars on electric equipment and batteries and now adds a two point five percent electric tool fee.",
+      "sources": [
+        {
+          "label": "NYT DealBook · AI decisions",
+          "url": "https://www.nytimes.com/column/dealbook"
+        }
+      ]
+    },
+    {
+      "title": "BYU knocks Indiana out of the football playoff",
+      "narration": "BYU beat Indiana thirty-one to twenty-one in Friday’s first-round College Football Playoff game in Provo. BYU jumped out to a fourteen to nothing lead in the first quarter and went into halftime ahead twenty-eight to fourteen. Indiana cut the margin to seven in the third quarter, but BYU added a field goal in the fourth and kept the Hoosiers from closing the gap. The box score lists a hundred sixty-nine passing yards and seventy-three rushing yards for BYU quarterback Bear Bachmeier. Indiana quarterback Josh Hoover threw for two hundred twenty-four yards, and receiver Charlie Becker had a hundred sixteen receiving yards. BYU moved to eleven and two, while Indiana finished eleven and three. The early deficit forced Indiana to chase the game, and the fourth quarter produced no points for the visitors. We’ll keep an eye on the rest of the opening round this weekend. The Athletic reports that Bachmeier completed fifteen of twenty passes and had a hand in ten of BYU’s eleven successful third- and fourth-down conversions. The Cougars advance to the Peach Bowl against top-seeded Georgia. Friday’s win also knocked out last season’s national champion.",
+      "sources": [
+        {
+          "label": "The Athletic · BYU–Indiana",
+          "url": "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-final-result-score/"
+        }
+      ]
+    },
+    {
+      "title": "Iowa reaches the playoff on a modest budget",
+      "narration": "The Journal looks at how Iowa built a playoff team without spending like the biggest programs. Coach Kirk Ferentz has relied on player development and a roster built around the program’s strengths. The reporting describes how Iowa can use its defensive approach to reduce the need for expensive individual matchups in the secondary. Some players have stayed and developed instead of looking for a new opportunity elsewhere. Backup quarterback Hank Brown is one example. Linebacker Cam Buffington came from an eight-player high school football program in a small Iowa town. The Hawkeyes’ defense ranked eleventh nationally in the Journal’s account. Iowa faces Tennessee on Saturday. The matchup offers a chance to see how a team assembled around continuity and development handles a playoff opponent. The broader question for college football is how programs with different resources can compete as player compensation and roster movement reshape the sport. The Journal describes how Iowa’s coaches chose to trust quarterbacks who already knew the offense. Offensive coordinator Tim Lester preferred that familiarity, and Brown emerged as the starter. The team’s leading tackler, Buffington, played eight-player football in Winfield, a town of about a thousand people. Iowa has previously found contributors in similarly small programs.",
+      "sources": [
+        {
+          "label": "WSJ · Iowa football",
+          "url": "https://www.wsj.com/sports/football/iowa-kirk-ferentz-playoff-2fd89fb4"
+        }
+      ]
+    },
+    {
+      "title": "Why college basketball crowds look sparse",
+      "narration": "The Athletic examines a familiar college basketball television sight: a major game played in front of conspicuously empty seats. The story explores the trade-offs when teams play at neutral sites instead of on campus. A neutral venue can give a matchup a national stage, but attracting a large crowd requires fans to travel and sometimes pay for a hotel. Campus games have an established audience of students and local supporters. UConn coach Dan Hurley has been among the voices questioning the atmosphere at some events. The challenge for organizers is to balance the appeal of a high-profile matchup with the practical cost of filling the building. A sparse crowd can change the sound and energy of a game even when the teams on the floor are excellent. The story is a reminder that scheduling decisions shape the experience for people watching in the arena and at home. One Detroit-area game drew an announced crowd of just three thousand six hundred sixty-seven in an arena that seats twenty thousand. The Athletic reports that organizers cut lower-level ticket prices sharply after a two-for-one offer failed to draw enough buyers. This weekend, Michigan State and Gonzaga meet in Palm Springs, while Virginia Commonwealth and Mississippi State play in Huntsville. The larger NCAA tournament field also gives coaches more room to schedule difficult nonconference games.",
+      "sources": [
+        {
+          "label": "The Athletic · Neutral-site basketball",
+          "url": "https://www.nytimes.com/athletic/7873074/2026/12/18/college-basketball-neutral-site-games-poor-attendance/"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s the W E Pod for today. You’ll find the sources for each story in the show notes. Thanks for listening, and enjoy your weekend."
+}
