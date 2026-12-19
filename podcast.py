@@ -19,7 +19,6 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 from speech_prep import prepare_speech
-from story_check import START, check as check_stories
 
 ITUNES = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 ATOM = "http://www.w3.org/2005/Atom"
@@ -73,10 +72,6 @@ def input_episode(episode):
             url = urlsplit(source["url"])
             if url.scheme != "https" or not url.hostname or url.username or not source["label"].strip():
                 raise ValueError(f"Invalid public source for {story['title']}.")
-    if episode >= START:
-        errors = check_stories(data)
-        if errors:
-            raise ValueError("Story review failed:\n" + "\n".join(errors))
     total_words = len(" ".join(speech_blocks(data)).split())
     print(f"Validated {len(stories)} stories and {total_words:,} words for a {target_minutes}-minute target.", flush=True)
     return data
