@@ -47,3 +47,44 @@ fails. An incomplete render or a failed feed check stops deployment.
 ## Pronunciation and spoken text
 
 Uses the reviewed vendored speech snapshot v0.1.2 from https://github.com/alfduck77/podcast-toolkit/tree/93cd4ccb9d81efb614a07d40f358beabeb743249/speech/v0.1.2 . The validated written script and source links are unchanged. Speech preparation applies only to the narration passed to Kokoro, retains am_liam at native speed, and reads ERA as separate letters and uses the listener's preferred American pronunciation of Notre Dame in every context. Run `python -m unittest -v test_speech_prep` for offline regression tests. Dictionary phonemes were listener-approved in GeminiPod; confirm the voice-specific result in normal listening. Update the toolkit and copy reviewed versions deliberately; no private-repo credential or moving runtime dependency.
+
+## Story review before publishing
+
+Starting December 20, 2026, every new episode must pass the story review gate.
+It runs before Kokoro installation in Actions and again inside the publisher.
+A failure stops publication before rendering. Historical episodes remain playable.
+
+Write and edit stories by title. After all length changes, read each complete
+narration against its title and source, including its final sentences. Check
+that every sentence belongs to that story. Never approve a story just because
+the word count passes.
+
+Add a `review` object to each story after that review. Example
+
+```json
+"review": {
+  "topics": ["Optimum", "JPMorgan"],
+  "approved": true,
+  "sha256": "HASH_FROM_REVIEWED_TEXT",
+  "allowed_cross_references": []
+}
+```
+
+Choose at least two specific phrases used in the opening and narration, unique
+to that story where possible. Avoid generic words such as “stocks” or “housing.”
+The checker flags references to other stories' topic phrases and repeated
+nine-word passages. For an intentional cross-reference, review the passage and
+list the other story's exact title in `allowed_cross_references`. This exception
+applies to the entire story, so use it sparingly.
+
+Run `python story_check.py episodes/YYYY-MM-DD.json --hashes` to obtain the
+title and narration hashes after reviewing the text. Copy each hash into its
+own review object and set approved to true only after reading that story.
+Any subsequent title or narration edit invalidates its hash and requires
+another review. Then run `python story_check.py episodes/YYYY-MM-DD.json`.
+Run `python -m unittest -v test_story_check` to test the checker.
+
+The checker is a safeguard, not a semantic fact checker. It cannot detect every
+paraphrased topic switch or verify reporting. The final full-story review remains
+necessary. `--audit` can inspect an older script with topic phrases supplied in
+review objects without requiring approval hashes. No historical audio is changed.
