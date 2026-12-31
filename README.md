@@ -46,7 +46,7 @@ fails. An incomplete render or a failed feed check stops deployment.
 
 ## Pronunciation and spoken text
 
-`pronunciation_overrides.json` is a copy of the shared list kept in Steven's private podcast-toolkit repository. Change the shared list first, then copy the whole file here and to briefing-feed. Do not edit this copy by itself.
+`pronunciation_overrides.json` is a copy of the shared list kept in the podcast-toolkit repository. Change the shared list first, then copy the whole file here and to briefing-feed. Do not edit this copy by itself.
 
 Rules that depend on context, such as dates, money and "AI" as two letters, are in `speech_prep.py`. They change only the text sent to the voice. The written script and source links stay as they are, and the am_liam voice stays at normal speed. ERA is read as separate letters, and Notre Dame uses the listener's preferred American pronunciation everywhere.
 
