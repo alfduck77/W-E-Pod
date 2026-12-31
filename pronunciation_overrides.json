@@ -2,26 +2,56 @@
   "Kelce": {
     "phonemes": "kˈɛlsi",
     "source": "https://www.pro-football-reference.com/friv/pronunciation-guide.htm",
-    "status": "Approved by listener after before/after audio review on 2026-12-06"
+    "status": "Approved by listener after before/after audio review on 2026-12-06."
   },
   "Shough": {
     "phonemes": "ʃˈʌk",
     "source": "https://www.si.com/nfl/nfl/tyler-shough-talks-about-his-name-saints-coach-kellen-moore",
-    "status": "Approved by listener after Pod Insights before/after audio review on 2026-12-06"
+    "status": "Approved by listener after before/after audio review on 2026-12-06."
   },
   "Los Angeles": {
     "phonemes": "lɔs ˈænʤələs",
     "source": "https://www.laalmanac.com/geography/ge13c.php",
-    "status": "Approved by listener after Pod Insights before/after audio review on 2026-12-06"
+    "status": "Approved by listener after before/after audio review on 2026-12-06."
   },
   "Notre Dame": {
     "phonemes": "nˈOɾəɹ dˈAm",
     "source": "https://www.oxfordlearnersdictionaries.com/us/definition/english/the-university-of-notre-dame",
-    "status": "Listener preference Dec 6: American pronunciation for all references, including Paris cathedral; actual v0.1.2 audio review pending."
+    "status": "Listener preference 2026-12-06: American pronunciation everywhere, including the Paris cathedral. Approved by listener."
   },
   "résumé": {
     "phonemes": "ɹˈɛzəmˌA",
     "source": "https://dictionary.cambridge.org/us/dictionary/english/resume",
-    "status": "Approved by listener after Pod Insights before/after audio review on 2026-12-06"
+    "status": "Approved by listener after before/after audio review on 2026-12-06."
+  },
+  "Houthi": {
+    "phonemes": "hˈuθi",
+    "source": "Listener request 2026-12-11 (HOO-thee / HOO-theez)",
+    "status": "Listener request 2026-12-11; default misaki said HOW-thigh."
+  },
+  "Houthis": {
+    "phonemes": "hˈuθiz",
+    "source": "Listener request 2026-12-11 (HOO-thee / HOO-theez)",
+    "status": "Listener request 2026-12-11; default misaki said HOW-thighs."
+  },
+  "restaurant": {
+    "phonemes": "ɹˈɛstɹˌɑnt",
+    "source": "Listener request 2026-12-31 (REST-ront, two syllables)",
+    "status": "Listener request 2026-12-31; the default voice said REST-runt."
+  },
+  "restaurants": {
+    "phonemes": "ɹˈɛstɹˌɑnts",
+    "source": "Listener request 2026-12-31 (REST-ront, two syllables)",
+    "status": "Listener request 2026-12-31; the default voice said REST-runt."
+  },
+  "restaurant's": {
+    "phonemes": "ɹˈɛstɹˌɑnts",
+    "source": "Listener request 2026-12-31 (REST-ront, two syllables)",
+    "status": "Listener request 2026-12-31; the default voice said REST-runt."
+  },
+  "restaurant’s": {
+    "phonemes": "ɹˈɛstɹˌɑnts",
+    "source": "Listener request 2026-12-31 (REST-ront, two syllables)",
+    "status": "Listener request 2026-12-31; the default voice said REST-runt."
   }
 }

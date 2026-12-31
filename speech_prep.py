@@ -1,4 +1,4 @@
-"""Shared speech snapshot v0.1.2; derived from GeminiPod speech release 2026-12-06.
+"""Speech preparation, derived from the GeminiPod speech release of 2026-12-06.
 General-news guards preserve non-sports meanings. Apply once, only to narration.
 """
 import datetime as dt
@@ -92,6 +92,16 @@ def spoken_notation(text):
                 lambda m:m[1]+"résumé",text,flags=re.I)
     return text
 
+AI_PHONEMES = {"": "ˌAˈI", "s": "ˌAˈIz", "'s": "ˌAˈIz", "’s": "ˌAˈIz"}
+
+
+def spoken_ai(text):
+    """Say "AI" as the letters A-I. Written as "A I", the voice can read the first letter as the
+    word "a" (uh). Capitals only, so names such as Ai Weiwei are left alone. Same rule as briefing-feed."""
+    return re.sub(r"(?<![\w\[])AI(s|'s|’s)?(?![\w\]])",
+                  lambda m: "[" + m[0] + "](/" + AI_PHONEMES[m[1] or ""] + "/)", text)
+
+
 def _prepare_speech(text, overrides):
     text = spoken_notation(text)
     text = re.sub(r"(?<=\d)\s*°\s*F\b", " degrees Fahrenheit", text, flags=re.I)
@@ -99,7 +109,7 @@ def _prepare_speech(text, overrides):
     text = re.sub(r"(?<=\d)\s*%", " percent", text)
     # Both the baseball statistic and Equal Rights Amendment are initialisms.
     text = re.sub(r"\bERA\b", "E R A", text)
-    text = re.sub(r"\b(NFL|MLB|GDP|CPI|CEO|FBI|SEC|AI|UAW)\b", lambda m: " ".join(m[0]), text)
+    text = re.sub(r"\b(NFL|MLB|GDP|CPI|CEO|FBI|SEC|UAW)\b", lambda m: " ".join(m[0]), text)
     text = re.sub(r"(?<![\w$])\$(\d[\d,.]*)\s*(billion|million|trillion|[BMT]\b)", lambda m: m[1]+" "+{"b":"billion","m":"million","t":"trillion"}.get(m[2].lower(),m[2].lower())+" dollars", text, flags=re.I)
     text = re.sub(r"(?<![\w$])\$(\d[\d,]*(?:\.\d+)?)", r"\1 dollars", text)
     text = re.sub(r"\b(\d+)-(\d+)(?:-(\d+))?(\s+(?:overall\s+)?record\b)", lambda m: "record of "+m[1]+" wins and "+m[2]+" losses"+(" and "+m[3]+" ties" if m[3] else ""), text, flags=re.I)
@@ -119,7 +129,7 @@ def _prepare_speech(text, overrides):
             key = re.sub(r"[-‑–]", " ", m[0].casefold())
             return "["+m[0]+"](/"+lookup[key]["phonemes"]+"/)"
         text = re.sub(pattern, override, text, flags=re.I)
-    return text
+    return spoken_ai(text)
 
 
 def prepare_speech(text, overrides=None):
