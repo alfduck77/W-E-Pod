@@ -60,6 +60,18 @@ class SpeechReleaseTests(unittest.TestCase):
         for expected in ("[Shough](/ʃˈʌk/)","[Los Angeles](/lɔs ˈænʤələs/)","[Notre Dame](/nˈOɾəɹ dˈAm/)","[résumé](/ɹˈɛzəmˌA/)","Play will resume."):
             self.assertIn(expected,text)
 
+    def test_ai_said_as_letters(self):
+        self.assertEqual(prepare_speech("AI tools, AIs, AI's role, AI’s cost, AI-focused and OpenAI. Ai Weiwei.",{}),
+                         "[AI](/ˌAˈI/) tools, [AIs](/ˌAˈIz/), [AI's](/ˌAˈIz/) role, [AI’s](/ˌAˈIz/) cost, "
+                         "[AI](/ˌAˈI/)-focused and OpenAI. Ai Weiwei.")
+
+    def test_shared_list_words(self):
+        text=prepare_speech("Restaurants closed. The restaurant's owner and a restaurant’s chef left one restaurant. "
+                            "A restaurateur stayed. The Houthis and a Houthi drone.")
+        for expected in ("[Restaurants](/ɹˈɛstɹˌɑnts/)","[restaurant's](/ɹˈɛstɹˌɑnts/)","[restaurant’s](/ɹˈɛstɹˌɑnts/)",
+                         "one [restaurant](/ɹˈɛstɹˌɑnt/).","A restaurateur stayed.","[Houthis](/hˈuθiz/)","[Houthi](/hˈuθi/)"):
+            self.assertIn(expected,text)
+
     def test_override(self):
         self.assertEqual(prepare_speech("Kelce and Kelceville.",{"Kelce":{"phonemes":"kˈɛlsi"}}),
                          "[Kelce](/kˈɛlsi/) and Kelceville.")

@@ -46,4 +46,8 @@ fails. An incomplete render or a failed feed check stops deployment.
 
 ## Pronunciation and spoken text
 
-Uses the reviewed vendored speech snapshot v0.1.2 from https://github.com/alfduck77/podcast-toolkit/tree/93cd4ccb9d81efb614a07d40f358beabeb743249/speech/v0.1.2 . The validated written script and source links are unchanged. Speech preparation applies only to the narration passed to Kokoro, retains am_liam at native speed, and reads ERA as separate letters and uses the listener's preferred American pronunciation of Notre Dame in every context. Run `python -m unittest -v test_speech_prep` for offline regression tests. Dictionary phonemes were listener-approved in GeminiPod; confirm the voice-specific result in normal listening. Update the toolkit and copy reviewed versions deliberately; no private-repo credential or moving runtime dependency.
+`pronunciation_overrides.json` is a copy of the shared list kept in Steven's private podcast-toolkit repository. Change the shared list first, then copy the whole file here and to briefing-feed. Do not edit this copy by itself.
+
+Rules that depend on context, such as dates, money and "AI" as two letters, are in `speech_prep.py`. They change only the text sent to the voice. The written script and source links stay as they are, and the am_liam voice stays at normal speed. ERA is read as separate letters, and Notre Dame uses the listener's preferred American pronunciation everywhere.
+
+Run `python -m unittest -v test_speech_prep` for the offline tests.
