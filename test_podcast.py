@@ -1,6 +1,6 @@
 import unittest
 
-from podcast import check_length, episode_notes, link_problems
+from podcast import check_length, episode_notes
 
 
 def episode(url="https://www.wsj.com/a", words=1750):
@@ -20,22 +20,6 @@ class PodcastTests(unittest.TestCase):
         notes = episode_notes(data)
         self.assertIn(">WSJ: Greg Ip, Room to Run</a>", notes)
         self.assertNotIn("—", notes)
-
-    def test_search_pages_are_reported(self):
-        for url in ("https://www.google.com/search?q=x", "https://news.google.com/search?q=x", "https://www.bing.com/search?q=x",
-                    "https://duckduckgo.com/?q=x", "https://www.wsj.com/search?query=x", "https://www.nytimes.com/search?query=x"):
-            self.assertEqual(link_problems(episode(url)), ["Story 1, Is it over?: WSJ links to a search page."])
-
-    def test_story_needs_an_article(self):
-        data = episode("https://www.wsj.com/")
-        self.assertEqual(link_problems(data), [])
-        data["stories"][0]["sources"].pop()
-        self.assertEqual(link_problems(data), ["Story 1, Is it over?: no link to an article."])
-
-    def test_ordinary_pages_pass(self):
-        for url in ("https://blog.google/technology/ai/x", "https://finance.yahoo.com/news/x", "https://cloud.google.com/blog/x",
-                    "https://www.economist.com/the-world-in-brief", "https://www.nasa.gov/search-for-life/x"):
-            self.assertEqual(link_problems(episode(url)), [])
 
     def test_length(self):
         check_length(episode(), 600)

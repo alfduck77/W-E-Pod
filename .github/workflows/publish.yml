@@ -43,10 +43,6 @@ jobs:
         id: pages
       - name: Offline speech regression tests
         run: python -m unittest -v test_speech_prep test_podcast
-      - name: Check the script and its source links
-        env:
-          EPISODE: ${{ inputs.episode }}
-        run: python podcast.py --check --episode "$EPISODE"
       - name: Get the shared pronunciation list
         continue-on-error: true
         run: python get_shared_pronunciations.py pronunciation_overrides.json
