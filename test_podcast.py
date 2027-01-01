@@ -1,6 +1,6 @@
 import unittest
 
-from podcast import check_length, episode_notes
+from podcast import check_length, episode_date, episode_notes
 
 
 def episode(url="https://www.wsj.com/a", words=1750):
@@ -20,6 +20,13 @@ class PodcastTests(unittest.TestCase):
         notes = episode_notes(data)
         self.assertIn(">WSJ: Greg Ip, Room to Run</a>", notes)
         self.assertNotIn("—", notes)
+
+    def test_second_episode_on_a_date(self):
+        self.assertLess(episode_date("2026-12-31"), episode_date("2026-12-31-v2"))
+        self.assertLess(episode_date("2026-12-31-v2"), episode_date("2027-01-01"))
+        for name in ("2026-12-31-v1", "2026-12-31-2", "2026-13-01", "20261231", "../2026-12-31"):
+            with self.assertRaises(ValueError):
+                episode_date(name)
 
     def test_length(self):
         check_length(episode(), 600)
