@@ -1,0 +1,297 @@
+{
+  "title": "December 12, 2026 — Ukraine’s uneasy pause, Vance’s warning, and the weekend’s biggest stories",
+  "summary": "A Saturday edition built from the full Wall Street Journal, The 10-Point, The Economist, DealBook and sports reporting. We cover Ukraine’s battlefield and diplomacy, the fight over the Republican Party’s future, Washington’s funding deal, Saudi nuclear talks, retirement accounts locked by a cyber incident, the AI business model, and the latest search for MH370. Then: the World Cup on Netflix, Lego, a very unusual holiday party, small museums, long-haul flights and a full football weekend.",
+  "intro": "Good morning. It’s Saturday, December twelfth, twenty twenty-six. This is W E Pod. We begin with two very different developments in the war in Ukraine: the killing of a senior Ukrainian general in Kyiv and a proposed holiday pause in the fighting. In Washington, J. D. Vance is warning Republicans that economic frustration could upend the party, while Congress has passed a temporary funding bill. We’ll look at the conditions around a proposed Saudi nuclear agreement, a cyber incident that has locked many retirement savers out of their accounts, and what new reporting says about the business behind artificial intelligence. Then we’ll travel from a remote patch of ocean in the search for Flight M H three seventy to some smaller museums worth seeking out, and finish with Army–Navy, the Heisman, and the Chiefs’ Sunday game.",
+  "target_minutes": 30,
+  "stories": [
+    {
+      "title": "A car bomb kills a Ukrainian general as attacks continue",
+      "narration": "A car bomb in Kyiv killed Ukrainian Brigadier General Serhii Sirchenko and three other people, according to Ukrainian officials. Sirchenko was a deputy commander in Ukraine’s northern military command. Authorities have opened a terrorism investigation and accused Russia of being behind the attack. Moscow denies responsibility, and the public evidence available so far does not establish who planted the bomb. That distinction matters: Ukrainian investigators have registered more than a thousand sabotage and terrorism cases they attribute to Russia since 2024, but the cases vary and attribution is not automatic proof. Ukrainian President Volodymyr Zelenskyy has been briefed on the investigation, and security officials are examining how the attackers could have identified the vehicle and its route. A bomb in a capital city is especially unsettling because it raises the possibility of an inside network, not just a strike from the air. Investigators will need to establish the explosive device, its timing, surveillance around the car and any communication among suspects before assigning responsibility.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Weekend edition, page A10",
+          "url": "https://www.wsj.com/world/europe/"
+        },
+        {
+          "label": "Reuters · Ukraine security and Russian strikes",
+          "url": "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/"
+        }
+      ]
+    },
+    {
+      "title": "A holiday ceasefire is proposed, but the terms are unsettled",
+      "narration": "The Kremlin says Vladimir Putin agreed to a temporary ceasefire over the New Year and Orthodox Christmas after speaking with President Trump. The proposed pause would cover December thirty-first through January second and January sixth through eighth. Trump also said a pause around December twenty-fourth through twenty-sixth was being considered. Moscow says the proposal originated with Putin. Kyiv has not formally confirmed that it has accepted the plan, and the practical terms still need to be worked out. A brief pause could give civilians a respite and allow exchanges, but it would not settle the territorial and security questions that have kept the war going. The announcement also came as Russian strikes killed civilians elsewhere in Ukraine and as the car bombing in Kyiv raised new questions about security behind the front lines. For now, this is a diplomatic opening, not a signed comprehensive truce. The test will be whether both militaries receive clear instructions, whether violations can be investigated, and whether any pause lasts beyond the holiday dates. Ukrainian leaders have repeatedly said they are open to a ceasefire that is real and reciprocal, while warning that Russia could use a pause to regroup. That history is why the details matter more than the announcement. The proposal’s calendar would cover two different religious celebrations: the New Year period and Orthodox Christmas, which falls in January. That could matter for families, prisoners and people trying to travel or restore basic services. But temporary ceasefires have failed before when commanders dispute what counts as a violation or when one side believes the other is exploiting restraint.",
+      "sources": [
+        {
+          "label": "Reuters · Putin agrees to holiday ceasefire, Kyiv response not finalized",
+          "url": "https://anewz.tv/world/world-news/28058/putin-agrees-to-holiday-ceasefire-in-ukraine-trump-says/news"
+        },
+        {
+          "label": "The Economist · The World in Brief: Russia and Ukraine back holiday truce",
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/12/russia-and-ukraine-back-holiday-truce"
+        }
+      ]
+    },
+    {
+      "title": "Vance warns Republicans that economic anger could become a revolt",
+      "narration": "In a Wall Street Journal interview, Vice President J. D. Vance warned that the country could face a revolution if Republicans ignore problems such as wealth inequality, the cost of housing and health care, and the feeling that too many people are shut out of the American dream. As he considers a 2028 presidential bid, Vance is trying to define his version of Trumpism: he says it should continue the president’s populist politics, but with his own generational identity and a sharper focus on costs. His critics inside the party say that sounds too much like the Democrats; Vance calls it applying conservative principles to problems that could otherwise push voters toward the left. The interview also exposed the limits of the pitch. He wants more homes built and supports higher taxes on companies that move jobs overseas, but opposes a federal minimum-wage increase and higher taxes on the ultrawealthy. He said high health-care costs matter more than simply changing who pays the bill, and voiced support for curbing consolidation and surprise billing. He also defended the administration’s mass-deportation policy as one way to ease housing demand. Vance was asked about his post blaming the Iran war and its economic fallout for Republicans’ midterm losses. He said launching the war was not his decision, though he advises the president and supports him once a decision is made. The interview reads both as a policy argument and as a preview of a Republican contest over whether the party’s next leader should build on Trump’s populism or return to older conservative economics.",
+      "sources": [
+        {
+          "label": "The 10-Point · Vance’s Warning to Republicans",
+          "url": "https://www.wsj.com/politics/policy/vance-in-interview-warns-of-revolution-if-gop-doesnt-embrace-populism-b30cb3b5"
+        },
+        {
+          "label": "The Wall Street Journal · Vance interview",
+          "url": "https://www.wsj.com/politics/policy/vance-in-interview-warns-of-revolution-if-gop-doesnt-embrace-populism-b30cb3b5"
+        }
+      ]
+    },
+    {
+      "title": "Congress averts a shutdown with a stopgap through March",
+      "narration": "The Senate passed an interim funding bill eighty-two to fourteen on Friday, just hours before a shutdown deadline. It now goes to President Trump, who has said he wants the government to stay open. The measure funds most federal agencies through March nineteenth. Veterans Affairs, military construction and the legislative branch receive full-year funding. It is a narrow bridge, not a budget settlement: lawmakers still have not passed the regular spending bills for the next fiscal year. The Senate had tried to assemble a broader package that included year-end priorities, but that plan failed to get enough support. Senate Majority Leader John Thune then turned to the narrower House bill. One senator, Rick Scott, briefly held up the vote while seeking consideration of a daylight-saving-time measure. The temporary agreement avoids an immediate closure, but sets up another funding fight early next year. That next deadline will arrive with Democrats poised to take control of the House, giving the parties little time and plenty of incentive to argue over spending, border policy and the administration’s priorities. The practical result for federal workers and contractors is that pay and services continue for now; the political bargaining has simply moved to March. The vote is more consequential than a short extension can sound. Several agencies will now plan around a March deadline rather than the end of the week, while the full-year allocations for veterans and military construction give those departments more certainty. The legislative branch itself also receives full-year funding. Yet the continuing resolution generally carries forward existing spending levels, which can constrain agencies and delay new projects.",
+      "sources": [
+        {
+          "label": "Associated Press · Senate passes stopgap bill",
+          "url": "https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74"
+        },
+        {
+          "label": "U.S. Senate Daily Press · December 11 roll call",
+          "url": "https://www.dailypress.senate.gov/"
+        }
+      ]
+    },
+    {
+      "title": "Trump ties a Saudi nuclear deal to normalization with Israel",
+      "narration": "President Trump is holding up a civil nuclear cooperation agreement with Saudi Arabia unless Riyadh agrees to normalize relations with Israel. The two countries have been discussing a deal that would give Saudi Arabia access to American nuclear technology. But the arrangement has faced bipartisan questions in Congress because it does not include the strongest restrictions on uranium enrichment and spent-fuel reprocessing that are intended to prevent a civilian program from becoming a path to nuclear weapons. The Senate recently rejected an effort to block the agreement by a narrow vote. The diplomatic condition creates another obstacle. Saudi leaders have said they will not establish formal ties with Israel without a credible path toward a Palestinian state. Israel’s new prime minister, Gadi Eisenkot, opposes Palestinian statehood. The deal could bring Washington a strategic partnership and Saudi investment, and could deepen security ties among the United States, Israel and Gulf states. But it would also ask Congress to accept a nuclear arrangement with weaker nonproliferation safeguards at a time when the regional security picture remains volatile. The immediate question is whether Trump’s condition is a negotiating position or a firm prerequisite. The larger question is whether the parties can bridge the gap between Saudi demands on Palestinians and Israel’s current government. The nuclear negotiations are not happening in a vacuum. Saudi Arabia has been seeking a security relationship with Washington and wants access to technology that could help diversify its economy beyond oil. American officials, in turn, see the kingdom as a key partner in regional security and energy markets. But enrichment is the central technical concern: if a country can enrich uranium to high levels, it can potentially move more quickly toward weapons material.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Trump to hold up Saudi nuclear deal",
+          "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027"
+        },
+        {
+          "label": "The 10-Point · Warning Signs Flash Red for America’s AI Bet",
+          "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027"
+        }
+      ]
+    },
+    {
+      "title": "Lisa Cook’s lawyer calls a White House hearing an ambush",
+      "narration": "A lawyer for Federal Reserve Governor Lisa Cook says a White House hearing set for Monday is an ambush that could lay the groundwork for a criminal case. Cook has denied wrongdoing in a dispute over mortgage paperwork and is suing to keep her position on the Fed board. The Supreme Court allowed her to remain in office while that challenge proceeds. The latest dispute is over what evidence the White House has shared and whether Cook will have a fair chance to respond. Her lawyer says the administration has not disclosed the material it intends to use. The administration has not publicly established that Cook committed a crime. A White House hearing would add a new front to the battle over presidential power and the independence of the central bank. The Fed sets interest-rate policy, and its credibility depends in part on the public believing that governors can make decisions without being removed for political reasons. The case is unusual, and its outcome could shape how far presidents can go in challenging members of independent agencies. Monday’s hearing may clarify the administration’s evidence, or it may deepen the legal fight. The next step will likely depend on whether Cook gets the documents and a meaningful opportunity to answer the allegations. For the Federal Reserve, the stakes extend beyond one governor’s job. The Fed’s rate-setting committee is supposed to weigh economic evidence, not the White House’s preferred borrowing costs. If officials conclude that a president can remove a governor through a disputed mortgage allegation, future policymakers could face pressure to align with the administration. At the same time, an independent process still needs to investigate credible claims.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Weekend edition, page A2",
+          "url": "https://www.wsj.com/politics/policy/lisa-cooks-lawyer-says-upcoming-white-house-hearing-could-be-an-ambush-1f26181a"
+        },
+        {
+          "label": "Supreme Court docket · Cook v. Trump",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25a312.html"
+        }
+      ]
+    },
+    {
+      "title": "A 401(k) provider outage leaves savers waiting for access",
+      "narration": "Principal Financial’s customer-facing retirement systems have been down for more than a week after the company detected suspicious activity. The firm took the systems offline on December third as a precaution. People using plans administered by Principal have been unable to access some account information or carry out routine transactions, including certain retirement-plan changes. The company says account balances and savings remain secure and that its core trading and asset-management systems are functioning. It has restored some processes, but it has not given a firm date for full access. The outage affects a large business: Principal administers plans for about forty-six thousand employers and fourteen million individuals, including employees at companies such as American Express and McCormick. The disruption arrives during a period when workers may be reviewing balances, making year-end changes or trying to complete transactions before the calendar turns. It also shows how a cyber incident can interfere with financial life even if money has not been stolen. The distinction between funds being safe and customers being able to use their accounts is real, but it offers little comfort to someone who needs to make a time-sensitive decision. Principal has not said who caused the incident or what information may have been exposed. Those are separate questions from whether the assets remain intact. Retirement accounts are usually treated as quiet infrastructure: people check them occasionally, change a contribution rate or move money between funds. When the website and phone systems fail, that infrastructure becomes visible. Employers may also have to answer questions from workers even though the plan administrator controls the system. A saver approaching retirement could be especially anxious about whether a transaction has gone through, while a younger worker may simply be unable to see whether payroll contributions arrived.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Principal Financial outage",
+          "url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51"
+        },
+        {
+          "label": "Principal Financial Group · Customer updates",
+          "url": "https://www.principal.com/about-us/news"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI’s revenue miss tests the business behind the AI race",
+      "narration": "New reporting paints a less automatic path from powerful AI models to profits. OpenAI missed internal revenue goals in several areas, including business products and advertising, while a new model launch is meant to bring customers back to its service. Separately, data from the model-routing platform OpenRouter shows a growing shift toward cheaper models, including open-weight systems developed in China. Those models can be downloaded and run by businesses on their own cloud infrastructure, often for less than a premium subscription or API call. That gives companies a choice: use an expensive frontier model for difficult work and a cheaper model for routine tasks. It is a rational purchasing decision, but it puts pressure on the leading American labs to show that their most expensive systems provide enough extra value to justify the price. The market remains large and fast-moving, and one quarter’s miss does not establish a long-term trend. Still, the combination of slower revenue than expected and customers testing alternatives challenges the assumption that the biggest model companies will automatically capture the value created by AI. The next stage of competition may be as much about reliability, cost and integration as raw benchmark performance. The choice of model can also change quickly. A business might route a customer-service question to a low-cost model, send a complicated contract to a more capable system and keep sensitive records on its own servers. Open-weight models make that flexibility possible, though they also require technical staff to deploy and secure them. The share of usage on one platform does not tell us the entire market, and free or inexpensive usage does not always translate into sustainable profits for the model maker.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · OpenAI financials and new model launch",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+        },
+        {
+          "label": "The Wall Street Journal · Chinese models challenge U.S. AI labs",
+          "url": "https://www.wsj.com/tech/ai/openai-and-anthropic-are-threatened-by-a-mass-shift-to-cheap-chinese-models"
+        },
+        {
+          "label": "The 10-Point · Warning Signs Flash Red for America’s AI Bet",
+          "url": "https://www.wsj.com/tech/ai/the-warning-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b"
+        }
+      ]
+    },
+    {
+      "title": "Europe worries Russia’s shadow campaign could widen",
+      "narration": "European officials are increasingly concerned about a campaign of cyberattacks, sabotage and other operations they attribute to Russia. The Wall Street Journal describes a missile landing in the Polish countryside near joint NATO exercises, alongside fires, explosions and other incidents that have alarmed officials across the region. Some suspected operations are believed to use intermediaries or people recruited for specific tasks, making it harder to prove who directed them. Moscow denies responsibility for many accusations. European governments face a difficult choice: respond forcefully and risk escalation, or keep the response limited and invite more operations. The incidents are often designed to create uncertainty as much as physical damage. A fire or cyberattack can disrupt infrastructure, test emergency services and make the public wonder whether its government is in control. NATO members are also debating what kinds of activity should count as an attack requiring a collective response. The article’s warning is not that a conventional war is imminent; it is that the line between peace and conflict has become less clear, and that miscalculation could make a contained incident more dangerous. Governments are increasing surveillance and security, but attribution remains difficult and public evidence is often incomplete. That uncertainty is part of the pressure campaign. European leaders have a deterrence problem as well as a law-enforcement problem. Publicly accusing Moscow without enough evidence can make the allegation seem political; waiting too long can allow infrastructure to be tested and vulnerable sites to be mapped. Some of the incidents described are small individually, but their cumulative effect can be costly: utilities, railways, ports and communications systems all depend on public confidence and quick recovery.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Europe’s shadow war with Russia",
+          "url": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf"
+        },
+        {
+          "label": "The 10-Point · European shadow war",
+          "url": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf"
+        }
+      ]
+    },
+    {
+      "title": "A giant sound wall is meant to quiet a Mississippi data center",
+      "narration": "Near Memphis, a power plant serving Elon Musk’s xAI data center has become a source of serious complaints from neighbors. Residents in Southaven, Mississippi, describe a jet-like roar that has disturbed sleep and, some say, contributed to tinnitus. The company has been running dozens of gas turbines to supply electricity while the broader grid and planned infrastructure catch up with the data center’s demand. xAI says it has invested in sound reduction and that the facility is not a nuisance. It has reduced the number of operating turbines from forty-five to twelve, according to the Journal, and is building a sound wall about sixty-four feet high and six stories long. The company expects the wall to be functioning by the end of January. Some homeowners have been offered buyouts if they agree not to participate in litigation. Residents’ complaints point to the gap between a technology project’s national ambitions and its local effects. AI companies need enormous amounts of electricity, and the fastest available source may be temporary generation near the site. But neighbors measure the project in noise, sleep and property value. Whether the wall works will matter to them more than the company’s claims about future computing capacity. Electricity demand is one of the most contested pieces of the AI boom. A company can promise to build a data center faster than local utilities can add transmission lines and generation. Temporary turbines can make a site operational, but the neighborhood experiences the noise immediately while the broader benefits may arrive later or accrue elsewhere. Sound barriers can reduce what reaches homes, though the result depends on their design, terrain and hours of operation.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Data-center noise wall near Memphis",
+          "url": "https://www.wsj.com/tech/elon-musk-mississippi-data-center-wall-d5bd04d3"
+        },
+        {
+          "label": "The Wall Street Journal · Weekend edition, page A6",
+          "url": "https://www.wsj.com/tech/"
+        }
+      ]
+    },
+    {
+      "title": "The search for Malaysia Airlines Flight 370 begins again",
+      "narration": "A new search for Malaysia Airlines Flight three hundred seventy has begun in a remote stretch of the Indian Ocean west of Australia. The plane disappeared on March eighth, twenty fourteen, with two hundred thirty-nine people aboard. Its location has never been confirmed. Ocean Infinity, the company leading the new effort, is expected to spend as many as sixty days at sea. Malaysia will pay up to seventy million dollars only if the company finds the aircraft. The search area covers roughly five thousand eight hundred square miles near but not identical to places examined in earlier searches. Autonomous underwater vehicles equipped with sonar can map the seabed at depths of about twenty thousand feet. Ocean Infinity previously found Ernest Shackleton’s lost ship, the Endurance, but that success is no guarantee here: the southern Indian Ocean is vast, deep and difficult to survey. A multinational search after the disappearance covered a much larger region and found debris believed to be from the aircraft, but not the main wreckage. Families have waited more than twelve years for an explanation of why the plane changed course and where it ended. The new effort is another attempt to answer those questions with improved technology and a more focused area. The payment arrangement means the company bears much of the financial risk if the search comes up empty. The wreckage, if found, could help investigators reconstruct the aircraft’s final hours, though discovering it would not automatically answer why it went off course. Search teams will need to identify debris on a complex seabed, then determine whether it belongs to MH370 and whether the flight recorders can still be recovered. Even damaged black boxes can contain useful flight data, but after more than a decade at ocean depth, their condition is uncertain.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · New MH370 search",
+          "url": "https://www.wsj.com/world/asia/it-found-shackletons-lost-ship-now-its-hunting-for-flight-mh370-c3f6ba7b"
+        },
+        {
+          "label": "Malaysia Ministry of Transport · MH370 updates",
+          "url": "https://www.mot.gov.my/en/aviation/air-accident-investigation"
+        }
+      ]
+    },
+    {
+      "title": "Netflix lands the men’s World Cup in the United States",
+      "narration": "Netflix is expected to pay more than three and a half billion dollars for U.S. rights to the men’s World Cups in twenty thirty and twenty thirty-four, according to the Journal. If finalized, the agreement would be a major departure from the usual home of World Cup broadcasts. Fox and Telemundo held the U.S. rights for the twenty twenty-six tournament, which is being staged across the United States, Canada and Mexico. Netflix has expanded from films and series into live events, including sports, comedy and reality programming. The World Cup offers something few streaming events can: a truly global audience and a month of games that can bring viewers back repeatedly. The cost is enormous, and the rights are for two tournaments in the future, so Netflix must plan for production, promotion and retaining subscribers over a long period. FIFA has been looking to increase the value of its media deals, while broadcasters face competition from streaming services that can spend heavily on premium content. The arrangement would not necessarily mean every match is exclusive to Netflix; the final terms and distribution plan will matter. But if the deal closes, a sporting event historically associated with broadcast television will become a centerpiece of a subscription platform. A rights deal years in advance gives Netflix time to build a production plan and negotiate with advertisers, but it also puts pressure on FIFA to deliver a tournament with broad appeal. The United States has a large soccer audience, but many casual viewers still come to the World Cup because matches are easy to find on familiar channels.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Netflix and men’s World Cup rights",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/netflix-nabs-world-cup-rights-for-2030-2034-D6iSv7O0OmPlrFxXuyCf"
+        },
+        {
+          "label": "FIFA · Media rights",
+          "url": "https://www.fifa.com/tournaments/mens/worldcup"
+        }
+      ]
+    },
+    {
+      "title": "The Pentagon’s spending fight reaches Congress",
+      "narration": "Defense Secretary Pete Hegseth has laid out a large military spending plan, but lawmakers may cut hundreds of billions of dollars from the administration’s request, according to the Journal’s 10-Point newsletter. The Pentagon’s proposed budget is about one and a half trillion dollars. Members of Congress are debating what to fund, how much travel and administrative spending to constrain, and whether to allow the department to change its name to the Department of War. Some lawmakers want to increase military readiness and shipbuilding; others say the administration’s plan is too expensive and too vague about priorities. The disagreement comes as the United States is engaged in military operations and managing commitments in multiple regions. A topline number can sound decisive, but budgets determine the tradeoffs: weapons procurement, personnel, maintenance, research and overseas deployments all compete for money. A large budget increase could support readiness, but it would also raise questions about how the Pentagon measures results and whether the money can be spent efficiently. Congress will have to decide whether the proposal is a serious long-term plan or an opening bid that gets reshaped in negotiations. The naming change is more symbolic than operational, but it has become part of the argument over what the military should project at home and abroad. Hegseth’s plan also intersects with long-running arguments over whether the Pentagon can turn new appropriations into actual capability. The department has struggled in past years to meet major acquisition timelines and to explain cost overruns on complex weapons systems. Lawmakers may try to attach conditions on how funds can be used, or shift money toward shipbuilding, drones, munitions and missile defense.",
+      "sources": [
+        {
+          "label": "The 10-Point · Vance’s Warning to Republicans",
+          "url": "https://www.wsj.com/politics/national-security/hegseth-strategy-military-budget-9f2848aa"
+        },
+        {
+          "label": "The Wall Street Journal · Pentagon budget debate",
+          "url": "https://www.wsj.com/politics/national-security/hegseth-strategy-military-budget-9f2848aa"
+        }
+      ]
+    },
+    {
+      "title": "Lego’s expensive sets have helped it beat the toy industry",
+      "narration": "Lego sets can be expensive, complicated and sometimes aimed more at adults than children. Yet the company has outperformed much of the toy industry. A Wall Street Journal feature looks at how Lego built a business around a simple object that can be combined in endless ways, then expanded that system through licensed themes, games, movies and collaborations. The company has used outside intellectual property—from Star Wars to popular video games—to bring fans into the brick ecosystem, while keeping its core product recognizable. Lego has also developed large adult-focused sets and premium experiences that encourage collectors to return. That strategy has risks. Prices are high, the number of sets can overwhelm families, and a business built on licenses must keep paying for popular characters. But the basic bricks provide continuity: a new generation can use the same pieces, and an old fan can return to a familiar system with a more elaborate set. The company has also invested in manufacturing close to key markets and in sustainability, while trying to maintain the precision that makes pieces fit across decades. Lego’s success is not simply about nostalgia. It is a case study in making a physical toy behave like a platform—one where each new story, theme and set can extend the value of what customers already own. Lego’s operating model is also unusual because it can serve children, parents and adult collectors without abandoning its central product. A licensed set can bring someone in for a film character; the pieces then work with other sets the person already owns. The company has expanded into theme parks, games and entertainment, but the brick itself is still what gives the brand continuity.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · How Lego trounced the toy industry",
+          "url": "https://www.wsj.com/business/retail/how-lego-trounced-the-rest-of-the-toy-industry-14cdb1af"
+        }
+      ]
+    },
+    {
+      "title": "Holiday parties are back, and one featured a very large tuna",
+      "narration": "Companies are spending again on holiday parties, and event planners say some employers are trying to make the gatherings feel more like experiences than dinner-and-drinks. DealBook reports that businesses spend roughly two hundred fifty billion dollars a year on dining, with corporate dining activity growing in the latest annual comparison. Parties are getting larger, and some planners are adding entertainment, unusual food and elaborate settings. One company reportedly spent twenty thousand dollars on a roughly one-hundred-pound tuna. Another hired a magician who moved from table to table. The Wall Street Journal’s weekend feature offers a more intimate version of the same appetite for spectacle: a party in a cousin’s enormous bathroom, with a DJ in the tub, champagne in the sink, and lighting and smoke effects that make the room feel like a club. The story is funny because it takes a normally private, utilitarian room and treats it as a venue. There is also a practical explanation: office buildings and homes may have enough space for a gathering, but companies want a story employees will talk about afterward. The spending signals that employers are once again competing for attention and morale in person. It also makes the holiday party a small test of corporate taste: how far can you push the idea of memorable before guests start wondering why the DJ is in the bathtub? The party market has changed since the pandemic, when many companies paused large in-person gatherings. Now employers are trying to give workers a reason to meet outside routine meetings and to signal that the company is willing to spend on shared experiences. Some businesses are mixing employees and clients, which can turn a party into networking as much as celebration.",
+      "sources": [
+        {
+          "label": "The New York Times · DealBook: $20,000 tuna, anyone?",
+          "url": "https://www.nytimes.com/section/business/dealbook"
+        },
+        {
+          "label": "The Wall Street Journal · A DJ in the bathtub: the Bathroom Ball",
+          "url": "https://www.wsj.com/lifestyle/a-dj-in-the-bathtub-champagne-in-the-sink-my-night-at-the-bathroom-ball-aaf49e8c"
+        }
+      ]
+    },
+    {
+      "title": "A few smaller museums can offer a better day than a blockbuster",
+      "narration": "The Economist’s Plot Twist newsletter makes the case for museums that are less famous than the Louvre or the Met but can reward a visit just as much. The Kröller-Müller Museum sits inside a national park in the Netherlands and holds the world’s second-largest collection of Vincent van Gogh paintings. In Colmar, France, the Musée Unterlinden combines an exceptional medieval altarpiece with a collection that spans many periods. The Musée Condé at Chantilly preserves a remarkable library and art collection in a château north of Paris. Each has a distinct personality shaped by its founders and setting. Smaller museums can also be easier to navigate. The newsletter notes the absurd scale of trying to see every work at the Louvre: even at fifteen seconds per object, the visit would stretch for well over a hundred hours. A less crowded museum lets visitors linger, notice rooms and objects, and still leave with energy. The examples vary in style, but share the appeal of a strong point of view. Instead of trying to contain everything, they make a smaller world worth exploring. One recommendation closer to home is the Kimbell Art Museum in Fort Worth, known for a relatively compact collection and a building designed to let natural light into the galleries. The larger travel lesson is to choose a museum for its character, not just its fame. The point is not that every lesser-known museum is automatically better, or that a small collection can replace the encyclopedic scale of a major institution. It is that a focused collection can make a visit feel more personal. A museum shaped around a single collector may reveal that person’s passions and blind spots; the surrounding gardens, architecture and town become part of the experience.",
+      "sources": [
+        {
+          "label": "The Economist · Plot Twist: The best museums you’ve never heard of",
+          "url": "https://www.economist.com/culture/2026/12/12/the-best-museums-youve-never-heard-of"
+        },
+        {
+          "label": "Kimbell Art Museum · Visit",
+          "url": "https://kimbellart.org/visit"
+        }
+      ]
+    },
+    {
+      "title": "Airlines are adding long-haul routes between less obvious cities",
+      "narration": "Airlines are finding ways to connect cities that once seemed too small or too far apart for nonstop service. The Economist’s World Ahead newsletter highlights a coming wave of so-called long-and-thin routes: flights that cover long distances but carry fewer passengers than traditional hub-to-hub services. Better fuel efficiency and newer aircraft make some of these routes possible. American Airlines plans a Philadelphia-to-Porto service, while carriers are adding links that connect European cities such as Reykjavik and Vienna with destinations that previously required a hub transfer. Qantas is also preparing an exceptionally long nonstop flight between Sydney and London, expected to take about twenty-two hours when its specially configured aircraft enters service. That is a different category from the more modest long-and-thin strategy: Qantas is betting on premium demand for a very long direct journey. These routes can save travelers time and bring more visitors directly to secondary cities. They also expose airlines to risk if the planes do not fill enough seats, because there are fewer passengers to spread the high operating costs across. The trend depends on aircraft range, labor, airport access and whether travelers will pay a premium for avoiding a connection. A route map may soon look less like a web of hubs and more like a set of carefully chosen direct lines. The economics of a long-and-thin route are delicate. A smaller aircraft can reduce fuel burn and make a nonstop flight viable with fewer passengers, but it may have less cargo capacity and fewer premium seats to offset costs. Airlines also need a backup plan when weather or mechanical trouble disrupts a service that operates only a few times a week.",
+      "sources": [
+        {
+          "label": "The Economist · New long-haul flights will connect unlikely cities in 2027",
+          "url": "https://www.economist.com/the-world-ahead/2026/11/18/new-long-haul-flights-will-connect-unlikely-cities-in-2027"
+        },
+        {
+          "label": "American Airlines · Porto route announcement",
+          "url": "https://news.aa.com/news/news-details/2026/American-Airlines-flights-to-Porto-Portugal-NET-RTS-02/default.aspx"
+        },
+        {
+          "label": "Qantas · Project Sunrise route announcement",
+          "url": "https://news.qantas.com/media-releases/2026/project-sunrise-route-announcement-toulouse"
+        }
+      ]
+    },
+    {
+      "title": "Vail pass sales fall as a thin-snow season hurts the ski business",
+      "narration": "Vail Resorts says North American pass sales are down about twelve percent from the same point last year, a concerning signal for a company that has increasingly relied on selling season passes before winter begins. The early sales decline comes after a poor snow year in parts of the Rocky Mountains and a stretch of warm weather that has complicated the start of the season. An activist investor, Oasis Management, has urged the company to reconsider its strategy and improve performance. Vail has defended its approach, which offers access to many resorts through Epic Passes and gives the company revenue before it knows how much snow will fall. That model reduces some weather risk, but it can also make customers feel the product is less valuable if conditions disappoint. It may be too early to know how much the lower sales reflect snow, prices, customer sentiment or economic pressure. Passes are purchased months before many people book lodging and travel, so the company is watching both sales and resort visits as the winter develops. Climate variability makes that business harder: a resort can invest in lifts and snowmaking, but it cannot control temperatures across an entire region. The question for Vail is whether its multi-resort pass remains compelling when skiing conditions vary and customer budgets are squeezed. Vail’s pass model has transformed the industry by asking skiers to commit early and giving them access to multiple mountains. That can be a good deal for frequent skiers, but it changes how visitors think about the price of an individual day on the slopes. A family that buys passes may want to use them even when snow conditions are mediocre, while occasional skiers may hesitate to pay for a lift ticket after seeing thin coverage.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal · Vail pass sales and activist pressure",
+          "url": "https://www.wsj.com/business/vail-ski-activist-investor-oasis-5cf189cc"
+        },
+        {
+          "label": "Vail Resorts · Investor news",
+          "url": "https://investors.vailresorts.com/news-releases"
+        }
+      ]
+    },
+    {
+      "title": "Army and Navy meet in their 127th game",
+      "narration": "Army and Navy meet this afternoon in the one hundred twenty-seventh edition of their rivalry, at MetLife Stadium in East Rutherford, New Jersey. Kickoff is scheduled for three Eastern, two Central, on CBS. Army enters at six and five; Navy is five and six and has won three straight. The game is notable for the rivalry itself, but also for the contrast in the teams’ seasons. Army became bowl eligible with a win over Rice. Navy needs the victory to finish above .500 and extend its late-season momentum. The service academies remain among college football’s strongest rushing teams, and the game often turns on possession, discipline and who can keep the other side from producing a big play. Navy has had the better record in recent meetings at MetLife, but Army won last year’s matchup. The pageantry and traditions are part of the broadcast, yet this is still a consequential game for the players and coaches: a win over the rival can become the defining result of an otherwise uneven season. The ceremony also connects the schools’ athletic programs with their military missions, which is why the game attracts viewers who may not follow either team the rest of the year. Army-Navy also carries the unusual distinction that the game is scheduled around a national television window of its own, rather than squeezed into the larger college-football slate. That gives the academies a stage even in seasons when they are outside the playoff conversation. The service academies’ option offenses ask opposing defenses to prepare for formations and assignments they may see only once a year.",
+      "sources": [
+        {
+          "label": "Army-Navy Game · Official game information",
+          "url": "https://armynavygame.com/news/2026/12/07/how-to-follow-the-127th-army-navy-game-presented-by-usaa"
+        },
+        {
+          "label": "U.S. Naval Academy Athletics · Game notes",
+          "url": "https://navysports.com/news/2026/12/7/football-the-greatest-rivalry-in-sports-returns-saturday-as-army-and-navy-meet-for-127th-time.aspx"
+        }
+      ]
+    },
+    {
+      "title": "The Heisman and a big Chiefs-Bengals game close the football weekend",
+      "narration": "The Heisman Trophy is awarded Saturday night, with Ohio State wide receiver Jeremiah Smith among the finalists and the favorite after a record-setting season. Smith’s case is unusual because his team missed the College Football Playoff and he is not a quarterback, the position that has dominated the award. He caught ninety-four passes for more than fifteen hundred yards and twenty touchdowns. The ceremony begins at six Central on ESPN. On Sunday, the Kansas City Chiefs visit Cincinnati for a noon Central kickoff on Fox. Kansas City is nine and three; Cincinnati is eight and four, so both teams have plenty at stake in a tight AFC race. The game brings together Patrick Mahomes and Joe Burrow, two quarterbacks whose recent meetings have often been close and consequential. The Bengals have the home field and a strong offense; the Chiefs have a defense that has kept them competitive even when the offense has not looked like its most explosive version. Kansas City will need to protect Mahomes and make Cincinnati work for points. For a Chiefs fan, the standings make this more than an entertaining matchup: a road win would strengthen Kansas City’s position, while a loss could tighten the race behind them. We’ll know the Heisman result tonight, and the Sunday game will provide an early measure of how the AFC playoff picture is shifting. The Chiefs and Bengals have both dealt with stretches where their offensive output has not matched expectations, which makes the matchup especially dependent on turnovers and third-down conversions. Cincinnati can pressure Kansas City with its receiving group, but it must also protect Burrow and avoid giving Mahomes extra possessions. Kansas City’s path is to manage the game, finish drives and avoid penalties that extend Cincinnati’s series.",
+      "sources": [
+        {
+          "label": "Heisman Trophy · 2026 finalists",
+          "url": "https://www.heisman.com/articles/dampier-lopez-mensah-smith-named-2026-heisman-finalists/"
+        },
+        {
+          "label": "Kansas City Chiefs · Week 14 game center",
+          "url": "https://www.chiefs.com/game-day/2026/reg-week14/chiefs-at-bengals/"
+        },
+        {
+          "label": "NFL · Chiefs-Bengals schedule",
+          "url": "https://media.nfl.com/news-and-releases/week-14-schedule-change--chiefs-bengals-to-1-p-m--et"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s W E Pod for Saturday, December twelfth. The full script and source links are archived with the episode in the repository. Thanks for listening. Have a good weekend, and enjoy the football."
+}

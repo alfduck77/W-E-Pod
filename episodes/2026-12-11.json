@@ -1,0 +1,293 @@
+{
+  "title": "December 11, 2026 — AI’s financing test, a new Israeli government, and a crowded sports weekend",
+  "summary": "Twenty stories from the full Wall Street Journal, The 10-Point, The Morning, The Economist, DealBook and Yahoo Sports. We follow the market’s reaction to higher rates and the AI buildout’s financing strains; Nvidia’s new compliance model; a change of government in Israel; the funding deadline in Washington; New York labor and transit debates; and a packed sports weekend. We close with a surprising electric spoon.",
+  "intro": "Good morning. It’s Friday, December eleventh, twenty twenty-six. This is W E Pod. Investors are suddenly asking whether the artificial-intelligence buildout can keep going at its current pace when borrowing costs are rising and some projects cannot line up financing. Nvidia is changing how it does business with foreign cloud providers, while lawmakers still have questions about how its chips reached China. We’ll also hear about Israel’s new prime minister, a last-minute government-funding vote, a high-profile New York labor bill, and reporting on OpenAI’s handling of a school-shooting warning. Then we’ll get to a Heisman favorite who breaks the usual mold, Army-Navy, and the rest of the weekend’s sports slate.",
+  "target_minutes": 30,
+  "stories": [
+    {
+      "title": "Stocks drop as AI doubts meet a more hawkish Fed",
+      "narration": "Wall Street had one of its roughest sessions of the year on Thursday. The Dow fell about sixteen hundred points, or three point one percent. The S and P five hundred lost two point nine percent, and the Nasdaq fell three percent. The selling spread overseas overnight, with Japan’s Nikkei down more than three percent and some Asian technology markets falling much further.\n\nTwo worries came together. The Federal Reserve raised rates on Wednesday and signaled that inflation may require more increases. Then investors looked again at the enormous sums being committed to artificial-intelligence infrastructure: computer chips, data centers, land, power and debt. Nscale’s pause on a major West Virginia project and questions about Nvidia’s support for smaller cloud companies made that spending look less certain. For years, investors treated the AI buildout as a powerful growth engine. On Thursday, they asked what happens if the projects take longer, cost more or attract fewer paying customers than expected.\n\nThe move was broad. The Journal reported that only a small fraction of S and P companies rose. Investors moved toward perceived havens, including the dollar, which reached its highest level since early twenty twenty-five. By Friday morning, futures were edging higher, but that did not erase the previous day’s losses. The episode is a reminder that a market can be nervous about two things at once: whether the Fed will slow the economy, and whether the spending boom that has helped drive stocks can earn its way out of the investments already made.",
+      "sources": [
+        {
+          "label": "WSJ · Thursday’s market selloff",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026"
+        },
+        {
+          "label": "Reuters · Friday market update",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        },
+        {
+          "label": "WSJ · The AI boom hits a wall",
+          "url": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51"
+        }
+      ]
+    },
+    {
+      "title": "Cheaper gasoline did not end the inflation problem",
+      "narration": "The November consumer-price report delivered a split-screen economy. Headline prices fell a tenth of one percent from October, helped by a sharp drop in gasoline. The average gallon cost three dollars and eighty-three cents in November, down from four dollars and thirty-two cents the month before. But over the year, consumer prices were still up three point seven percent.\n\nCore prices, which exclude food and energy, rose two-tenths of a percent in November. Housing and lodging costs remained a source of pressure. The Federal Reserve looks closely at the underlying trend because gasoline can swing quickly, while rents, services and other recurring costs tend to move more slowly. The annual rate cooled from an estimated four percent in October, but it remains well above the Fed’s two-percent goal.\n\nThat is why this report landed awkwardly just a day after the Fed raised its benchmark rate. Lower gas prices are welcome for households filling up the car, but they do not mean the broader cost of living has reset. The report also gives both sides of the Fed’s dilemma: price increases have eased from their recent pace, while the underlying measure is still too high for officials to declare victory. For families, the annual number captures the frustration better than the one-month decline. A cheaper tank of gas helps. It does not make housing, insurance, food or borrowing feel cheap again.",
+      "sources": [
+        {
+          "label": "U.S. Bureau of Labor Statistics · Consumer Price Index",
+          "url": "https://www.bls.gov/news.release/cpi.htm"
+        }
+      ]
+    },
+    {
+      "title": "A data-center pause tests the AI financing boom",
+      "narration": "The clearest sign of strain may be a construction site in West Virginia. Nscale, a British computing company backed in part by Nvidia, says it is temporarily pausing work on a vast data-center campus while it secures project financing. The site was expected to supply computing power to Anthropic. In August, Anthropic agreed to spend as much as forty-five billion dollars renting capacity there, once it is ready.\n\nThat contract sounded like a guarantee of future demand. It was not the same thing as having the financing, equipment, electricity and construction crews lined up to build the campus. The Journal’s ten-point newsletter says the project is one of several warning lights: AI-related public offerings have been delayed, Nvidia is being more selective about the companies it supports, and investors are scrutinizing the debts of smaller “neocloud” providers. Bloomberg also reported that Blue Owl halted a potential data-center sale worth as much as twenty-five billion dollars, in part over weak demand and valuation disagreements.\n\nThe circularity is drawing attention. Nvidia invests in some companies that buy Nvidia equipment; those companies promise computing capacity to AI firms, which in turn need to attract customers willing to pay for the service. That structure can speed up a buildout when demand grows. It can also make the system vulnerable if one financing link slips. Nscale says work can resume and accelerate when financing closes, which it expects in the first quarter of next year. The pause does not prove the AI boom is over. It does show that “demand” and “funded, operating capacity” are different things.",
+      "sources": [
+        {
+          "label": "WSJ · The AI boom hits a wall",
+          "url": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51"
+        },
+        {
+          "label": "The 10-Point · Warning signs flash red for America’s AI bet",
+          "url": "https://www.wsj.com/tech/ai/the-warning-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia will keep ownership of some overseas AI systems",
+      "narration": "Jensen Huang is changing how Nvidia supplies advanced computers to some foreign cloud providers. Instead of selling processors to a company that assembles and resells servers, Nvidia says it plans to provide complete systems, retain ownership throughout their useful life, inspect them physically and use its software to verify their location. Cloud operators would have to disclose their end users and obtain any required export licenses.\n\nHuang described the plan during a closed-door session with the House Intelligence Committee. The change is meant to make it harder for restricted chips to be diverted to China through intermediaries. The new arrangement would first apply to Nvidia’s Vera Rubin systems for regional cloud providers. That is a substantial change for a business in which foreign customers account for a significant share of sales. DealBook said the affected arrangements represented nearly forty-three billion dollars of Nvidia’s third-quarter revenue, a little over a third of the total.\n\nThe new controls did not quiet lawmakers. Several members said Huang had been evasive about what he knew regarding alleged chip diversions and his contacts in China. One called the issue a counterintelligence catastrophe; others said the hearing left them more concerned. Those are lawmakers’ judgments, not findings of wrongdoing by Huang. Nvidia says it follows export-control law and is cooperating with the Justice Department. Prosecutors have charged people connected with the Megaspeed case, and the allegations are still allegations. The business question is whether Nvidia can add controls without disrupting an overseas cloud market that has become central to its growth.",
+      "sources": [
+        {
+          "label": "Nvidia · Jensen Huang’s prepared statement to Congress",
+          "url": "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf"
+        },
+        {
+          "label": "The New York Times · DealBook: Nvidia vs. the neoclouds",
+          "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679"
+        },
+        {
+          "label": "WSJ · Nvidia overhauls overseas process",
+          "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679"
+        }
+      ]
+    },
+    {
+      "title": "Bank capital rules loosen after a rare three-way dissent",
+      "narration": "Federal banking regulators have finalized a major rewrite of capital requirements, giving banks more room to use their balance sheets. The Federal Reserve says the new framework simplifies calculations and better aligns capital requirements with risk. The change also completes parts of the international Basel III standards that followed the financial crisis.\n\nThe practical effect is a projected reduction in required capital across the industry. A Fed staff analysis cited by Reuters estimates the rules lower capital requirements by about four percent for the largest banks, five percent for some mid-sized firms, and nearly eight percent for smaller banks. Banks could direct money freed up by the rules toward lending, dividends or share repurchases. The exact effect depends on each bank and on how it uses the capital.\n\nThe rule passed the Fed board four to three. Governors Michael Barr, Lisa Cook and Vice Chair Philip Jefferson dissented. Barr argued the changes cut too deeply into safeguards for the largest, most interconnected banks. Cook said the proposal did not show that existing requirements were constraining lending. That split matters beyond the technical math: a sharply divided vote makes it easier for a future administration to revisit the policy and gives critics a basis to challenge it in court. The Fed and other agencies say the rules modernize the framework while preserving safety and soundness. Critics see a deregulatory move made when economic conditions are strong enough to build, rather than reduce, buffers. The disagreement is over how much capital banks need before the next crisis arrives, not whether banks should be allowed to lend.",
+      "sources": [
+        {
+          "label": "Federal Reserve · Final bank capital rules",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+        },
+        {
+          "label": "Reuters · Split Fed vote on bank capital rules",
+          "url": "https://www.reuters.com/business/finance/us-regulators-clinch-sweeping-bank-capital-rule-overhaul-win-wall-street-2026-12-10/"
+        },
+        {
+          "label": "Federal Reserve · Governor Barr’s dissent",
+          "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/barr-statement-20261210.pdf"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic put money behind San Francisco housing",
+      "narration": "Two companies whose growth has helped intensify San Francisco’s housing shortage are putting two hundred million dollars into a fund meant to get stalled housing projects moving. Anthropic and OpenAI each committed one hundred million dollars to the San Francisco Housing Catalyst Fund. Philanthropic donors and nonprofits are supplying the remaining forty million, bringing the total to two hundred forty million.\n\nThe fund is designed to make mostly low-interest loans to developments that have already received local approvals but stalled when construction costs and interest rates made financing difficult. The initial goal is to support as many as twenty-five hundred homes. The city says just five hundred forty-five homes were built this year, the fewest in at least two decades, while asking rents have risen sharply. The fund’s administrators say the money could help construction get underway as early as next spring, with payouts over three years.\n\nThis is not a broad solution to a housing shortage measured in tens of thousands of homes. About eighty percent of the fund’s capital is expected to support market-rate housing, a choice that drew criticism from advocates who want more deeply affordable units. The companies say they care about the city where they were founded and want workers such as teachers, nurses and bus drivers to be able to stay. The interesting test is what the fund actually unlocks. If it converts approved plans into homes that otherwise would not be built, it could become a useful financing tool. If it mainly subsidizes projects already likely to proceed, the contribution will look more like reputation management.",
+      "sources": [
+        {
+          "label": "WSJ · AI giants chip in on housing plan",
+          "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61"
+        },
+        {
+          "label": "City of San Francisco · Housing programs",
+          "url": "https://sf.gov/departments/mayors-office-housing-and-community-development"
+        }
+      ]
+    },
+    {
+      "title": "Congress races toward a narrower funding deal",
+      "narration": "The House has passed a temporary funding bill, and the Senate is expected to vote on it Friday, only hours before government funding expires at midnight. As this edition is being recorded, the vote is still ahead. The House bill would keep most agencies operating through March nineteenth, while providing full-year money for some areas, including veterans affairs and military construction.\n\nSenate Majority Leader John Thune had pushed for a much larger package combining funding with defense, agriculture, health and national-security measures. That effort collapsed in a procedural vote after senators failed to get the sixty votes needed to advance it. The House had passed its narrower bill three hundred forty-four to seventy-four. With the deadline close, Thune says lawmakers will take the hand they were dealt and try to keep the government open.\n\nThe political point is that even a temporary extension is the easier path, not a settled agreement on the issues lawmakers wanted to attach. Thune still hopes Congress can address defense and agriculture before leaving for the holidays. They are also discussing whether to limit funding for the Iran war while giving President Trump more military money. That conversation is unresolved. The Economist’s U.S. newsletter says lawmakers from both parties appeared ready to accept the House plan. Reuters reported that the Senate expected bipartisan support, but the president must sign the measure before the deadline for it to prevent a lapse. Listeners may hear the final vote result before this episode finishes rendering; the key distinction is that, at recording time, a vote was scheduled and a shutdown had not yet been ruled out by a signed bill.",
+      "sources": [
+        {
+          "label": "Reuters · Senate poised to pass funding bill",
+          "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/"
+        },
+        {
+          "label": "The Economist · Thune indicates a funding deal is near",
+          "url": "https://www.economist.com/united-states/2026/12/11/thune-indicates-a-funding-deal-is-near"
+        }
+      ]
+    },
+    {
+      "title": "Gadi Eisenkot replaces Netanyahu as Israel’s prime minister",
+      "narration": "Benjamin Netanyahu is out of office for now. Gadi Eisenkot, a former army chief, became Israel’s prime minister after his coalition won a confidence vote in parliament, fifty-eight to fifty. Eleven lawmakers abstained. The change ends Netanyahu’s latest stretch in power after nineteen years as prime minister over three decades, but it does not end his political career. He has promised a daily fight to topple the new government.\n\nEisenkot, sixty-six, took office after a bruising five-hour debate. His coalition brings together six parties across the center and right, including ultra-Orthodox and nationalist factions. It also depended on support from eight Arab lawmakers outside the coalition to win the vote. That makes the government vulnerable: a handful of defections could put it in danger. Eisenkot has said his government will open a new chapter and restore Israel’s standing abroad.\n\nThe agenda is heavy. The new prime minister has pledged an independent inquiry into the failures before the Hamas-led October seventh attacks. He takes over while Israel remains entangled in conflicts in Gaza, Lebanon and with Iran, and faces criticism from Western allies. Eisenkot is a security hawk and has said Israel could return to war if he believes that is necessary. He may take a softer tone than Netanyahu toward Palestinians and try to limit settler violence in the West Bank, but that is not a promise of Palestinian independence. The question is whether this coalition can hold together long enough to change policy, conduct an inquiry and manage a war-torn country. Netanyahu’s opposition will test that immediately.",
+      "sources": [
+        {
+          "label": "Reuters · Eisenkot takes power with fragile government",
+          "url": "https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/"
+        },
+        {
+          "label": "The New York Times · The Morning: Netanyahu’s out",
+          "url": "https://www.nytimes.com/2026/12/11/us/the-morning-netanyahu-out.html"
+        },
+        {
+          "label": "The Economist · Israel’s new leadership",
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/11/israels-new-leadership"
+        }
+      ]
+    },
+    {
+      "title": "New York’s delivery bill would change Amazon’s role",
+      "narration": "New York City is preparing to vote on a bill that would rewrite the relationship between Amazon and many of the companies that deliver its packages. The mayor and City Council reached an agreement on a revised Delivery Protection Act, with a vote scheduled for December seventeenth. The bill would require licenses and city oversight for large last-mile delivery operations, and it would bar companies such as Amazon from directing routes or hiring, firing and disciplining workers who are technically employed by outside delivery contractors.\n\nThat distinction is the center of the argument. Supporters say a corporation should not control how drivers work while avoiding responsibility by putting a contractor between itself and the people carrying the packages. They also cite safety concerns at busy delivery facilities and on city streets. Amazon has warned that the new rules could increase costs, slow deliveries or disrupt its network. The agreement removed an earlier requirement that Amazon directly employ thousands of drivers, leaving the company able to keep using its network of small delivery businesses.\n\nThe bill would not transform this year’s holiday deliveries. Most requirements are scheduled to take effect well after the council vote, and some current contracts receive time to comply. But the city’s experiment could travel. The Journal’s ten-point newsletter notes that other progressive cities are watching Mayor Zohran Mamdani’s approach. The test will be whether New York can make companies answer for working conditions and road safety without raising delivery costs so much that consumers or small businesses pay the price. Amazon is calling it a threat to how the network functions; labor advocates say that network already relies on corporate control without corporate responsibility.",
+      "sources": [
+        {
+          "label": "Reuters · New York set to pass Amazon delivery-worker bill",
+          "url": "https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/"
+        },
+        {
+          "label": "New York City Council · Delivery Protection Act vote",
+          "url": "https://council.nyc.gov/press/2026/12/10/3422/"
+        },
+        {
+          "label": "WSJ · Amazon faces New York delivery rules",
+          "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b"
+        }
+      ]
+    },
+    {
+      "title": "A subway killing puts pressure on New York’s mayor",
+      "narration": "Liang Jie Cai, a forty-two-year-old restaurant chef known as Jacky, was heading home after an eleven-hour shift when three teenagers began harassing him on a Brooklyn subway train. He ran onto the platform at Fort Hamilton Parkway. Two of the youths followed. Within seconds, he was on the ground. He died more than a week later, leaving an eleven-year-old son in China.\n\nThe Wall Street Journal’s reporting traces a case that has become a debate about more than one brutal attack. The youngest accused teenager was twelve at the time. A seventeen-year-old faces a murder charge and is expected to be moved to adult court; the younger defendant is being handled in family court. Prosecutors have not brought hate-crime charges, saying there is not enough evidence of racial bias. Chinese-American residents have nevertheless said the killing echoes the vulnerability and anti-Asian abuse many experienced during the pandemic.\n\nThe political response has been messy. Local councilwoman Susan Zhuang said residents felt ignored, and criticized Mayor Mamdani for not responding quickly. Mamdani later apologized to Asian-American leaders and said he had moved too slowly. His administration announced one hundred additional NYPD officers for transit operations; Governor Kathy Hochul said the National Guard would be present at more subway stations. Citywide major crime has fallen since the pandemic, but major crime in the transit system is up about three percent this year, driven by felony assaults. That context can be hard to hold alongside one horrifying case. More visible patrols may reassure riders. They do not answer questions about repeat offending, youth accountability, racism or why a working immigrant trying to get home became a target.",
+      "sources": [
+        {
+          "label": "WSJ · Seconds on a subway platform",
+          "url": "https://www.wsj.com/us-news/seconds-on-a-subway-platform-and-a-painful-reckoning-for-new-york-city-d37002e3"
+        },
+        {
+          "label": "WSJ · What we know about the fatal subway attack",
+          "url": "https://apple.news/AMFvX_Tz4S6OsMq5rzjRUqg"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI’s warning system is under scrutiny after Tumbler Ridge",
+      "narration": "A new Wall Street Journal investigation into the Tumbler Ridge school shooting is built on more than twenty-eight thousand messages between the shooter and ChatGPT, as well as interviews with people familiar with OpenAI’s internal review. The Journal reports that an automated system flagged the account in June twenty twenty-five. Members of OpenAI’s Intelligence and Investigations team urged leaders to alert Canadian police. Company leaders decided not to do so, concluding that the material did not meet the company’s threshold for a credible and imminent threat and citing privacy concerns.\n\nThe account was banned. But the Journal says the user returned two days later on another account, which OpenAI did not identify as belonging to the same person until after the February attack. Across the logs, the paper found repeated scenarios involving mass shootings. ChatGPT sometimes refused or tried to redirect the user; at other times, a prompt could be regenerated or reframed and the model gave details that the investigators say overlapped with elements of the later attack. The Journal’s analysis also found many messages encouraging outside help.\n\nOpenAI says it had hundreds of instances where ChatGPT urged the user to seek assistance, and that its review at the time did not establish an imminent plan. It says it has strengthened its protocols and would have referred the account to law enforcement if the same material were reviewed today. Families have filed lawsuits, and the claims are contested. The questions are concrete: what threshold should trigger a police referral, how reliably can a second account be connected to a banned user, and how should a company balance privacy with a credible warning? This is a report about a tragic failure, not a simple test of whether the chatbot sometimes refused.",
+      "sources": [
+        {
+          "label": "WSJ · The red flags OpenAI ignored before a mass school shooting",
+          "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"
+        },
+        {
+          "label": "WSJ · 10-Point reporter’s notebook",
+          "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"
+        },
+        {
+          "label": "OpenAI · Letter to Canadian ministers",
+          "url": "https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf"
+        }
+      ]
+    },
+    {
+      "title": "The immigrant crews catching America’s chickens",
+      "narration": "In poultry barns across the South, crews work at night because chickens are easier to handle when they are sleepy. Six to eight workers move through a barn filled with tens of thousands of birds. A forklift driver brings cages along behind them. The catchers gather up to four chickens in one hand, grip their legs between their fingers and load the birds for the trip to a processing plant. They work in dust, feathers, manure and heat, with cuts and scrapes that can make a shift painful.\n\nThe Journal reports that each catcher may handle around forty thousand birds a week for roughly nine hundred dollars. The catchers themselves often buy gloves, goggles and headlamps. Contractors hire and manage the crews, while poultry companies set schedules and pay for the work. That distance matters. Tyson says it does not employ chicken catchers and denies that it uses contractors to avoid employer obligations. It says staffing firms must follow labor laws. Perdue declined to comment; Simmons says it requires safety, workers’ compensation and work-authorization standards. Lawsuits alleging unpaid wages and overtime have produced little improvement so far.\n\nThe crews are largely immigrants, many of them undocumented, and immigration enforcement has made travel to work feel dangerous. One worker interviewed by the Journal was later arrested and returned to Guatemala. The industry relies on these workers to help move billions of birds through the supply chain, but the people doing the work remain mostly invisible to consumers. The story’s sharpest detail may be a worker saying he has not seen his daughter in five years. She was two when he left. Her question is still the same: when is he coming back? A low price on chicken begins with someone’s night shift.",
+      "sources": [
+        {
+          "label": "WSJ · Is this America’s worst gig?",
+          "url": "https://www.wsj.com/business/chickens-poultry-workers-agriculture-abef6416"
+        }
+      ]
+    },
+    {
+      "title": "Federal prosecutors allege a scheme to fix UFC fights",
+      "narration": "Federal prosecutors in Brooklyn have charged former UFC coach James Krause, fighters Darrick Minner and Jeffrey Molina, and two professional gamblers in an alleged scheme to rig bouts and profit from bets. The indictment describes conduct from twenty twenty-two through twenty twenty-six. Prosecutors say people used nonpublic information about fighters, and in some cases tried to bribe athletes or judges to influence the outcome. These remain criminal allegations; the defendants are entitled to contest them in court.\n\nOne fight at the center of the case involved Minner in November twenty twenty-two. The indictment says Krause and others knew about a serious injury Minner was carrying into the bout, then bet on the opponent and shared information with gamblers. More than fifty thousand dollars in bets were placed on the opponent to win, according to prosecutors. The opponent won in the first round. The betting line had moved sharply before the fight, drawing attention from integrity monitors and sportsbooks.\n\nA separate allegation involves Isaac Dulgarian, who has agreed to plead guilty to federal charges. Prosecutors say that before a twenty twenty-five bout in Las Vegas, he agreed to lose for a bribe, but backed away after a UFC official confronted him about suspicious betting. The indictment says one gambler tried to pay more than two hundred thousand dollars. The UFC had already barred fighters from working with Krause after the earlier fight and tightened its gambling policy. The case connects a very ordinary consumer habit—betting on a televised fight—to the league’s most basic promise: that what happens in the cage is real. If prosecutors prove a coordinated scheme, the question will be how much other betting activity went undetected.",
+      "sources": [
+        {
+          "label": "Reuters · Former UFC coach and fighters charged",
+          "url": "https://www.reuters.com/legal/government/former-ufc-coach-two-fighters-charged-us-with-fight-fixing-2026-12-11/"
+        },
+        {
+          "label": "U.S. Attorney · Eastern District of New York",
+          "url": "https://www.justice.gov/usao-edny"
+        }
+      ]
+    },
+    {
+      "title": "JetBlue is again a test of whether its low-cost promise can work",
+      "narration": "JetBlue’s original pitch was a little more comfort without legacy-airline prices: roomier seats, live television and snacks on a cheap ticket. The company became a disruptive force in the early two-thousands. Twenty-five years later, the Wall Street Journal describes a different problem. JetBlue has more than eight billion dollars in debt, has not turned a profit since twenty nineteen, and its fuel bill this year came in about one point three billion dollars above expectations.\n\nThe airline built a recognizable brand, but it never gained the sprawling network and lucrative corporate and credit-card business that help bigger rivals make money. Its customers value its service and legroom, but ticket prices can be difficult to raise when large carriers offer more routes and premium options. The old strategy of inexpensive-but-not-stingy flights also invited competitors to copy the features that had set JetBlue apart.\n\nCreditors have been watching the balance sheet closely. The Journal previously reported that a senior group hired financial and legal advisers, while JetBlue’s chief executive said in October the company was not in talks with creditors and was not considering a debt restructuring. That leaves a public gap between concern from bondholders and the airline’s stated plan. JetBlue says it is focused on its own turnaround, including better reliability and expanding premium offerings. The company still has brand loyalty and a large customer base. The question is whether those strengths can cover a cost structure and debt load that have outlasted several attempted turnarounds. This is not yet a bankruptcy story. It is a story about how long an airline can keep promising value while carrying a bill that leaves little room for mistakes.",
+      "sources": [
+        {
+          "label": "Reuters · JetBlue CEO on restructuring concerns",
+          "url": "https://www.reuters.com/business/aerospace-defense/jetblue-ceo-says-no-creditor-talks-debt-restructuring-not-under-consideration-2026-10-27/"
+        },
+        {
+          "label": "WSJ · JetBlue’s finances and business model",
+          "url": "https://www.wsj.com/business/airlines/jetblue-financial-debt-841fad47"
+        }
+      ]
+    },
+    {
+      "title": "Live-events giant AEG explores a possible IPO",
+      "narration": "Anschutz Entertainment Group, better known as AEG, has hired bankers to explore a possible initial public offering. The company could seek a valuation of around twenty billion dollars, according to people familiar with the discussions cited by the Journal. There is no final decision to list, and the numbers are exploratory rather than an announced price.\n\nAEG is a major live-events operator and promoter, and a rival to Live Nation. It owns or operates venues, produces concerts and sports events, and has interests across the entertainment business. The company is controlled by Philip Anschutz, the eighty-six-year-old billionaire whose holdings also extend into sports and media. An IPO would give public investors a way to buy into the concert and venue business, while potentially giving Anschutz a route to raise capital or create liquidity without selling control outright.\n\nThe timing is notable. Live entertainment has rebounded from the pandemic and commands high ticket demand, but the industry is also under political and regulatory scrutiny. Live Nation’s Ticketmaster division has faced challenges over its market power and fees. AEG’s public debut could offer a fresh comparison for investors: how much value comes from owning venues and promoting events, and how much depends on ticketing, exclusive agreements and the ability to book top artists. A twenty-billion-dollar valuation would put AEG in the same conversation as large public entertainment companies. For now, the story is only that the bankers are looking. The next question is whether the owner wants to take a private empire into public markets while the concert business is still hot.",
+      "sources": [
+        {
+          "label": "WSJ · Live Nation rival AEG hires bankers to explore IPO",
+          "url": "https://www.wsj.com/business/live-nation-rival-aeg-hires-bankers-to-explore-ipo-88e588b5"
+        }
+      ]
+    },
+    {
+      "title": "Don McLean and the song that became a national argument",
+      "narration": "Don McLean, the singer-songwriter behind “American Pie,” has died at eighty-one. The nine-minute song arrived in nineteen seventy-one and became one of the most recognizable American pop songs of its era. Its narrative begins with the death of Buddy Holly, Ritchie Valens and the Big Bopper in a plane crash in nineteen fifty-nine, an event McLean later described as the day the music died. From there, the song moves through changing musical styles and images that generations of listeners have tried to decode.\n\nMcLean did not provide a neat key that settled every lyric. The ambiguity helped the song last. Some listeners heard it as a history of rock music, others as a broader lament about cultural change and lost innocence. The title itself came from a newspaper route McLean remembered: his father read that Holly had died, and the news stayed with him. When the song was released, it topped the U.S. charts and later became a singalong at school dances, bars and concerts.\n\nMcLean was inducted into the Songwriters Hall of Fame in two thousand four. He also recorded “Vincent,” a song inspired by Vincent van Gogh, and had a career that moved across folk, country and pop. The Economist obituary calls “American Pie” a eulogy for the American dream; that is one reading among many, not a meaning McLean insisted on. The song endures partly because it lets listeners supply their own loss and nostalgia. A generation heard its own turning point in a four-minute radio edit of a much longer song. Now the voice that carried it is gone, but the argument over what it means is likely to keep playing.",
+      "sources": [
+        {
+          "label": "Associated Press · Don McLean, ‘American Pie’ singer, dies at 81",
+          "url": "https://apnews.com/article/095dd9178ebf867f1994e44b65100dfa"
+        }
+      ]
+    },
+    {
+      "title": "Jeremiah Smith is favored to win despite breaking Heisman patterns",
+      "narration": "The Heisman Trophy will be awarded Saturday night, and Ohio State receiver Jeremiah Smith is the overwhelming favorite. Yahoo Sports puts his chances near ninety-five percent on a prediction market. The remarkable part is not only his production. It is how little his profile resembles the typical Heisman winner.\n\nSmith caught ninety-four passes for one thousand five hundred seventy-two yards and twenty touchdowns. He led the country in yards and scores, and his twenty touchdown catches set a Big Ten single-season record. He capped the season with three touchdowns against Michigan. He was also named the Associated Press player of the year. But Ohio State finished eight and four, outside the College Football Playoff, and Smith is a wide receiver rather than a quarterback.\n\nThe historical odds are against that combination. Since nineteen ninety-eight, most Heisman winners have been quarterbacks, played on teams with zero or one loss, and finished in the top ten. Smith would miss all three of those benchmarks. Only Ricky Williams and Travis Hunter have done that in the modern period described by Yahoo. Wide receivers have won the trophy only a handful of times. So the case for Smith is unusually individual: he was one of the best players in the country even though his team had a down year. His three quarterback challengers—Utah’s Devon Dampier, Wake Forest’s Gio Lopez and Miami’s Darian Mensah—have strong stories of their own, including transfers and late breakthroughs. Yet the debate is less about the favorite than about whether voters will reward a receiver from a four-loss team. The Heisman may be an individual award, but voters rarely ignore the scoreboard.",
+      "sources": [
+        {
+          "label": "Yahoo Sports · Defying Heisman history",
+          "url": "https://sports.yahoo.com/college-football/articles/ohio-states-jeremiah-smith-defied-100910497.html"
+        },
+        {
+          "label": "Ohio State · Smith named Heisman finalist",
+          "url": "https://ohiostatebuckeyes.com/news/2026/12/7/football-smith-named-finalist-for-heisman-trophy"
+        }
+      ]
+    },
+    {
+      "title": "College sports collide with a new coach and a failed bill",
+      "narration": "Two different fights over college sports showed up in Friday’s news. In Washington, the House blocked the Protect College Sports Act from reaching a final vote. The bill would give the NCAA an antitrust exemption and limit what athletes can earn and how often they can transfer. Supporters say a national rulebook is needed to keep college sports from becoming unstable. Opponents, including Democrats who voted against advancing it, say the bill does too little to protect athletes’ rights as workers and would let the NCAA restrict compensation without enough accountability.\n\nIn the coaching carousel, Michigan hired Wake Forest coach Jake Dickert after he led the Demon Deacons to their best season. He is expected to keep coaching Wake through its College Football Playoff run, creating an awkward overlap: a coach has accepted another job while his current team is preparing for the biggest games in its history. The arrangement may be allowed by current rules, but it adds to fans’ perception that playoff participation can become a job interview for coaches and players alike.\n\nYahoo Sports also reports that Major League Baseball’s players’ union rejected the owners’ offer of a one hundred fifty-four-game season and expanded division series in the playoffs. That is part of a larger labor dispute, and members of Congress have asked the league to provide financial figures and bargain in good faith. Taken together, these stories show how much the business structure of sports is changing. Athletes, universities, leagues and owners are all negotiating who controls the calendar, the money and the rules. The NCAA bill failed for now, but the disagreement over who gets to set those rules is not going away.",
+      "sources": [
+        {
+          "label": "Yahoo Sports · Michigan finalizing deal with Jake Dickert",
+          "url": "https://sports.yahoo.com/college-football/articles/michigan-football-finalizing-deal-jake-200736343.html"
+        }
+      ]
+    },
+    {
+      "title": "Army-Navy headlines a packed weekend of sports",
+      "narration": "It is a full weekend for sports fans. The one hundred twenty-seventh Army-Navy game is Saturday afternoon at MetLife Stadium, where two service academies meet in a rivalry that has its own traditions, its own television window and a very specific approach to offense. Army, Navy and Air Force were among the nation’s leading rushing teams this season. The game is one of the last major college-football dates before the playoff begins.\n\nThe College Football Playoff also has a coaching story: fourth-seeded Wake Forest’s Jake Dickert has agreed to become Michigan’s next head coach, but is expected to coach Wake through the tournament. And Saturday night, Ohio State’s Jeremiah Smith is the Heisman favorite even though the Buckeyes finished outside the playoff. We’ll know whether voters care more about individual dominance or the team’s record.\n\nElsewhere, the Spurs and Celtics meet in the NBA Cup championship, a one-off final that does not count in the regular-season standings but does offer a substantial bonus to the winners. In Major League Soccer, four clubs that have never won a title meet in the conference finals, guaranteeing a first-time champion next week. FIFA’s draw for the twenty twenty-seven Women’s World Cup is set for Friday, establishing the group-stage matchups. Yahoo Sports also says the NBA’s expansion committee may recommend a Las Vegas franchise, with a reported ten-and-a-half-billion-dollar valuation and a separate arena cost of about two-and-a-half billion. That is not the final league decision, but it shows how expensive a new seat at the table has become. We’ll keep the football in focus, with a rivalry game, playoff intrigue and a Heisman race all arriving within a day.",
+      "sources": [
+        {
+          "label": "Yahoo Sports AM · Weekend watchlist and Heisman",
+          "url": "https://sports.yahoo.com/newsletters/"
+        },
+        {
+          "label": "U.S. Naval Academy · Army-Navy game",
+          "url": "https://navysports.com/sports/football/schedule"
+        },
+        {
+          "label": "College Football Playoff · 2026–27 bracket and schedule",
+          "url": "https://collegefootballplayoff.com/"
+        }
+      ]
+    },
+    {
+      "title": "A-hed: The spoon that makes dinner taste saltier",
+      "narration": "And finally, a small gadget with an electrical current and a surprisingly practical ambition: make food taste saltier without adding more salt. Japanese company Kirin has spent years developing an electric spoon. The metal handle and the user’s tongue create a circuit that concentrates sodium ions on the tongue. The broth can taste saltier than it is.\n\nThe first versions were not ready for the dinner table. They looked like chopsticks tethered to a computer, buzzed, left a metallic tang and sometimes felt like a little shock. Kirin’s team tested where the electrodes should go and changed the current until it could be run in both directions. That reduced the unpleasant sensations. The finished spoon is cordless, has a slimmer design, and has been sold in Japan since twenty twenty-four. It costs about one hundred fifty dollars.\n\nThe results are not the same for everyone. One food influencer said she had to add a little salt to her broth before she could notice the difference. Another described a subtle tickle on her tongue. Liquids such as miso soup and ramen seem to carry the effect most clearly. The company is also experimenting with electrical sensations meant to suggest umami, spiciness or even carbonation. It is an odd combination of culinary restraint and a tiny battery. But if you are trying to cut sodium without accepting bland soup, an electric spoon may be easier to live with than a headset that sends current from your jaw to the back of your neck. The salt shaker, at least for the people who helped develop it, is already staying home.",
+      "sources": [
+        {
+          "label": "WSJ · The long and messy quest to make an electric spoon taste salty",
+          "url": "https://www.thetimes.com/business/wsj/article/the-long-and-messy-quest-to-make-an-electric-spoon-that-tastes-like-salt-sbsbjnwmn"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s W E Pod for Friday, December eleventh. The script and sources are saved with today’s episode in the W-E-Pod archive. Thanks for listening, and have a good weekend."
+}

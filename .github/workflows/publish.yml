@@ -1,11 +1,19 @@
-name: Publish
+name: Publish W-E-Pod
 
-# Runs when a new script is saved. The recording and publishing are done by podcast-toolkit.
+# Runs when publish-request.json names an episode. The recording and publishing are done by podcast-toolkit.
 on:
   push:
     branches: [main]
-    paths: ["episodes/**", "show.json", "cover.jpg"]
+    paths: [publish-request.json]
   workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode date (YYYY-MM-DD, or YYYY-MM-DD-v2 for a second one that day)"
+        required: true
+      publish:
+        description: "Put it online. Turn off to test without publishing."
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -15,3 +23,6 @@ permissions:
 jobs:
   publish:
     uses: alfduck77/podcast-toolkit/.github/workflows/publish.yml@stable
+    with:
+      episode: ${{ inputs.episode }}
+      publish: ${{ github.event_name == 'push' || inputs.publish }}

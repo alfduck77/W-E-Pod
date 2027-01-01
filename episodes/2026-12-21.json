@@ -1,0 +1,371 @@
+{
+  "title": "W-E Pod · December 21, 2026",
+  "summary": "The price of inflation protection, Buffett’s will, a fight over Ondo, the business of toys, the Ukraine negotiations, new transfer rules, Week 15 and a Berkeley solstice. Monday’s extended edition.",
+  "intro": "Good morning. It’s Monday, December twenty-first. This is the W E Pod. We open with a surprisingly cheap bet against the Federal Reserve. Then, two very different stories about what happens to a fortune when its owner dies. Later, a big night for Kansas City, and a holiday gathering in Berkeley where the choir has a song about smallpox.",
+  "target_minutes": 40,
+  "stories": [
+    {
+      "title": "Inflation insurance at a price that assumes the Fed wins",
+      "narration": "How much inflation would it take for an inflation protected Treasury to beat an ordinary ten year Treasury? Last week, less than two point one percent a year. That’s close to the lowest hurdle the bond market has set since early twenty twenty-one.\n\nThe Wall Street Journal’s Telis Demos spotted that price after the Fed’s December meeting. With the central bank taking a harder line on inflation, oil down from a hundred dollars a barrel and the data center boom showing signs of slowing, investors had become remarkably comfortable with the outlook for prices.\n\nA regular Treasury locks in payments in dollars. With inflation protected securities, known as TIPS, the principal adjusts with the consumer price index. Interest is paid on that changing principal. At the time Demos wrote, the ten year inflation protected bond offered a real yield of about two point eight percent. For five years it was about two point six percent above inflation.\n\nSubtract the real yield from the ordinary Treasury yield for the same maturity and you get the break even inflation rate. Over five years it was even closer to two percent. Now compare that with what households were telling University of Michigan pollsters. The recent three month average for their five year expectations was three point three percent. Well down from last year’s peak, but still a long way from what the bond market was pricing.\n\nThere’s a wrinkle here. The Fed targets a different measure of inflation, based on personal consumption expenditures. The figure that determines what the Treasury pays on these bonds is the consumer price index.\n\nDemos sees two ways the inflation protected bonds could do well. Inflation could prove stubborn. Or the Fed could slow the economy so sharply that real yields fall and the bonds already in circulation rise in price. The awkward outcome for today’s buyer would be a productivity boom that keeps growth strong and inflation low while real yields climb still higher. In that world, ordinary Treasuries could do better, and the next buyer could get a better deal.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal",
+          "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22"
+        },
+        {
+          "label": "TreasuryDirect · How TIPS work",
+          "url": "https://www.treasurydirect.gov/marketable-securities/tips/"
+        }
+      ]
+    },
+    {
+      "title": "What would it take for Kevin Warsh to rescue Wall Street?",
+      "narration": "The Journal’s editorial board, meanwhile, thinks traders have had a hard time making up their minds about Fed chairman Kevin Warsh. First they wanted more guidance. Now they don’t much like what they’re hearing.\n\nAt issue is what traders call the Fed put. It’s the belief that if stocks fall far enough, the central bank will come to the rescue. Investors can point to the crash of nineteen eighty-seven, the hedge fund crisis of the late nineties and the aftermath of the dot com bust. There’s a serious economic case for intervening. A family that sees a big chunk of its savings disappear may put off buying a car or remodeling a kitchen. Multiply that across the economy and the damage reaches people who never owned a share of stock.\n\nThe editorial board argues that repeated rescues have made that dependence worse. It offers a striking comparison. Since the turn of the century, the employment cost index, which includes benefits as well as pay, has risen roughly a hundred and ten percent. The broad Wilshire five thousand stock index has risen about four hundred and seventy percent. Prices over the same span have risen about ninety percent.\n\nThose figures show the gap. How much of it to lay at the Fed’s door is the dispute. The editors believe that protecting asset prices has kept capital tied up in less productive businesses and hurt wage growth. They’re encouraged by Warsh’s willingness to let investors absorb losses. Even they concede that a genuine crash could force him to change course. The question hanging over Wall Street is how far markets would have to fall before he judged the damage was spreading.",
+      "sources": [
+        {
+          "label": "WSJ · A16 editorial search",
+          "url": "https://www.wsj.com/search?query=A%20Federal%20Reserve%20for%20Main%20Street"
+        },
+        {
+          "label": "WSJ · Will Warsh Backstop the Market?",
+          "url": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec"
+        }
+      ]
+    },
+    {
+      "title": "How Becky Quick ended up in Warren Buffett’s will",
+      "narration": "In two thousand five, Becky Quick got five minutes with Warren Buffett at Berkshire Hathaway’s annual meeting. She’d been weighing what to ask him as she moved up the line of reporters. When she got to the front, she asked if they could have their picture taken together.\n\nTwo years later Buffett mentioned he was going to China. Quick asked if she could come along. On the flight they read newspapers together and talked for hours. Eventually, she says, they were talking several times a week.\n\nThe Journal’s Krystal Hur and Alexandra Bruell report that when Buffett’s will became public, the C N B C anchor learned he’d recommended her as a backup executor. He’d also named her among more than two dozen people eligible to draw on a twenty million dollar trust for medical and financial emergencies. Quick said Buffett knew her daughter had been born with a rare genetic disease and she thought he wanted to put her mind at ease. She says she has no intention of drawing on it. The network says she won’t serve as executor.\n\nA field producer on that China trip, Lacy O’Toole, also became a friend. Now a managing editor at the network, she was left a hundred thousand dollars. C N B C says she’ll donate whatever she receives.\n\nSome colleagues wondered whether the network would be willing to risk such valuable access by taking a hard look at Berkshire. The network says both women learned of the gifts along with the public, and neither had travel or expenses paid by Buffett or the company.\n\nYou can measure what that relationship meant to the network in hours of television. Buffett spent entire mornings answering viewers’ questions. C N B C eventually won exclusive rights to stream the annual meeting. And the foundation of its Buffett video archive, hundreds of hours of shareholder meetings going back to nineteen ninety-four, arrived in shopping bags full of video tapes.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal",
+          "url": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44"
+        }
+      ]
+    },
+    {
+      "title": "A founder dies at 32 and two people claim the top job",
+      "narration": "When Nate Allman died in May, the crypto company he founded, Ondo Finance, lost its controlling shareholder, its chief executive and its only director all at once. He was thirty-two years old. He’d put two homes in trusts and set up a medical research institute, but he hadn’t signed a will.\n\nThe Wall Street Journal reports that under Hawaii law his parents inherit equally. His mother, Kathleen, was appointed to administer the estate. At the company, president Ian De Bode stepped up to run things. He said he’d already been handling much of the business and had talked with Allman about taking charge during an expected medical leave. At first, Kathleen even called him Mister C E O.\n\nThen she tried to fire him. She named herself chief executive and put herself and one of her daughters on the board. On Friday a Delaware court ruled that she’d had the authority to do it. The court rejected De Bode’s reading of the bylaws and the argument that Allman’s death gave the company and investors an enforceable first chance to buy his shares.\n\nOndo turns investments such as model portfolios from BlackRock into digital tokens. So who’s actually running the business this morning? Under an earlier court order that remains in place, De Bode is still acting chief executive. Big decisions go through a three person board that includes Kathleen and her daughter. Other claims are set for trial in January.\n\nThe estate could face an enormous tax bill in February. In court filings, an early investor and one of Allman’s half sisters valued the estate at about one point one billion dollars when Allman died. The tokens behind much of that estimate traded at forty-four cents then. Six months later, a possible alternate valuation date, they fetched twenty-eight cents. Even at the lower price, the taxes could run into hundreds of millions. Finding buyers for that many tokens without driving the price down further is another matter entirely.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal",
+          "url": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229"
+        }
+      ]
+    },
+    {
+      "title": "Where future business owners get their start",
+      "narration": "A young person’s first job turns out to be a much better clue to whether they’ll start a business than their college entrance scores, according to new research covered by the Journal’s Justin Lahart.\n\nA team including Harvard economist Raj Chetty studied anonymized tax records covering nearly ten million founders from two thousand through twenty twenty-two. Salt Lake City came out on top among big metropolitan areas. Almost forty-nine of every thousand children raised there went on to start a business.\n\nFamily income mattered a great deal. Children of families in the top one percent were about four times as likely to start companies as children from the middle. But one advantage the researchers traced was access to early jobs where a young employee could see up close how an owner makes decisions. Think of a construction business, an accounting practice or a newly opened auto shop.\n\nSilicon Valley gave the team an unusually revealing comparison. A twenty-two year old looking for work at the height of the dot com boom had a good shot at a technology job. By their mid forties, members of that group were more likely to have founded a tech company. People just a little younger who hit the job market after the crash got fewer of those early opportunities and produced fewer founders.\n\nThe research still awaits peer review. Chetty’s interested in whether internships and incentives for entrepreneurs to mentor people could give more young workers that first look at a business from the inside.",
+      "sources": [
+        {
+          "label": "WSJ · A12",
+          "url": "https://www.wsj.com/business/entrepreneurship/what-turns-americans-into-entrepreneurs-cf49622a"
+        },
+        {
+          "label": "Opportunity Insights · Research paper",
+          "url": "https://opportunityinsights.org/paper/entrepreneurs/"
+        }
+      ]
+    },
+    {
+      "title": "The $189 birthday present behind a million toys a month",
+      "narration": "Zachary Bailey’s first products included a lip balm holder, a wallet and a utility knife. Hardly anybody wanted them. Then he took a few toys, including a wiggly octopus, to a pop up market. In four hours, the toys were gone.\n\nThe New York Times traces the business back to a birthday present. Berkley Bailey thought Zachary, an engineering student turning twenty-one, would enjoy tinkering with a three D printer. It cost a hundred and eighty-nine dollars. She split the bill with friends and relatives.\n\nToday the couple have more than four thousand printers in a warehouse in Ogden, Utah. A hundred people work there. They turn out more than a million little toys a month, everything from dancing avocados to sloths with moving legs. Berkley combined the words wiggle and fidget to get the name Wigglitz. The toys often sell for two or three dollars apiece. Over the past twelve months, sales topped twenty-five million dollars.\n\nThe Baileys learned something by selling face to face. Customers liked digging through a bin to find just the right figure. And the joints that made the figures so satisfying to fiddle with were something a printer was particularly good at making.\n\nChina’s Bambu Lab made machines reliable enough for production at less than three thousand dollars each. The Baileys could buy another one whenever sales justified it.\n\nThat also gave them speed. When the internet fell for Punch, a baby monkey in Japan who took comfort in a stuffed animal, the couple designed and printed thousands of tiny versions. A toy company waiting for a shipment from overseas might have missed the moment.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html"
+        }
+      ]
+    },
+    {
+      "title": "Volkswagen takes on Germany’s 35-hour week",
+      "narration": "At Volkswagen, a fight over pay has turned into a fight over what time people get to go home. Germany’s biggest automaker wants employees to work more hours for the same money. The metalworkers’ union is threatening walkouts once a no strike agreement expires at the end of December.\n\nThe thirty-five hour week sets the point at which many workers start earning generous overtime. It took a strike of nearly seven weeks in nineteen eighty-four just to get the standard workweek down from forty hours to thirty-eight and a half. Half a million people went without pay during that fight. Thirty-five came later.\n\nThe Journal’s Stephen Wilmot reports that Mercedes has already secured a deal for thirty-seven and a half hours without extra pay in exchange for commitments to preserve German plants. At Volkswagen, the union picked the negotiating site with some care. They chose a town where the company says it might no longer need its factory. After three hours the talks broke off. The next round is scheduled for January in Hanover, where another plant faces the same question.\n\nVolkswagen is losing business in China as Chinese competitors move into Europe. The union says labor accounts for just fifteen percent of revenue. Union members who rallied in town had a more personal argument. They’ve arranged everything from child care to looking after elderly parents around those hours. They’d like to know who’s going to do that work.",
+      "sources": [
+        {
+          "label": "WSJ · B3",
+          "url": "https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1"
+        }
+      ]
+    },
+    {
+      "title": "Nike has a seven billion dollar hole in its classics business",
+      "narration": "Here’s how much work Nike’s new generation of shoes has to do. At their peak two years ago, four familiar lines, Air Force Ones, Dunks, Air Jordans and Chuck Taylors, brought in about thirteen billion dollars a year. By the end of May, Nike expects annual sales of those lines to be down to six billion.\n\nNike has been clearing out excess inventory. But the Journal’s Jinjoo Lee reports that sales fell eleven percent in the latest quarter. Every geographic market was down. In China, adjusting for currency movements, the drop was thirty-two percent.\n\nRunning had been one of the bright spots, with nine straight quarters of growth through August. This time Nike gave investors a broader number. Performance sports, which includes running, was flat. And starting in fiscal twenty twenty-eight, the company plans to fold China into its larger Asia Pacific results. That will make it harder to see whether one of its biggest problems is getting better.\n\nNike’s shares had lost roughly half their value this year through Friday. That put the dividend yield above five percent. But at about twenty-six times expected earnings, Lee argues, the stock still asks investors to put a fair amount of faith in a comeback. Nike’s own finance chief has warned that revenue could keep falling through the fiscal year ending in May of twenty twenty-eight.",
+      "sources": [
+        {
+          "label": "WSJ · B8 search",
+          "url": "https://www.wsj.com/search?query=Nike%E2%80%99s+Comeback+Is+a+Shot+in+the+Dark"
+        },
+        {
+          "label": "WSJ · Related earnings coverage",
+          "url": "https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5"
+        }
+      ]
+    },
+    {
+      "title": "The Bronx business behind the blue Amazon van",
+      "narration": "Tybrey Barnes starts his day around six, looking over as many as fifty-five delivery routes in New York City. His company, NorthStar Logistics, can deliver fifteen thousand Amazon packages in a day. The vans say Amazon. The people behind the wheel get their paychecks from Barnes.\n\nOn Thursday the City Council passed a bill imposing new safety requirements and giving delivery companies more independence from Amazon. Mayor Zohran Mamdani and supporters on the council say the current arrangement lets Amazon exercise enormous control over the job while distancing itself from responsibility when somebody gets hurt.\n\nThe Journal’s Isabella Simonetti followed the work out of a facility in the Bronx. An Amazon app lays out the routes. Cameras in the vans record things like a missed stop sign or a driver using a phone. Amazon gives the delivery business a weekly scorecard, and the highest rating comes with financial bonuses.\n\nA researcher who’s interviewed hundreds of drivers says a camera can flag something as innocent as reaching for a drink. Barnes worries about losing access to the technology. Amazon says the cameras are for safety and argues the new restrictions could make it harder to share information about dangerous driving.\n\nBarnes’s drivers start at twenty-four dollars and seventy-five cents an hour with benefits. They’re asking if they’ll have jobs next year. Amazon chief Andy Jassy has warned that the company will probably move delivery operations beyond the city limits. Barnes says he’s been in touch with Amazon and still can’t give his drivers an answer.",
+      "sources": [
+        {
+          "label": "WSJ · B8 search",
+          "url": "https://www.wsj.com/search?query=Tybrey+Barnes+Amazon"
+        },
+        {
+          "label": "WSJ · Related council coverage",
+          "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80"
+        }
+      ]
+    },
+    {
+      "title": "Databricks gets a $236 billion valuation without going public",
+      "narration": "Databricks has found a way to raise four billion dollars while leaving Wall Street waiting for its stock market debut. A financing round led by T P G would value the software company at two hundred and thirty-six billion dollars. That’s a twenty-four percent increase since August, according to the Wall Street Journal.\n\nChief executive Ali Ghodsi says the wild swings in publicly traded artificial intelligence stocks this year have made him happier about staying private. He’s pretty willing to share numbers, though. At the end of its October quarter, Databricks said it was doing business at an annual pace of eight billion dollars, up from seven billion over the summer. That’s a projection from the recent pace of sales. It works out to a valuation of nearly thirty times that annual figure.\n\nWhat are investors buying? Take a company that wants an assistant to answer questions about its customers. Its sales department and accounting department may have quite different definitions of an active customer. Databricks wants to give both departments one place to define those terms and spell out how their data fit together, whichever artificial intelligence model the company uses.\n\nLess than a tenth of its revenue, Databricks says, comes from simply reselling access to models. It plans to spend some of the new money on its own assistant, Genie, and may buy smaller companies with expertise in fields such as health care and finance.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal",
+          "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1"
+        }
+      ]
+    },
+    {
+      "title": "How much revenue would justify the data center boom?",
+      "narration": "The Economist has been working backward from the money going into data centers to the sales the industry would need to justify the investment. Its estimate is three trillion dollars a year by twenty thirty for a competitive return. That would be close to a tenth of all the wages paid in the world’s rich countries.\n\nNow put that beside the magazine’s estimate of what the model makers are bringing in. Add up the big independent labs, the smaller ones, and what Google, Meta and Microsoft earn from their own models. The combined figure is around two hundred billion dollars. Closing that gap would mean multiplying sales about fifteen times.\n\nAlphabet, Amazon, Microsoft and Meta together raised two hundred and fourteen billion dollars in debt this year, up from eighty-three billion last year.\n\nJ P Morgan Chase estimates that about three quarters of the five and a half trillion dollars in capital spending it expects between now and the end of the decade will be financed with debt. That gives the timing of the sales a special importance. A shareholder can decide to wait another year for a profit. Interest payments come due on a schedule.",
+      "sources": [
+        {
+          "label": "The Economist · The World in Brief, Dec. 21 (rolling edition)",
+          "url": "https://www.economist.com/the-world-in-brief"
+        }
+      ]
+    },
+    {
+      "title": "Students reconsider the first job after college",
+      "narration": "For a glimpse of how students are responding to the job market, look at the enrollment offices. The Economist reports that the number of American undergraduates studying computer science has fallen eighteen percent in two years. Health care and engineering programs are attracting students. In Britain, applications to study engineering rose sixteen percent last year. Applications for languages, a route into translation work, fell five percent.\n\nIn the United States, recent college graduates between twenty-two and twenty-seven have been facing unemployment well above the national rate. It’s difficult to separate employers’ caution about hiring from the effect of software that can handle some of the assignments that used to go to the newest person on a team.\n\nSome young workers are betting on a different kind of job altogether. In an August survey by C N B C and SurveyMonkey, six percent of Americans between eighteen and thirty-four said they were already in the process of switching to manual work. The survey can’t tell us how many completed the move.",
+      "sources": [
+        {
+          "label": "The Economist · The World in Brief, Dec. 21 (rolling edition)",
+          "url": "https://www.economist.com/the-world-in-brief"
+        },
+        {
+          "label": "Dallas Fed · Graduate employment",
+          "url": "https://www.dallasfed.org/research/economics/2026/0922"
+        }
+      ]
+    },
+    {
+      "title": "U.S. intelligence points to Russia in the Serbian explosions",
+      "narration": "At about three thirty in the morning on December twelfth, a series of explosions ripped through a factory southwest of Belgrade. Windows blew out well beyond the factory. Thousands of people had to leave their homes, with the drinking water contaminated and authorities afraid there would be more blasts. At least sixteen people died and more than seventeen hundred were injured.\n\nThe New York Times reports that American intelligence agencies have concluded Russia’s military intelligence service was responsible. The paper spoke to American officials and an allied intelligence official familiar with the investigation. Serbia has yet to announce a cause. Its acting president says the country is seeking international help, and investigators were only able to enter the burned plant on Thursday.\n\nWhat makes the assessment especially striking is the relationship between the two countries. Serbia has stayed out of the European sanctions campaign against Moscow. It welcomed tens of thousands of Russians after the invasion of Ukraine. And Russia has been one of Serbia’s most important supporters in the dispute over Kosovo.\n\nAt the same time, Serbian military exports have been reaching Ukraine through intermediaries. The Times obtained a Ukrainian financial audit documenting one such purchase worth about thirteen million dollars. Russia publicly complained about the practice last year.\n\nThe Kremlin spokesman didn’t immediately respond to the Times. Serbia is days away from a presidential election.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+        },
+        {
+          "label": "The Economist · The World in Brief, Dec. 21 (rolling edition)",
+          "url": "https://www.economist.com/the-world-in-brief"
+        }
+      ]
+    },
+    {
+      "title": "What American negotiators offered Moscow and Kyiv",
+      "narration": "Yesterday we heard about Europe’s alarm over the Ukraine talks. Today the Journal’s full account takes us inside a meeting in Kyiv with an unexpected item on the agenda. Restarting Russian gas sales to Europe.\n\nIn September, hours after meeting Vladimir Putin in Moscow, Jared Kushner and Steve Witkoff took an overnight train into Kyiv. They arrived with a proposal to get Russian gas flowing through Ukraine again in time to bring down European heating bills this winter. Ukraine would collect transit fees. An American intermediary could handle sales. Russia’s earnings could go into escrow to keep the proceeds from financing a military buildup.\n\nUkrainian president Volodymyr Zelensky was stunned. Europe was preparing to end its remaining imports of Russian gas. Kushner was telling European officials that reopening the pipes could cut gas prices thirty percent. They doubted his arithmetic and had no desire to give the Kremlin that kind of leverage again.\n\nThe Americans saw a bargaining opportunity. What incentive did Moscow have to change course if the most lucrative markets would stay closed even after a settlement? European officials doubted the Russian businessmen who stood to profit had much influence over Putin’s decisions.\n\nThen came a meeting in Abu Dhabi. European negotiators had traveled there for talks involving the United States, Russia and Ukraine, only to find themselves excluded from the main room. Kushner told them that to get a ceasefire they’d have to agree to revisit the arrangements that govern security across Europe. Russian negotiators have gone so far as to demand that Finland and Sweden leave NATO.\n\nThe Europeans huddled in hotel rooms and ambassadors’ residences and came back with an answer. End the war first. A week later in Berlin, Kushner assured them they’d be included in future discussions and that ending the fighting would take priority. One possible subject for later talks is restoring contacts between military officials to prevent misunderstandings.\n\nThere’s been a tangible result. Russia and Ukraine agreed to a holiday ceasefire and an exchange of three thousand four hundred and four prisoners. As for a longer term American security guarantee for Ukraine, Zelensky asked for details in Berlin. According to the Journal, Kushner told him those would have to wait for answers about the size of Ukraine’s army and how he planned to rebuild the economy.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal",
+          "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4"
+        }
+      ]
+    },
+    {
+      "title": "Violence in Tel Aviv tests Israel’s new government",
+      "narration": "In Israel, demonstrators shut down a major Tel Aviv highway for hours Saturday night, blocking rail lines and bringing public transit to a halt. Some masked protesters set fires, including to a police vehicle. The Economist reports that forty-three police officers were injured in the clashes.\n\nFormer prime minister Benjamin Netanyahu has called for peaceful demonstrations to bring down the government that took office this month. He accuses his opponents of breaking campaign promises and putting Israel’s Jewish identity at risk by relying on support from Arab politicians. Arab parties reject his claims that they support terrorism.\n\nThe Wall Street Journal reports that protesters tried to surround the home of Mansour Abbas, the Arab party leader who backed Gadi Eisenkot for prime minister. Elsewhere, the speaker of the legislature was trapped for hours in a relative’s house until police escorted him away. An Arab bus driver who described being beaten on Friday said colleagues were afraid to show up for work.\n\nEisenkot condemned the violence. Netanyahu accused the government of cracking down unfairly.",
+      "sources": [
+        {
+          "label": "WSJ · A1 and A8",
+          "url": "https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68"
+        },
+        {
+          "label": "The Economist · The World in Brief, Dec. 21 (rolling edition)",
+          "url": "https://www.economist.com/the-world-in-brief"
+        }
+      ]
+    },
+    {
+      "title": "The Senate leaves the annual defense bill for January",
+      "narration": "Every year since nineteen sixty-one, Congress has managed to pass its annual defense policy bill. Early Sunday morning the Senate fell four votes short of the sixty needed to advance this year’s version. Senators went home for the holidays, leaving the job to a new Congress in which Democrats will control both chambers.\n\nThe bill would have authorized military pay raises and long term contracts with manufacturers already spending billions on factories and hiring.\n\nThe Journal reports that negotiators had come surprisingly close on one of the most contentious issues. Republicans signaled they could accept limits on President Trump’s ability to launch offensive strikes on Iran, while preserving the military’s ability to defend itself. They also wanted another hundred billion dollars for the Pentagon. Democrats insisted on an equal amount for domestic programs. That’s where the talks stalled.\n\nOne of the sharpest rebukes came from a Republican. Outgoing North Carolina Senator Thom Tillis blasted Defense Secretary Pete Hegseth for making the legal renaming of his department a priority while struggling to win support from a friendly majority. Democrats say they intend to bring back a narrower package in January, including the troop pay raise.",
+      "sources": [
+        {
+          "label": "WSJ · A1 and A5 search",
+          "url": "https://www.wsj.com/search?query=Defense+Bill+Fails+Kicking+Measure+Into+2027"
+        },
+        {
+          "label": "Associated Press · Senate vote",
+          "url": "https://apnews.com/article/a05558a7b161da1850f05771858df0cc"
+        }
+      ]
+    },
+    {
+      "title": "Kennedy signals support for Vance as young conservatives push back",
+      "narration": "Health Secretary Robert F. Kennedy Junior has told associates he doesn’t plan to run for president in twenty twenty-eight. The Journal reports he’s showing signs of getting behind J D Vance. That could give the vice president an important piece of the coalition that elected Donald Trump, and remove a potential rival in one stroke.\n\nDuring Lent, Vance gave up sugar and followed a Kennedy recommendation to eat steak and sauerkraut. People familiar with Kennedy’s thinking say he hopes he could stay on at Health and Human Services if Vance wins.\n\nThere’s been no formal endorsement from Kennedy. And in Phoenix this weekend, Vance got a vivid demonstration of how much work he has ahead of him even among young conservatives. People in the room at Turning Point’s annual conference estimated that security escorted out about a hundred and fifty protesters. Some chanted the name of former White House official John McEntee.\n\nVance invited the hecklers up to debate him. His spokesman called it an organized stunt. Other attendees shouted their support for the vice president. But the Journal also spoke to a finance student at the Citadel who ticked off three grievances with the administration. The cost of living, the Epstein files and the promise to stay out of new wars. Turning Point says it’ll endorse Vance if he runs. Some of the students it brought to Phoenix are still shopping around.",
+      "sources": [
+        {
+          "label": "WSJ · A4 search",
+          "url": "https://www.wsj.com/search?query=Kennedy+Vance+2028"
+        },
+        {
+          "label": "Reuters · The Journal’s report on Kennedy",
+          "url": "https://www.reuters.com/world/us/rfk-jr-has-no-plan-run-us-president-2028-signals-support-vance-wsj-says-2026-12-21/"
+        },
+        {
+          "label": "WSJ · A4, AmericaFest",
+          "url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5"
+        }
+      ]
+    },
+    {
+      "title": "Who finances Nick Fuentes’s broadcasts?",
+      "narration": "One of the people encouraging followers to boo Vance in Phoenix was Nick Fuentes. Back in April, the Washington Post published an investigation into who pays for the white nationalist’s broadcasts from suburban Chicago. Reporters Drew Harwell and Jeremy Merrill found an unusually revealing set of financial records hiding in plain sight.\n\nViewers pay to have a message pop up on screen, often in hopes that Fuentes will read it aloud. The Post went through more than fourteen hundred hours of video, taking a picture every two seconds and using software to read the names and amounts. From January of last year through the end of this March, it counted nearly nine hundred thousand dollars in payments. After the platform’s stated fee, that would leave about seven hundred and sixty thousand dollars before taxes, separate from merchandise and subscriptions.\n\nJust five hundred accounts supplied nearly half the money. The names don’t always identify unique people. But the reporters got to know the family behind the most frequent donor account of twenty twenty-five.\n\nKristine Kasubienski was an Air Force veteran in Ohio who made a modest living selling chicken paprikash from a food truck. She and her son Stephen Ryan watched together. He told the paper his mother thought Fuentes might earn fifty thousand dollars a year. She sent more than seventeen hundred dollars across a hundred and sixteen broadcasts last year.\n\nFuentes told the Post he thought viewers came back because they felt less alone. He didn’t dispute the figures.\n\nAfter Kasubienski died of pancreatic cancer in January, Fuentes spoke warmly about her on air and said he’d visit Ohio. By the time the story appeared, Stephen said he’d had no answer to his attempts to get in touch. He was thinking about trying the one way he knew he could get a message through. He’d pay to put it on the screen.",
+      "sources": [
+        {
+          "label": "The Washington Post · April investigation",
+          "url": "https://www.washingtonpost.com/technology/2026/04/20/nick-fuentes-stream-donors-funding/"
+        }
+      ]
+    },
+    {
+      "title": "A cartoon about censorship gets censored in India",
+      "narration": "In September, an Indian satirist drew Prime Minister Narendra Modi watching a comedian and frantically pressing a big red button marked censor. A month later, an automated system took the cartoon down.\n\nThe New York Times reports that Meta restricted five point four million Facebook and Instagram posts in India in just the first half of this year. The figure for all of last year was a little over fifty-three thousand.\n\nIn February the government cut the time platforms have to comply with a removal order from thirty-six hours to three. Another rule requires automatic removal of copies identical to material that’s already been taken down. The youth wing of the main opposition party argues in a lawsuit that software is sweeping up posts that merely look similar. It says even birthday greetings and wedding invitations featuring opposition leader Rahul Gandhi have disappeared.\n\nMeta says it works to protect free expression and acknowledges that local laws have forced it to automate restrictions on a large scale. The government defends the rules as a way to combat child exploitation, hate speech and disinformation. A former official who helped develop them denies they’ve been used to silence dissent.\n\nFor people trying to appeal, there’s a practical obstacle. The Times says neither Meta nor Google tells them which court, ministry or local law enforcement agency ordered the removal.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html"
+        }
+      ]
+    },
+    {
+      "title": "What researchers know about cannabis and GLP-1 drugs",
+      "narration": "Carissa Cartalemi runs a cannabis dispensary in Baltimore. After she started taking the weight loss drug Zepbound, she tried a familiar edible and felt so unpleasantly different that she hasn’t tried another since. Some of her customers who use both say they’ve noticed no trouble at all.\n\nAriana Eunjung Cha of the Washington Post asked researchers what might explain experiences like those. There’s remarkably little direct research in people who use both.\n\nMedicines such as Ozempic help signal fullness. The intoxicating ingredient in cannabis, T H C, can make food seem more appealing. Yet both can slow the movement of food out of the stomach. Much of the T H C in an edible is absorbed farther along, in the small intestine. Researchers suspect a delay getting there could make the timing less predictable. Someone who thinks the first edible had no effect may take more and wind up much more intoxicated than intended.\n\nThere’s a separate clue about cravings in a study of more than six hundred thousand people with type two diabetes in the Veterans Affairs system. Among patients without a previous substance use disorder, those taking G L P one medicines had a lower rate of developing a cannabis use disorder. That’s an association in health records. It doesn’t establish what happens when the two substances are taken together.\n\nThe physicians’ practical concern is that persistent nausea, vomiting or abdominal pain can be attributed to the wrong cause. They advise getting those symptoms evaluated and telling the clinician about both the medication and cannabis use.",
+      "sources": [
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/"
+        },
+        {
+          "label": "BMJ · Veterans cohort study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41781010/"
+        }
+      ]
+    },
+    {
+      "title": "The muscles that steady you on a staircase",
+      "narration": "Think about what happens halfway up a flight of stairs. For a moment, one leg has to support your weight, lift you to the next step and keep your pelvis from tipping sideways. Three muscles in your backside have a great deal to do with how easily you manage that.\n\nIn a New York Times feature from earlier this year, Hilary Achauer asked physical therapists and researchers about the role of the glutes in staying independent. The biggest of the three, the gluteus maximus, helps power the rise from a chair. The smaller muscles help steady the pelvis as your weight shifts from one foot to the other.\n\nWhen those muscles can’t do their share, the hamstrings and lower back may pick up extra work. One clue a therapist looks for is a pronounced side to side sway when someone walks. Another is how hard it’s become to get out of a chair without pushing off with both arms. Either can have other causes.\n\nA step up recruits the glutes, the muscles at the front of the thigh and the hamstrings in the same motion. The useful measure of progress may be the day you get up from a low chair with both hands full and barely give it a thought.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/03/25/well/move/strong-glutes-health-longevity.html"
+        }
+      ]
+    },
+    {
+      "title": "A record opening and a B from the audience",
+      "narration": "More than sixty A M C theaters scheduled screenings around the clock this weekend. Some fans spent eighty-five dollars on a popcorn bucket. Disney estimates that Avengers Doomsday took in nine hundred and seventy-five million dollars worldwide, and the people who paid to see it gave it a B.\n\nThat grade from CinemaScore is a jolt for Marvel. All four previous Avengers installments got an A or an A plus. In another survey, just sixty-one percent of moviegoers said they’d definitely recommend the film. Earlier Avengers movies ran around eighty percent. Disney points to a more encouraging audience score on Rotten Tomatoes.\n\nThe New York Times reports that the North American opening of three hundred and sixty-five million dollars edged out the record set by Spider-Man in July. Adjust for inflation and Avengers Endgame still leads by more than a hundred million dollars. The real test for Disney comes when the big holiday crowds arrive between Christmas and New Year’s and word of mouth has had a week to circulate.\n\nMeanwhile, Dune Part Three opened to seventy-eight million dollars domestically and a hundred and eighty-one million worldwide. It had the stronger reviews and the bad luck to pick a date that looked a lot more inviting when Disney was planning to release the Avengers in May. Fans gave the double feature a name. Dunesday.",
+      "sources": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+        }
+      ]
+    },
+    {
+      "title": "Why a physicist takes parallel worlds seriously",
+      "narration": "Astrophysicist Katie Mack’s case for taking parallel worlds seriously starts with a mirror. In the Journal she describes a piece of glass that lets half the light through and reflects the other half. Put a detector on each path and shine a laser at the glass. Each detector gets about half the light.\n\nNow turn the light down until you’re sending one photon at a time. On any given try, just one detector clicks. Repeat the experiment under identical conditions and the other one might click. The equations give remarkably accurate odds. What physicists disagree about is how the range of possibilities in those equations turns into the single outcome you actually see.\n\nOne familiar account says that when a measurement is made, the wave function describing the possibilities collapses to one result. The many worlds interpretation asks what happens if you leave that step out altogether.\n\nOn that account, both outcomes survive. In one branch the light passed through the glass. In the other it bounced off. Now comes the strange part. You have to include the detectors, the room and the person watching in the quantum description too. Each version of the observer has a perfectly ordinary experience of seeing just one result.\n\nThe attraction for physicists is that they can use processes already familiar from quantum mechanics to explain how the branches effectively lose contact with one another. The price is accepting an extraordinary number of branches, with quantum events going on in every atom around us.\n\nMack says physicists remain divided, and it’s hard to devise a test that would settle it. The very thing that lets each observer experience a single, consistent world also spoils Hollywood’s favorite part of the idea. There’s no way to get in touch with the other you and ask how things worked out.",
+      "sources": [
+        {
+          "label": "The Wall Street Journal",
+          "url": "https://www.wsj.com/science/physics/the-real-quantum-physics-behind-hollywoods-multiverse-obsession-fd59bc36"
+        }
+      ]
+    },
+    {
+      "title": "Will the new rules apply when the transfer portal opens?",
+      "narration": "The date college football coaches need to circle is January fourth. That’s when the transfer portal opens, three weeks before the playoff ends. On Sunday the Senate passed the Protect College Sports Act, sending it to President Trump. One of its aims is to slow the traffic through that portal. As of Sunday night, schools still didn’t know whether the new rules would apply to this round.\n\nChris Vannini of The Athletic explains why players could still change schools several times. An undergraduate would generally get one move with immediate eligibility. There’s another opportunity after graduation. With five seasons available and some athletes finishing degrees in three years, a graduate transfer could have two full seasons left. And a coaching change opens another door.\n\nWhich brings us to a provision Stewart Mandel thinks could backfire. The House added a limit on what schools can promise a coach in a buyout. Bring that down to a year of base salary and it becomes a lot cheaper to fire somebody. More coaching changes could mean more players free to move.\n\nThere’s also a new schoolwide revenue sharing ceiling of roughly forty-nine million dollars. About twenty-two and a half million is earmarked for keeping current players. Deals arranged through groups tied to a school would count against the cap under rules due in twenty twenty-eight. Truly independent endorsements could still sit outside it.\n\nThen in twenty twenty-nine comes a limit on international athletes of twenty percent per roster. The effect could be enormous in hockey and tennis. Senate sponsors say they want to revisit that provision. They’ll have to persuade a different Congress to go along.",
+      "sources": [
+        {
+          "label": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7878536/2026/12/20/protect-college-sports-act-when-rules-effect/"
+        },
+        {
+          "label": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7875739/2026/12/20/protect-college-sports-act-passes/"
+        }
+      ]
+    },
+    {
+      "title": "Detroit catches Chicago with three games to play",
+      "narration": "The Bears went into the weekend with eight straight wins and a chance to put some distance between themselves and Detroit. They come out of it tied with the Lions at eleven and three. Chicago still holds first place in the N F C North because it won the first meeting.\n\nOn Saturday, the Bears led Buffalo fourteen to nothing and averaged better than seven yards a play. Josh Allen threw four touchdown passes and Buffalo won thirty-four to twenty-eight. Then Sunday night in Minnesota, Detroit lost receiver Amon Ra Saint Brown early with a rib injury and still found a way to beat the Vikings, twenty-seven to twenty-four.\n\nJahmyr Gibbs ran for a hundred and thirty-three yards and two touchdowns. The game turned when Detroit cornerback D J Reed took an interception back for a touchdown in the fourth quarter. The Lions sacked Kirk Cousins seven times and completed a season sweep of Minnesota.\n\nThe Vikings are a game back. Austin Mock’s model at The Athletic gave Chicago a forty-three percent chance to win the division, Detroit thirty-seven and Minnesota twenty. Every game the Bears have left is inside the division. Green Bay and Detroit come to Chicago, then the Bears finish at Minnesota. Even the Packers, at eight and six, are still chasing a wild card.",
+      "sources": [
+        {
+          "label": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7878901/2026/12/20/nfl-playoff-picture-week-15-lions-vikings/"
+        },
+        {
+          "label": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7877792/2026/12/20/nfl-takeaways-week-15-results-scores/"
+        }
+      ]
+    },
+    {
+      "title": "Two very different routes to a home playoff game",
+      "narration": "The New York Giants won four games all last season. Now John Harbaugh can clinch their first division title since twenty eleven next weekend with a win in Detroit and a Washington loss to Minnesota.\n\nDown ten to nothing at halftime against Cleveland, the Giants rushed for a hundred and forty-three yards in the second half and won twenty-one to thirteen. The Browns gained more yards overall, but Shedeur Sanders threw two interceptions and lost a fumble. New York never turned it over. Washington helped by giving up a touchdown with twenty-five seconds left and then the two point conversion that gave Atlanta a one point win.\n\nCarolina already has its home playoff game. Bryce Young threw for three hundred and forty yards and four touchdowns as the Panthers clinched the South by beating Cincinnati forty-five to twenty. They’ve scored at least thirty-five in four of their last five games.\n\nSo how dangerous are they? The Athletic’s Ted Nguyen credits a healthier offensive line with giving Young the protection he needs to pick defenses apart. Mike Jones offers a reason to hesitate. Against teams with winning records, the Panthers are two and five.",
+      "sources": [
+        {
+          "label": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7877792/2026/12/20/nfl-takeaways-week-15-results-scores/"
+        },
+        {
+          "label": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7878901/2026/12/20/nfl-playoff-picture-week-15-lions-vikings/"
+        }
+      ]
+    },
+    {
+      "title": "How Pittsburgh spent four minutes going 31 yards",
+      "narration": "The Steelers got the ball at their own nineteen with four minutes and nine seconds left in overtime against Baltimore. They had two timeouts. A field goal would win it.\n\nOn third and one, Pittsburgh tried a sneak with tight end Pat Freiermuth. He came up short. The clock ran from two fifty all the way to the two minute warning. They ran it again, picked up the first down, then let another thirty-three seconds go by before a run for no gain. By the time Mike McCarthy spent his last timeout, there were thirty-eight seconds left.\n\nThirteen plays. Thirty-one yards. Four straight incomplete passes to finish. Steelers thirteen, Ravens thirteen.\n\nBaltimore went the entire game without converting a third down in thirteen tries. T J Watt had three sacks. And Pittsburgh’s defense still couldn’t get a win out of it.\n\nMcCarthy conceded he’d been too conservative. Running back Jaylen Warren pointed to game planning and culture. The Athletic’s Mike DeFabo reports that in the four games since Pittsburgh benched Aaron Rodgers, the Steelers have averaged twelve points a game, last in the league. McCarthy left open the possibility of handing the play calling to somebody else.",
+      "sources": [
+        {
+          "label": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7879726/2026/12/20/mike-mccarthy-steelers-ravens-tie-game-planning-culture/"
+        }
+      ]
+    },
+    {
+      "title": "Chiefs and Patriots at Arrowhead with Denver still in reach",
+      "narration": "Tonight at Arrowhead, the nine and four Chiefs host the seven and six Patriots. Kickoff is seven fifteen Central, eight fifteen Eastern, on E S P N. The Saturday injury report had Patrick Mahomes and Rashee Rice practicing in full all three days. New England ruled out quarterback Drake Maye with a fibula injury and listed Tommy DeVito as questionable with a chest injury.\n\nThe Chiefs have better than a ninety-nine percent chance of making the playoffs in The Athletic’s projections. Their chance of winning the West was down to twenty percent entering tonight. That’s largely because the Denver Broncos seem determined to play the same fourth quarter every week.\n\nDenver beat the Raiders thirty-one to thirty. That makes eighteen straight wins in games decided by one score. Bo Nix has led eight game winning drives this season, tying the single season league record. The Broncos are eleven and three, with Buffalo coming to Denver on Christmas Day.\n\nA win tonight would put Kansas City one game behind Denver with three to play. Then the Chiefs host a thirteen and one San Francisco team that’s won seven straight. They finish at the Chargers and at home against the Raiders. For New England, a win tonight would be enough to leapfrog Cleveland into the last wild card spot on a tiebreaker.",
+      "sources": [
+        {
+          "label": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7878901/2026/12/20/nfl-playoff-picture-week-15-lions-vikings/"
+        },
+        {
+          "label": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7877792/2026/12/20/nfl-takeaways-week-15-results-scores/"
+        },
+        {
+          "label": "Chiefs · Game information",
+          "url": "https://www.chiefs.com/news/how-to-watch-and-listen-week-15-patriots-vs-chiefs"
+        },
+        {
+          "label": "Chiefs · Week 15 injury report",
+          "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
+        }
+      ]
+    },
+    {
+      "title": "The A-hed · A holiday service for the AI doom crowd",
+      "narration": "And finally, if you’re looking for a holiday service with a choir, a few readings and something uplifting to sing about the eradication of smallpox, Erin Woo of the Wall Street Journal has found just the place.\n\nMore than four hundred people gathered in Berkeley, California, for Secular Solstice. The choir wore black and gold. In a room full of people who take probability theory very seriously, it was billed as a Bayesian choir. One hymn urged compassion for creatures made of feather, fur or silicon.\n\nThe man who started the tradition had opened last year’s festivities by saying this was the last year he felt confident there’d be another one. So just showing up this December counted as good news.\n\nThe final speaker, Nate Soares, thinks the race to build artificial intelligence will most likely end in human extinction unless somebody stops it. The next number on the program was a song about the wonders of technology.\n\nAfterward, employees of Anthropic shared hummus and rice with some of the people who’d been outside protesting on the day their company went public. On the wall was a printout of an essay asking why more Anthropic employees hadn’t quit.\n\nWoo asked one employee what he thought of the ceremony. He came prepared. He handed her a printed tweet about what happens when you ask somebody at Anthropic how their day’s going. There’s a pause. They look a little sad. And then they say, “I can’t really talk about it.”",
+      "sources": [
+        {
+          "label": "WSJ · A1 and A12",
+          "url": "https://www.wsj.com/tech/ai/secular-solstice-ai-anthropic-openai-38ea7398"
+        }
+      ]
+    }
+  ],
+  "outro": "That’s our Monday edition of the W E Pod. The links are in the show notes. Thanks for listening, and safe travels."
+}
