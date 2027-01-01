@@ -27,6 +27,8 @@ RATE = 24_000
 RETENTION = 8
 DEFAULT_TARGET_MINUTES = 30
 DURATION_TOLERANCE_MINUTES = 3
+WORDS_PER_MINUTE = 175          # measured across eight December episodes, pauses included
+LENGTH_RANGE = (0.60, 1.50)     # publish only if the audio is 60-150% of the length the script implies
 ET.register_namespace("itunes", ITUNES)
 ET.register_namespace("atom", ATOM)
 
@@ -81,6 +83,17 @@ def speech_blocks(data):
     return [data["intro"], *(story["narration"] for story in data["stories"]), data["outro"]]
 
 
+def check_length(data, seconds):
+    """Stop if the recording is far shorter (cut off) or longer (garbled) than its script."""
+    words = len(" ".join(speech_blocks(data)).split())
+    expected = words / WORDS_PER_MINUTE * 60
+    low, high = (expected * limit for limit in LENGTH_RANGE)
+    print(f"Length check: {words:,} words, expected about {expected / 60:.1f} minutes, got {seconds / 60:.1f}.", flush=True)
+    if not low <= seconds <= high:
+        raise ValueError(f"The recording is {seconds / 60:.1f} minutes, but its script should take about "
+                         f"{expected / 60:.1f}. Not publishing.")
+
+
 def duration(path):
     result = subprocess.check_output([
         "ffprobe", "-v", "error", "-show_entries", "format=duration",
@@ -132,7 +145,7 @@ def render(data, target, directory):
     if abs(seconds - target_minutes * 60) > DURATION_TOLERANCE_MINUTES * 60:
         lower = target_minutes - DURATION_TOLERANCE_MINUTES
         upper = target_minutes + DURATION_TOLERANCE_MINUTES
-        print(f"::warning::Episode duration is {seconds // 60}:{seconds % 60:02d}. Target range is {lower}–{upper} minutes.")
+        print(f"::warning::Episode duration is {seconds // 60}:{seconds % 60:02d}. Target range is {lower} to {upper} minutes.")
     print(f"Validated MP3: {seconds // 60}:{seconds % 60:02d}, {target.stat().st_size:,} bytes.")
     return seconds
 
@@ -150,14 +163,17 @@ def feed_channel(site_url):
     return rss, channel
 
 
+def source_link(source):
+    label = html.escape(source["label"].replace(" — ", ": "))
+    return f'<a href="{html.escape(source["url"], quote=True)}">{label}</a>'
+
+
 def episode_notes(data):
     notes = ["<p>" + html.escape(data["summary"]) + "</p>", "<ol>"]
     for story in data["stories"]:
-        sources = " · ".join(
-            f'<a href="{html.escape(source["url"], quote=True)}">{html.escape(source["label"])}</a>'
-            for source in story["sources"]
-        )
-        notes.append(f"<li>{html.escape(story['title'])} — {sources}</li>")
+        sources = "; ".join(source_link(source) for source in story["sources"])
+        title = html.escape(story["title"].replace(" — ", ": "))
+        notes.append(f"<li>{title} ({sources})</li>")
     notes.append("</ol>")
     return "".join(notes)
 
@@ -220,6 +236,7 @@ def stage(episode, site_url, first_episode, renderer=render):
             items[url] = item
         if expected not in items:
             seconds = renderer(data, new, directory)
+            check_length(data, seconds)
             items[expected] = make_item(channel, data, episode, site_url, new, seconds)
         keep = sorted(items.values(), key=lambda item: parsedate_to_datetime(item.findtext("pubDate")),
                       reverse=True)[:RETENTION]
