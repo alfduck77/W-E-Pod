@@ -79,7 +79,29 @@ def get(url):
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (personal pronunciation check)"})
     with urllib.request.urlopen(request, timeout=40) as r:
         return r.read().decode("utf-8", "replace")
-first = get(base + "browse-all.php")
-i = first.find("phrasedetail")
-print(first[max(0, i - 800):i + 1200])
-print(sorted(set(re.findall(r'browse-all\.php[^"\']*', first))))
+import html, time
+entries = []
+for tab in ("ad", "ej", "kn", "os", "tz"):
+    start, total = 0, 1
+    while start < total:
+        page = get(f"{base}browse-all.php?tab={tab}&start={start}")
+        found = re.search(r"Showing \d+ - \d+ of (\d+)", page)
+        total = int(found[1]) if found else 0
+        for name, how in re.findall(r"<td><strong>(.*?)</td>\s*<td>(.*?)</td>", page, re.S):
+            clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x)).replace("\xa0", " ")).strip()
+            entries.append((clean(name), clean(how)))
+        start += 100
+        time.sleep(0.5)
+print("VOA entries", len(entries))
+matched = set()
+for name, how in entries:
+    last, _, first = name.partition(",")
+    for w in names:
+        if last.strip().lower() == w.lower() or (not first and w.lower() in name.lower().split()):
+            same = not first or any(f.lower() in first.lower().split() for f in firsts[w])
+            matched.add(w)
+            print(f"V|{'same' if same else 'surname'}|{count[w]}|{w}|{says[w]}|{name}|{how}|{source[w]}|{example[w]}")
+print("=== NEITHER")
+for w in names:
+    if w.lower() not in cmu and w not in matched and source[w] != "list":
+        print(f"N|{count[w]}|{w}|{says[w]}|{source[w]}|{example[w]}")
