@@ -7,5 +7,5 @@
   "usual_minutes": 30,
   "publish_time": "07:00",
   "new_episodes": "on request",
-  "pauses": {"paragraph": 0.8, "story": 0.5}
+  "pauses": {"paragraph": 0.95, "story": 0.5}
 }
