@@ -177,7 +177,8 @@ def episode_notes(data):
     notes = ["<p>" + html.escape(data["summary"]) + "</p>", "<ol>"]
     for story in data["stories"]:
         sources = "; ".join(source_link(source) for source in story["sources"])
-        notes.append(f"<li>{html.escape(story['title'].replace(" — ", ": "))} ({sources})</li>")
+        title = html.escape(story["title"].replace(" — ", ": "))
+        notes.append(f"<li>{title} ({sources})</li>")
     notes.append("</ol>")
     return "".join(notes)
 
