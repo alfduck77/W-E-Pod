@@ -50,10 +50,16 @@ def fetch(url, destination, allow_missing=False):
             time.sleep(2 ** attempt)
 
 
+def episode_date(episode):
+    """Return the publish time for YYYY-MM-DD, or YYYY-MM-DD-v2 and up for another episode that day."""
+    match = re.fullmatch(r"(\d{4}-\d{2}-\d{2})(?:-v([2-9]))?", episode)
+    if not match:
+        raise ValueError("Episode must be YYYY-MM-DD, or YYYY-MM-DD-v2 for a second one that day.")
+    return datetime.combine(date.fromisoformat(match[1]), clock(7, int(match[2] or 1) - 1), ZoneInfo("America/Chicago"))
+
+
 def input_episode(episode):
-    parsed = date.fromisoformat(episode)
-    if parsed.isoformat() != episode:
-        raise ValueError("Episode must be YYYY-MM-DD.")
+    episode_date(episode)
     data = json.loads(Path(f"episodes/{episode}.json").read_text())
     for field in ("title", "summary", "intro", "outro"):
         if not isinstance(data.get(field), str) or not data[field].strip():
@@ -181,7 +187,7 @@ def episode_notes(data):
 def make_item(channel, data, episode, site_url, audio, seconds):
     item = ET.SubElement(channel, "item")
     link = f"{site_url}/episodes/{episode}.mp3"
-    published = datetime.combine(date.fromisoformat(episode), clock(7), ZoneInfo("America/Chicago"))
+    published = episode_date(episode)
     for tag, value in {
         "title": data["title"], "link": link, "pubDate": format_datetime(published),
         "description": episode_notes(data), f"{{{ITUNES}}}duration": str(seconds),
@@ -198,7 +204,7 @@ def enclosure(item, site_url):
     if audio is None or audio.get("type") != "audio/mpeg":
         raise ValueError("Invalid RSS enclosure.")
     url = audio.attrib["url"]
-    if not re.fullmatch(re.escape(site_url) + r"/episodes/\d{4}-\d{2}-\d{2}\.mp3", url):
+    if not re.fullmatch(re.escape(site_url) + r"/episodes/\d{4}-\d{2}-\d{2}(?:-v[2-9])?\.mp3", url):
         raise ValueError(f"Unexpected episode URL: {url}")
     if item.findtext("guid") != url or int(audio.attrib["length"]) <= 0:
         raise ValueError("Invalid episode GUID or audio size.")

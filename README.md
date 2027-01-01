@@ -25,12 +25,13 @@ spoken forms of abbreviations. Lead with concrete reporting and attribute analys
 Link each source to the article when you can find it. Otherwise use a Google search link for
 the story. Never hold an episode for a link.
 Store the original script and clean show-note links in `episodes/YYYY-MM-DD.json`.
+For a second episode on the same date, or a redone one, use `YYYY-MM-DD-v2` (then `-v3`).
 The pilot is an example of the format. Source attachments stay off GitHub.
 A regular edition can cover roughly 18 distinct stories in about 30 minutes.
 Use shorter segments for additional breadth and give the strongest stories more
 space. For a shorter edition, set an optional whole-number `target_minutes` in
-the script JSON, as shown in the December 6 edition. Liam speaks roughly 188–190 words per minute in observed renders. Plan script length
-from natural pacing (about 5,600 words for 30 minutes, depending on pauses).
+the script JSON, as shown in the December 6 edition. Liam averages about 175 words
+per minute, pauses included, so plan about 5,250 words for 30 minutes.
 The target is advisory: preserve native speed (1.0), do not stretch or compress
 audio to hit an arbitrary duration. Keep loudness normalization and measured RSS duration. Confirm
 facts independently where available and use public links in show notes.
