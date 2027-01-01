@@ -1,0 +1,321 @@
+{
+  "title": "W-E Pod · January 1, 2027: The Auto Trade Divide and Warren Buffett’s Last Lesson",
+  "summary": "New Year’s Day brings a wider split over cars and trade in North America. Also in this edition, the job market for new graduates, Canada’s rush for cash, oil and stocks, Grok and Claude, Sherrod Brown’s return to the Senate, Chicago’s budget, the Rose Bowl, anti-resolutions and Warren Buffett’s final months.",
+  "target_minutes": 32,
+  "intro": "Happy New Year. This is W-E Pod for Friday, January first, twenty twenty-seven. A car built in Canada will soon face a higher tariff on its way south, and a car built in China finds an opening on its way to Canada. We'll also hear why Bank of America expected to get smaller in a year when it hired thirteen thousand people, what Pasadena stands to lose even with a full stadium, and how Warren Buffett made peace with missing out on the future.",
+  "stories": [
+    {
+      "title": "What the Canadian auto tariff will cost",
+      "narration": "President Trump signed a proclamation on New Year's Eve raising the tariff on Canadian passenger vehicles from twenty-five to thirty-five percent. The White House says core auto parts coming in from Canada will also face a thirty-five percent duty. That's short of the fifty percent Trump had threatened. The bill for each car depends on how much of it is already American.\n\nUnder the White House plan, if a vehicle qualifies for preferential treatment under the North American trade agreement, the tariff applies only to the portion of its value that comes from outside the United States. The same principle applies to qualifying parts.\n\nTake a hypothetical car valued at forty thousand dollars at the border. Suppose half of that value comes from the United States. At the new rate, the importer would owe seven thousand dollars on the remaining half. At the old rate, the bill on that same amount would have been five thousand. How much of the extra two thousand dollars makes it onto a dealer's sticker depends on how much the manufacturer and its dealers are willing to absorb.\n\nWashington says Canada's retaliatory measures are undermining its effort to bring auto production back to the United States. The White House also spelled out the timing. The higher duties take effect within a week after the Commerce Department publishes a notice in the Federal Register.",
+      "sources": [
+        {
+          "label": "White House · Canadian vehicle and parts tariffs",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+        },
+        {
+          "label": "The Economist · The World in Brief, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Aeconomist.com%20%22The%20world%20in%20brief%22%20January%201%202027"
+        },
+        {
+          "label": "The New York Times · The Morning, Your anti-resolutions, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Anytimes.com%20%22Your%20anti-resolutions%22%20Lauren%20Jackson%20January%201%202027"
+        }
+      ]
+    },
+    {
+      "title": "Mark Carney’s opening to Beijing",
+      "narration": "In Beijing, Canadian diplomats had what they thought was a long shot of a request. Could Prime Minister Mark Carney hold a news conference at the Temple of the Sun, an imperial site in the capital? Chinese officials closed off the grounds, brought in a generator and ran the extension cords.\n\nThe Wall Street Journal describes a courtship that went all the way up to China's senior economic officials. Several aides to President Xi Jinping even read Carney's book. The more consequential part of the story is what happened after a later visit, to the city of Shenzhen.\n\nCarney has been trying to organize countries like Canada into a group powerful enough to set some of its own rules on trade and technology. Days after he left Shenzhen, according to people familiar with the discussions, Chinese advisers suggested to Washington that China, Russia and the United States could jointly manage the affairs of those very countries. The Journal reports that Beijing floated the idea. There's no indication the three agreed to it.\n\nCanada has good commercial reasons to keep talking. The Journal says Chinese buyers now take about one of every eight barrels of oil Canada exports. Beijing has offered to pay a premium for Canada's entire canola seed crop. Canadian officials, mindful that China has cut off imports during past disputes, have been advising farmers to spread their sales around.\n\nCarney, a former governor of both the Bank of Canada and the Bank of England, has also raised a question with Xi about money. If China is going to be such a big trading power, could its currency share more of the role the American dollar plays in settling the world's bills? Xi listened without giving Carney an answer. The two central banks are planning a rehearsal for borrowing each other's currencies to help finance trade.\n\nThen there's the bargain you can see on a car lot. Canada opened a quota for forty-nine thousand electric vehicles from China in the first year. The quota grows over time, and an increasing share is reserved for lower-priced models. That puts a Canadian shopper in a very different position from someone just across the border.",
+      "sources": [
+        {
+          "label": "WSJ · America’s Fight With Canada Has a Surprise Winner: China",
+          "url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0"
+        },
+        {
+          "label": "Global Affairs Canada · Electric vehicle import quota",
+          "url": "https://international.canada.ca/en/global-affairs/consultations/trade/2026-04-07-electric-vehicules"
+        }
+      ]
+    },
+    {
+      "title": "Why a U.S. factory won’t get Chinese carmakers past the ban",
+      "narration": "For decades, one way for a foreign automaker to get past American resistance to imports was to build a plant here. Honda did it. So did Toyota and BMW. Under the Connected Vehicle Security Act, which Trump signed Wednesday, that option is closed to Chinese carmakers trying to enter the American passenger car market.\n\nThe first restrictions take effect today. They cover imports and domestic production, and the law provides for at least fifteen years of restrictions. Lawmakers who supported it cited Chinese industrial subsidies and the information that a connected car can collect about its owner and surroundings. Beijing says Washington is using national security to shut out competition.\n\nIt's an unusual coalition on the American side. The United Auto Workers, car dealers and manufacturers all supported the legislation. Some prospective buyers saw an upside to letting Chinese brands compete. Patrick George of the Journal cites a European study that found Chinese electric cars cost about a fifth less there than rival models. That comparison gives you a sense of the price pressure, though it can't tell you what one of those cars would have cost in Chicago.\n\nAnd what happens to a European brand with Chinese investors? Volvo, majority owned by China's Geely, secured a Commerce Department waiver. Polestar is leaving the American market. Lawmakers revised the ownership limits so Mercedes could keep building and selling cars here.\n\nEven companies that cleared that hurdle have work ahead. Restrictions on communications hardware, including components used for Bluetooth and wireless connections, tighten in twenty thirty. The electronics that manage electric car batteries come later. Those deadlines reach well into the supply chains of brands that American drivers already know.",
+      "sources": [
+        {
+          "label": "WSJ · The U.S. ban on Chinese cars",
+          "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd"
+        },
+        {
+          "label": "Holland & Knight · Connected Vehicle Security Act provisions",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/12/the-connected-vehicle-security-act-what-companies-need-to-know"
+        },
+        {
+          "label": "TRT World · The 15-year restriction",
+          "url": "https://www.trtworld.com/article/5948dcaccbd1"
+        }
+      ]
+    },
+    {
+      "title": "How a company hires thousands and still gets smaller",
+      "narration": "Bank of America hired about thirteen thousand people from outside the bank last year, including sixteen hundred from community colleges. It moved another fourteen thousand employees into different jobs inside the company. And in December, chief executive Brian Moynihan told investors he expected to finish the year with roughly three thousand fewer people on the payroll. The bank was leaving some positions open as people retired.\n\nThat's one reason layoff announcements alone can't tell us what happened at many of America's largest public companies last year. Theo Francis and Chip Cutter of the Wall Street Journal examined employment estimates from Revelio Labs. By the end of November, companies in the S and P five hundred employed about nine hundred thousand fewer people than they had at the start of the year. That's a decline of more than five percent. For every company that grew, about five shrank.\n\nTwo cautions about that estimate. Revelio tracks changes in professional profiles online, which can miss people and lag behind a job change. And the companies in a stock index are a very particular slice of the economy. At index companies with more than a hundred thousand workers, employment fell about six percent. Widen the group to all companies of that size, public and private, and employment rose by more than a million.\n\nThere were several ways to get smaller. At Oracle, acquisitions had left the company with layers of management it wanted to remove. Uber took aim at supervisors with very few people reporting to them. At Casey's convenience stores, executives said changes in how employees do their jobs helped cut hours in the stores by five percent over three years, even as customers wanted more prepared food.\n\nFor a new graduate looking for work, the most revealing numbers may be on the help wanted page. In a separate study, Revelio looked at ten big technology employers, including Amazon, Microsoft and Apple. In the fall of twenty twenty-three, a little over half their American job listings were for entry-level or junior positions. By last fall, that share was down to twenty-eight percent.\n\nNow, you might hear that and figure half the junior jobs disappeared. The actual number of junior and entry-level openings fell just six percent. What changed dramatically was the number of openings for experienced people. It more than doubled.\n\nThat leaves a question for the companies doing the hiring. Where are all those experienced people going to come from? Early last year, I B M announced plans to triple entry-level hiring in the United States. Its human resources chief, Nickle LaMoreaux, acknowledged how much of a beginner's work AI could already do. Her argument for hiring beginners anyway was that some of those people would one day have to run the company.",
+      "sources": [
+        {
+          "label": "WSJ · The Biggest U.S. Public Companies Have Become Job Destroyers",
+          "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6"
+        },
+        {
+          "label": "Bank of America · Brian Moynihan’s December 9 remarks, page 10",
+          "url": "https://d1io3yog0oux5.cloudfront.net/_fb6cacd3168cbb6544f825705f9599d9/bankofamerica/db/775/10639/webcast_transcript/2026-12-09_Goldman_Sachs_Conference_BAC_ADA.pdf#page=10"
+        },
+        {
+          "label": "Revelio Labs · Junior job openings at ten technology employers",
+          "url": "https://www.reveliolabs.com/blog/entry-level-jobs-fab-10-openings"
+        },
+        {
+          "label": "TechCrunch · IBM’s hiring plans",
+          "url": "https://techcrunch.com/2026/02/12/ibm-will-hire-your-entry-level-talent-in-the-age-of-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Canada asks households to keep a little cash",
+      "narration": "When Ottawa asked Canadians in December to keep some emergency cash around the house, Mark Carney suggested a modest amount. The Bank of Canada's latest figures give a sense of how Canadians interpreted that advice.\n\nIn the single week ending December twenty-third, the value of Canadian banknotes in circulation jumped by more than three point three billion Canadian dollars. The previous week's increase was less than six hundred million. The Journal's Amanda Coletta checked the weekly figures back to nineteen eighty and couldn't find a bigger jump in dollar terms.\n\nThe original concern was a disruption to payments. Canada had disclosed a breach of the government system that issues export permits. Officials suspected the attackers had help from AI. The government put out a checklist for households in case an attack took down a bank, a phone network or the systems stores use to take payments.\n\nThen Canada's deposit insurer put out a social media post that left some people wondering whether their money was protected in a cyberattack. That's a much scarier question than whether the card reader at the grocery store will work.\n\nSome branches and cash machines reportedly ran short of particular bills before Christmas. Financial officials said they had plenty of currency to move where it was needed and saw no danger of a bank run. The deposit insurer put out a second statement, this time apologizing for the confusion.",
+      "sources": [
+        {
+          "label": "WSJ · Canada’s record dash to the bank",
+          "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8"
+        },
+        {
+          "label": "Bank of Canada · Weekly balance sheet",
+          "url": "https://www.bankofcanada.ca/rates/banking-and-financial-statistics/bank-of-canada-assets-and-liabilities-weekly-formerly-b2/"
+        }
+      ]
+    },
+    {
+      "title": "Oil tankers keep moving through Hormuz",
+      "narration": "On the last trading day of the year, Brent crude futures jumped just over seven percent to ninety dollars and thirty-three cents amid reports that President Trump was considering another round of strikes on Iran. Asked about it Thursday evening in Florida, Trump said there was nothing imminent.\n\nThe Economist reports that over the past three months Iran has been attacking ships in and around the Strait of Hormuz at an average rate of about one a day. Yet tankers keep sailing through. That continued traffic helps explain how oil could finish the year near ninety dollars even after a sustained campaign against shipping.\n\nIran has announced a further restriction. It says ships that call at Israeli ports face a two-year ban from the strait, starting today. How much of that order Iran can enforce is an open question. Iran's foreign minister has declared the country ready for war, even as Tehran pursues talks with other governments in the region. The immediate test for the oil market is whether shipowners keep accepting the risks of making the trip.",
+      "sources": [
+        {
+          "label": "The Economist · The World in Brief, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Aeconomist.com%20%22The%20world%20in%20brief%22%20January%201%202027"
+        },
+        {
+          "label": "Reuters · Washington and Tehran weigh next steps",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+        },
+        {
+          "label": "Reuters · Brent crude jumps 7%",
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+        }
+      ]
+    },
+    {
+      "title": "A fourth straight gain for stocks, with a rough finish",
+      "narration": "On Wall Street, the S and P five hundred lost nine tenths of a percent in the last session of twenty twenty-six. Microsoft, Nvidia and Micron were among the technology stocks that took a hit. By the close, the index had fallen for four trading days in a row.\n\nThe S and P lost about five percent in the fourth quarter. The Nasdaq Composite fell almost nine percent over those same three months. Both indexes had built up enough of a cushion earlier in the year to finish ahead.\n\nAccording to Reuters, the S and P gained six point one percent for the full year, the Nasdaq Composite rose five point four percent, and the Dow gained three percent. All three have now risen four years in a row. For each of them, twenty twenty-six was the smallest gain of the four.",
+      "sources": [
+        {
+          "label": "Reuters · Year-end market returns",
+          "url": "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/"
+        },
+        {
+          "label": "The New York Times · The Morning, Your anti-resolutions, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Anytimes.com%20%22Your%20anti-resolutions%22%20Lauren%20Jackson%20January%201%202027"
+        },
+        {
+          "label": "The Economist · The World in Brief, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Aeconomist.com%20%22The%20world%20in%20brief%22%20January%201%202027"
+        }
+      ]
+    },
+    {
+      "title": "What would count as a successful year for bitcoin?",
+      "narration": "Suppose you bought bitcoin as insurance against a bad week in the stock market. How often would it have paid off when you needed it?\n\nSebastian Pellejero, writing in the Journal's Heard on the Street column, cites a study from Morgan Stanley. Take the worst tenth of all weeks for American stocks since twenty fourteen. In just over two out of three of those weeks, bitcoin went down too.\n\nNovember was a particularly expensive example. The Nasdaq fell about four percent. Bitcoin lost nearly a quarter of its value. And while the earliest buyers have made extraordinary returns, someone who got in at the October twenty twenty-five peak paid about a hundred and twenty-six thousand dollars for a coin. By the time Pellejero wrote his column, it was trading around forty-eight thousand.\n\nHis argument is that the case for owning bitcoin keeps changing. One of the more recent versions holds that people worried about government deficits and political pressure on the Federal Reserve will want something a central bank can't print. Gold fits that description too. From the beginning of twenty twenty-five through the column's publication, gold rose more than forty percent while bitcoin lost roughly half its value.\n\nPellejero thinks it matters who owns the gold. People own a substantial share of it as jewelry. Central banks own nearly a fifth of the world's aboveground supply. In his view, neither jewelry owners nor central banks are especially likely to sell because of a bad week on Wall Street.\n\nWhat about the original idea of using digital money to pay for things? The Federal Reserve asked American adults about that in its household survey for twenty twenty-five. Nine percent had bought or held cryptocurrency as an investment. Just two percent had used it to buy something or make a payment. And that's counting every cryptocurrency in the survey. Even taken together, they're still much more popular as something to own than as something to spend.",
+      "sources": [
+        {
+          "label": "WSJ Heard on the Street · Bitcoin Has Flunked Every Test",
+          "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee"
+        },
+        {
+          "label": "Federal Reserve · Household survey, table 33",
+          "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-banking.htm"
+        }
+      ]
+    },
+    {
+      "title": "What SpaceX learned from Claude",
+      "narration": "Last fall, Elon Musk announced that his AI assistant, Grok Bot, could hand a job to a rival if the rival was better at it. One of the biggest beneficiaries was Anthropic. Each time its model, Claude, did some of that work, SpaceX had to pay.\n\nAccording to Grace Kay and Cory Weinberg of the New York Times, Anthropic executives soon had a concern about what else SpaceX might be getting for its money. A record of the steps Claude took to finish a difficult assignment could teach Grok to do the same thing on its own.\n\nThe practice of training one model on another's answers is called distillation. It's common in the industry, and companies including Anthropic generally prohibit customers from using their services that way to train competitors.\n\nThe Times interviewed more than a dozen current and former SpaceX employees. Some described teams comparing Grok's answers with Claude's, and in some cases putting Claude's answers directly into Grok. One person described an effort to gather a million examples of Claude working through programming assignments step by step. That person said the team stopped after collecting about a hundred thousand.\n\nIn November, engineers at both SpaceX and Tesla learned they were losing access to Anthropic's models. That's a problem even for people who have nothing to do with training Grok. At Tesla, the Times saw an internal dashboard showing some engineers were spending thousands of dollars a week on Anthropic tools. Tesla got access back within days. According to the paper's sources, the people training Grok remained cut off.\n\nMusk gave his own account after the article appeared. He said he'd briefly shut off access in a dispute over who has rights to company data once another firm's software has handled it. He also said Tesla had signed a long-term agreement with Anthropic. The Times disclosed that it's pursuing a copyright case of its own against the AI unit of SpaceX and against OpenAI.\n\nThere's a reason for both sides to keep talking. Anthropic needs enormous amounts of computing power to improve Claude. One of the companies it rents that computing power from is SpaceX.",
+      "sources": [
+        {
+          "label": "The New York Times · How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        },
+        {
+          "label": "Stock Analysis · Musk’s response",
+          "url": "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/"
+        }
+      ]
+    },
+    {
+      "title": "A court lets California’s social media rules take effect",
+      "narration": "A teenager in California can ask to see a particular creator's videos. What happens when the app starts picking out the next videos on its own, using what it knows about that teenager?\n\nThat distinction is at the heart of a California law taking effect today. For users under sixteen, the law restricts personalized feeds on covered platforms and features such as autoplay. It makes exceptions for things like private messages and an explicit request to see material from a particular creator. The law also requires age checks before platforms can provide the restricted features.\n\nGoogle, Meta and TikTok went to court. Their arguments include the idea that choosing and arranging what appears in a feed is itself a form of expression protected by the First Amendment. The companies also contend that federal law preempts the state's rules.\n\nOn Wednesday, federal district judge Edward Davila denied requests to put key provisions on hold. The ruling allows enforcement to begin while the companies continue to argue their case.",
+      "sources": [
+        {
+          "label": "Federal district court · California social media ruling",
+          "url": "https://oag.ca.gov/system/files/attachments/press-docs/order-denying-motions-preliminary-injunction-signed-judge-edward-j-davila-12302026.pdf"
+        },
+        {
+          "label": "The Economist · The World in Brief, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Aeconomist.com%20%22The%20world%20in%20brief%22%20January%201%202027"
+        }
+      ]
+    },
+    {
+      "title": "Taiwan’s president answers Trump",
+      "narration": "Taiwan's president, Lai Ching-te, used his country's investment in American chip factories today to explain who governs Taiwan. If Beijing really controlled the island, he argued, would it have allowed Taiwan's leading chipmaker to put that kind of money into American plants?\n\nLai was responding to a social media post in which President Trump described the chip industry in Taiwan as being in China. Speaking to reporters after his New Year's address, Lai credited four decades of work by Taiwanese researchers, universities, businesses and government agencies for building that industry.\n\nIn his own New Year's message, China's leader, Xi Jinping, urged people in Taiwan to support what Beijing calls peaceful reunification. Lai said dialogue could help narrow differences. He also invoked Hong Kong as a warning about relying on assurances from powerful countries and called for greater military preparedness.\n\nThe Wall Street Journal's editorial board sees a danger in Trump's choice of words. Washington has long acknowledged that Beijing considers Taiwan part of China while withholding its own endorsement of that claim. The editors argue that blurring the distinction helps Beijing persuade Taiwanese voters that the United States might stand aside in a crisis.\n\nThat's the board's reading of the signal Trump is sending. His social media post alone doesn't establish a formal change in American policy. The editors want Congress to press for more military training with Taiwan and to get a delayed arms sale moving.",
+      "sources": [
+        {
+          "label": "Reuters · Taiwan’s president responds",
+          "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
+        },
+        {
+          "label": "WSJ Editorial Board · Trump Plays With Fire on Taiwan",
+          "url": "https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71"
+        },
+        {
+          "label": "The Economist · The World in Brief, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Aeconomist.com%20%22The%20world%20in%20brief%22%20January%201%202027"
+        }
+      ]
+    },
+    {
+      "title": "Why China cares where a yacht is sold",
+      "narration": "For a local official in China, there's a new reason to take an interest in where somebody buys a yacht.\n\nStarting today, China is changing where it collects a consumption tax on goods including cars, motorcycles, yachts and certain jewelry. Instead of collecting at the factory or when a product enters the country, the government will collect at the point of retail sale.\n\nImagine a car built in one city and sold in another. The change makes it much easier to direct some of the proceeds to the city where the customer bought the car. Until now, the central government has kept the revenue. Beijing has said it wants to gradually give local governments a share.\n\nThe Economist explains why the timing matters. Local governments used to raise a great deal of money selling land to developers. The prolonged property slump has eaten into that source of income. For years, a local leader had a powerful incentive to attract a factory or arrange the next land deal. If some of the tax money follows the shopper, that official could have a financial interest in giving families a reason to spend money close to home.",
+      "sources": [
+        {
+          "label": "China’s State Council · Consumption tax changes",
+          "url": "https://english.www.gov.cn/news/202612/14/content_WS6b1fd166c6d00ca5f9a0ee39.html"
+        },
+        {
+          "label": "The Economist · The World in Brief, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Aeconomist.com%20%22The%20world%20in%20brief%22%20January%201%202027"
+        }
+      ]
+    },
+    {
+      "title": "How Sherrod Brown answered the ads the second time",
+      "narration": "In Ohio, Democrat Sherrod Brown had the unusual experience of running for the Senate twice in two years. His opponents had a pretty good idea which ads they wanted to run the second time. Brown had spent much of the time between elections figuring out how to answer them.\n\nLisa Lerer of the New York Times reports that in twenty twenty-four, Republicans spent weeks attacking Brown over transgender athletes in girls' sports and medical treatment for minors. In the Senate, Brown had opposed cutting off funding to schools that let transgender students compete according to their gender identity. He'd also urged the Biden administration to protect access to gender-affirming care.\n\nBrown waited weeks to respond. When he did, he pointed to a position he shared with Ohio's Republican governor, Mike DeWine, that local sports leagues should make decisions about participation. By then, Brown's own research showed his opponents had made the issue a central question of the campaign. He lost his seat.\n\nIn the special election last fall, Brown told his team he intended to keep his positions. His campaign also figured Ohio voters had less reason to think a Senate election would settle those questions. Ohio lawmakers had already imposed restrictions on both sports participation and medical care.\n\nThis time Brown answered quickly. One commercial showed voters brushing aside the attacks and asking what Republican Senator Jon Husted had done about the cost of groceries, electricity and health care. Brown's team had borrowed the premise of the Republican ads from two years earlier. Which candidate was spending too much time on something other than the voters' most pressing problems?\n\nRepublicans spent nearly thirty million dollars on the issue against Brown, according to the ad tracking firm AdImpact. Brown won by more than five percentage points.\n\nHow much credit goes to the commercials? Former Republican congressman Jim Renacci, who once ran against Brown, thinks affordability, medical bills and corruption would have overshadowed the issue anyway. Even Brown's pollster acknowledged how much friendlier the political climate had become. Brown has already said he'll run for a full term in twenty twenty-eight.",
+      "sources": [
+        {
+          "label": "The New York Times · Sherrod Brown’s campaign in Ohio",
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html"
+        },
+        {
+          "label": "Decision Desk HQ · Ohio special election results",
+          "url": "https://votes.decisiondeskhq.com/races/2026-11-03/ohio-us-senate-special-election-general"
+        }
+      ]
+    },
+    {
+      "title": "Chicago’s budget depends in part on parking tickets",
+      "narration": "In Chicago, Mayor Brandon Johnson and the editorial board of the Wall Street Journal have found a point of agreement. Both doubt the city will collect all the money the City Council is counting on in its new budget.\n\nConsider the parking cameras. In an interview with Fox Chicago on Thursday, Johnson questioned a projection of roughly twenty-eight million dollars from an expanded program that uses cameras to document parking violations. He said it takes time to get those cameras in place.\n\nThe council voted twenty-seven to twenty-three on Tuesday to pass a seventeen point six billion dollar spending plan. Chicago public radio station W B E Z reports that a coalition of aldermen opposed to the mayor put together the compromise. They kept some of his priorities, including fifteen and a half million dollars for homeless services, and scaled back a proposed increase in spending on violence prevention.\n\nThe Journal's editorial board puts the tax increases at about two hundred million dollars. The list includes liquor, ride sharing, car leases, vacation rentals and tickets to concerts and professional sporting events. The editors argue that a mayor who campaigned on taxing the wealthy has presided over increases that reach ordinary Chicagoans, right down to the fans in the bleachers at Wrigley Field.\n\nJohnson, for his part, says the council rushed through a plan he opposed. One of his objections concerns money set aside for mental health services that would help fund public libraries. You can use a reserve to pay a library bill once. The library will need money again next year.",
+      "sources": [
+        {
+          "label": "WBEZ · How the council reached a budget deal",
+          "url": "https://www.wbez.org/city-hall/2026/12/29/chicago-city-council-budget-mayor-brandon-johnson"
+        },
+        {
+          "label": "WSJ Editorial Board · Chicago’s Lesson in Socialism",
+          "url": "https://www.wsj.com/opinion/chicago-city-council-budget-taxes-ecea4473"
+        },
+        {
+          "label": "FOX Chicago · Interview with Mayor Johnson",
+          "url": "https://www.fox32chicago.com/news/mayor-brandon-johnson-fox-chicago-budget-interview"
+        }
+      ]
+    },
+    {
+      "title": "The birthday that changes tobacco sales in Britain",
+      "narration": "In Britain, someone who turned eighteen yesterday and someone turning eighteen today now face different rules at the tobacco counter. And the difference will still be there when they're forty.\n\nA law taking effect across the United Kingdom today makes it illegal for a retailer to sell tobacco to anyone born on or after January first, two thousand nine. The cutoff stays put as that group gets older. It covers cigarettes and other tobacco products, along with herbal smoking products and cigarette papers.\n\nThe government is also targeting purchases made on somebody else's behalf. An adult who buys, or tries to buy, the covered products for someone born on or after that date can face a penalty too. In England and Wales, a retailer can receive a fixed penalty of two hundred pounds, with a considerably larger fine possible after prosecution.\n\nFor store clerks, the cutoff date on the sign behind the counter can stay there for good.",
+      "sources": [
+        {
+          "label": "UK Department of Health · Tobacco sales rules",
+          "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+        },
+        {
+          "label": "The New York Times · The Morning, Your anti-resolutions, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Anytimes.com%20%22Your%20anti-resolutions%22%20Lauren%20Jackson%20January%201%202027"
+        }
+      ]
+    },
+    {
+      "title": "What brought audiences back to movie theaters",
+      "narration": "North American movie theaters had their best year for ticket sales since twenty nineteen. The New York Times puts the total at ten point six billion dollars. Adjust for inflation, though, and the paper estimates the box office is still twenty-nine percent below its level before the pandemic.\n\nThe film industry publication The Numbers looked at how much business the twelve biggest movies do. It found that together, those films tend to bring in around four billion dollars, whether the year's total is nine billion or eleven billion.\n\nSo look a little further down the list. By Christmas Eve, forty-eight movies had earned more than fifty million dollars apiece at the domestic box office last year. Another four were within three million of getting there. In all of twenty nineteen, fifty-six films cleared that mark.\n\nSome of the improvement came from independent distributors. Even after taking the big studios' specialty divisions out of the calculation, the independents' ticket revenue had nearly doubled from a year earlier. For a theater with a dozen screens, it makes quite a difference having something people want to see on the other eleven.",
+      "sources": [
+        {
+          "label": "The New York Times · The Morning, Your anti-resolutions, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Anytimes.com%20%22Your%20anti-resolutions%22%20Lauren%20Jackson%20January%201%202027"
+        },
+        {
+          "label": "The Numbers · 2026 box office review",
+          "url": "https://www.the-numbers.com/news/262030830-12-pieces-of-good-news-to-end-2026-in-The-Numbers-Business-Report"
+        }
+      ]
+    },
+    {
+      "title": "The Falcons release James Pearce Jr.",
+      "narration": "In the twenty twenty-five draft, the Atlanta Falcons liked James Pearce Junior enough to give the Rams a package that included Atlanta's first-round pick the following year. That got them back into the first round at number twenty-six. Pearce promptly led all rookies with ten and a half sacks.\n\nOn Thursday, less than two seasons into his career, Atlanta released him.\n\nVeteran pass rusher Za'Darius Smith told reporters that he and Pearce fought twice on Wednesday, once during the morning walkthrough and again later in the locker room. In Smith's account, Pearce approached him to ask what the problem was between them. Smith put a hand on his shoulder, Pearce knocked it away and the two started swinging. Teammates separated them the first time.\n\nSmith also described an earlier confrontation on the sideline in Minnesota. He said he'd stepped in between Pearce and an assistant coach and acknowledged punching Pearce in the face. The Athletic says there's no known video of that incident. A team source told the publication that repeated lateness and arguments with coaches and teammates also figured in Atlanta's decision.\n\nThe NFL had suspended Pearce for the first eight games of this season under its personal conduct policy following a February arrest involving his former girlfriend, basketball player Rickea Jackson. The Athletic reports that Pearce entered a pretrial program that could lead to the charges being dropped.\n\nIn seven games since his return, Pearce had half a sack. Smith said he still believes the younger player has the talent to rebuild his career. He'll have to do it somewhere else.",
+      "sources": [
+        {
+          "label": "The Athletic · Atlanta releases James Pearce Jr. after fights with Za’Darius Smith",
+          "url": "https://www.nytimes.com/athletic/7900922/2026/12/31/falcons-james-pearce-suspension-saints-discipline/"
+        },
+        {
+          "label": "Atlanta Falcons · Official announcement",
+          "url": "https://www.atlantafalcons.com/news/atlanta-falcons-release-olb-james-pearce-jr"
+        }
+      ]
+    },
+    {
+      "title": "Why the Rose Bowl stayed on New Year’s Day",
+      "narration": "In Pasadena, a decision that Rose Bowl officials made to keep the football game and the parade together has run into a Southern California storm.\n\nThe parade has moved to Saturday, the first weather postponement in its history. The College Football Playoff quarterfinal between fourth-seeded Wake Forest and fifth-seeded Texas is still scheduled for seven tonight, Central time. That's five in Pasadena, three hours later than the traditional kickoff.\n\nAustin Green of The Athletic reports that the Tournament of Roses had a chance to host two semifinals under the new six-year playoff contract. Those games would have come the week after New Year's. Organizers chose a quarterfinal every year instead, so fans could see the floats in the morning and football in the afternoon.\n\nNow the teams have choices too. For the first time, the top four seeds got to pick their quarterfinal sites. Utah went with the Fiesta Bowl, gaining two extra days to prepare for a semifinal. Notre Dame liked the familiarity of the Cotton Bowl in Texas. Both coaches acknowledged the appeal of playing indoors.\n\nBy Wednesday afternoon, the cheapest ticket to the Rose Bowl was seventy-nine dollars, according to Ticket Data. The other three quarterfinals were all in triple digits. And when Michigan and Alabama met in Pasadena in a semifinal three years ago, the final price just to get in was eight hundred and twenty-four dollars.\n\nFor the city, a full stadium tells only part of the story. Bowl officials have worked to draw more people from the Los Angeles area. A local fan fills a seat just as well as somebody from North Carolina. But that local fan probably won't book a hotel for three nights and bring the family along for a winter vacation.\n\nThere is some encouraging news on that score. Wake Forest estimates it has only about five hundred alumni in Southern California. The school sold out its initial allotment before anyone beyond season ticket holders and donors got a shot. By the middle of December, one university official estimated fans with Wake Forest ties had bought more than thirty-five thousand tickets. For a school making its first trip to the Rose Bowl, this is still the trip of a lifetime.",
+      "sources": [
+        {
+          "label": "The Athletic · The Rose Bowl breaks with tradition again",
+          "url": "https://www.nytimes.com/athletic/7898633/2027/01/01/rose-bowl-game-changes-adapting-wake-forest-texas/"
+        },
+        {
+          "label": "Visit Pasadena · Game and parade schedule",
+          "url": "https://www.visitpasadena.com/events/annual-events/rose-bowl-game/"
+        },
+        {
+          "label": "The New York Times · The Morning, Your anti-resolutions, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Anytimes.com%20%22Your%20anti-resolutions%22%20Lauren%20Jackson%20January%201%202027"
+        }
+      ]
+    },
+    {
+      "title": "The New Year’s resolution to move the hamper",
+      "narration": "For a year, a woman named Lydia in Sarasota, Florida, had been trying to get her partner to put the dirty clothes in the hamper in the closet. The clothes kept landing on the bathroom floor. This week, she moved the hamper into the bathroom.\n\nThat's one of the answers Lauren Jackson got when she asked readers of the New York Times to send in what she calls their anti-resolutions. What could they happily give up trying to improve in twenty twenty-seven?\n\nA woman in Maryland has spent fifty years doing battle with her curly hair. The curls win. A reader in Indiana has come to terms with the fact that she enjoys a well-researched decision, a spreadsheet and a calendar that stretches well into next year. She's turning fifty and would like to give the person she already is a little less work to do.\n\nIn Pittsburgh, Mary Jean Phillips is putting her spreadsheet to a more specialized use. She's going to try as many salads as she can at downtown hotel restaurants. She believes her life could use a little more elegance and whimsy.\n\nAnd Elizabeth Terzakis, in Pacifica, California, has spent a decade writing a different kind of list. She looks back at the year and writes down the things she did. There are books and concerts and trips on it. There are also friendships she took the time to look after. Every year, she discovers she got more done than she remembered.",
+      "sources": [
+        {
+          "label": "The New York Times · The Morning, Your anti-resolutions, January 1 (search)",
+          "url": "https://www.google.com/search?q=site%3Anytimes.com%20%22Your%20anti-resolutions%22%20Lauren%20Jackson%20January%201%202027"
+        }
+      ]
+    },
+    {
+      "title": "Warren Buffett’s last lesson",
+      "narration": "We'll close with a story about a man who spent much of his life thinking about the future and had a terrible time imagining that one day he wouldn't be here to see it.\n\nWarren Buffett died on December first at ninety-six. In a remembrance that Berkshire Hathaway put out that day, his successor as chief executive, Greg Abel, recalled a Saturday in nineteen ninety-nine. Buffett was considering buying MidAmerican Energy. Abel figured he'd want to spend their time together going over the company's performance. Buffett kept asking about everything that could go wrong.\n\nA little later, during the energy crisis, some companies were making spectacular profits. Buffett asked Abel if they were making a lot of money too. Abel said they weren't. It was the answer Buffett wanted. He'd been checking to see whether his managers had started gambling.\n\nBuffett wanted to be remembered as a teacher. Gregory Zuckerman of the Wall Street Journal asked some of the people who knew him best about what they learned from him toward the end.\n\nSharon Osberg, a friend for more than thirty years, told Zuckerman she'd never known anyone more afraid of dying. Buffett loved reading, playing bridge and hunting for the next investment. Friends would be talking about something years down the road and he'd point out that he wouldn't be around for it.\n\nAt a birthday dinner in August of twenty twenty-five, his friends arranged themselves in a circle around him so he could hear them better. His eyesight was failing too. By the end of the evening, he had everybody listening to him, one story after another.\n\nThat November, Buffett told shareholders he was giving up the annual report and the long question and answer sessions at Berkshire's meetings. Friends who thought he could still do the job took some comfort in the decision. He was making plans for a world that would go on without him.\n\nLast summer, a fall at home broke his thighbone. He worked hard at physical therapy and kidded the therapist about how hard she worked him. He never fully recovered. In September, he announced he was stepping down as chairman that very day. His son Howard took over.\n\nBuffett moved into an apartment near the top of Berkshire's headquarters. He could still visit with Abel and other colleagues. There was room for a caregiver and a television so big a friend struggled to describe it. He could watch football and the business news. Reading was harder. People printed things in bigger type and read him articles from the newspaper. He missed being able to do it himself.\n\nHe missed Charlie Munger, too. After sixty-four years of friendship, Buffett remembered how many chances Charlie had to say, “I told you so.” He never took them.\n\nA week before Thanksgiving, Buffett got on the phone with an old friend. They talked about the markets and the news and made each other laugh. Buffett needed long pauses to rest. By then, Osberg and others close to him sensed that the fear he'd lived with for so long had finally lifted.\n\nOne friend remembered Buffett putting it this way. “I've made all the big decisions. I'm happy where I am.”",
+      "sources": [
+        {
+          "label": "WSJ · How Warren Buffett Learned to Face Death in His Final Years",
+          "url": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d"
+        },
+        {
+          "label": "Berkshire Hathaway · December 1 announcement and tribute",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+        }
+      ]
+    }
+  ],
+  "outro": "That's our New Year's Day edition of W-E Pod. You'll find the reporting and commentary in the show notes. Thanks for listening, and happy New Year."
+}
