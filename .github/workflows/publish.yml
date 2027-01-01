@@ -42,7 +42,10 @@ jobs:
       - uses: actions/configure-pages@v5
         id: pages
       - name: Offline speech regression tests
-        run: python -m unittest -v test_speech_prep
+        run: python -m unittest -v test_speech_prep test_podcast
+      - name: Get the shared pronunciation list
+        continue-on-error: true
+        run: python get_shared_pronunciations.py pronunciation_overrides.json
       - name: Install Kokoro and MP3 tools
         run: |
           sudo apt-get update

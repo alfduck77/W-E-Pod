@@ -33,7 +33,10 @@ jobs:
           path: ~/.cache/huggingface/hub
           key: kokoro-82m-am-liam-v1
       - name: Offline speech regression tests
-        run: python -m unittest -v test_speech_prep
+        run: python -m unittest -v test_speech_prep test_podcast
+      - name: Get the shared pronunciation list
+        continue-on-error: true
+        run: python get_shared_pronunciations.py pronunciation_overrides.json
       - name: Install candidate audio stack
         run: |
           sudo apt-get update

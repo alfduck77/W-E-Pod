@@ -7,6 +7,8 @@ Anyone with the URL can open it.
 
 ## Make an episode
 
+Before writing, read RULES.md in [podcast-toolkit](https://github.com/alfduck77/podcast-toolkit). Those rules apply to every episode. This page covers what is particular to W-E-Pod.
+
 Attach the newspaper and newsletters in ChatGPT and ask for a W-E-Pod episode.
 Use the Journal’s 10-Point to spot promising stories. Scan the full Journal and
 the other supplied newsletters for leads of their own. For a story in the print
@@ -20,6 +22,7 @@ Close with the Journal’s front-page A-hed when requested and available. Let th
 scenes and details carry that segment. Write for one narrator and use dates and
 spoken forms of abbreviations. Lead with concrete reporting and attribute analysis.
 
+Link each source to the article itself. A search page is shown without a link.
 Store the original script and clean show-note links in `episodes/YYYY-MM-DD.json`.
 The pilot is an example of the format. Source attachments stay off GitHub.
 A regular edition can cover roughly 18 distinct stories in about 30 minutes.
@@ -40,15 +43,14 @@ feed. A rerun of a published date reuses its current MP3.
 
 The build uses Kokoro's Liam voice and records the MP3’s measured duration and
 byte count in RSS. A complete episode that misses its target by more than three minutes
-publishes with a duration warning. The completed MP3 is available for 14 days under
+publishes with a duration warning. A recording outside 60 to 150 percent of the length its script implies is not published. The completed MP3 is available for 14 days under
 **Artifacts → episode-mp3** on the workflow run, including if Pages deployment
 fails. An incomplete render or a failed feed check stops deployment.
 
 ## Pronunciation and spoken text
 
-`pronunciation_overrides.json` is a copy of the shared list kept in the podcast-toolkit repository. Change the shared list first, then copy the whole file here and to briefing-feed. Do not edit this copy by itself.
+`pronunciation_overrides.json` is a backup copy. Each recording downloads the shared list from podcast-toolkit, and uses this copy only if that list can't be reached or has an error. Make changes in podcast-toolkit.
 
 Rules that depend on context, such as dates, money and "AI" as two letters, are in `speech_prep.py`. They change only the text sent to the voice. The written script and source links stay as they are, and the am_liam voice stays at normal speed. ERA is read as separate letters, and Notre Dame uses the listener's preferred American pronunciation everywhere.
 
-Run `python -m unittest -v test_speech_prep` for the offline tests.
-
+Run `python -m unittest -v test_speech_prep test_podcast` for the offline tests.
