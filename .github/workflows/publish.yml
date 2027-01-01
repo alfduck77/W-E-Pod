@@ -1,28 +1,22 @@
-name: Publish W-E-Pod
-
-# Runs when publish-request.json names an episode. The recording and publishing are done by podcast-toolkit.
+name: Name check (not live)
 on:
-  push:
-    branches: [main]
-    paths: [publish-request.json]
   workflow_dispatch:
     inputs:
-      episode:
-        description: "Episode date (YYYY-MM-DD, or YYYY-MM-DD-v2 for a second one that day)"
-        required: true
-      publish:
-        description: "Put it online. Turn off to test without publishing."
-        type: boolean
-        default: true
-
+      episode: {required: false}
+      publish: {type: boolean, default: false}
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
 jobs:
-  publish:
-    uses: alfduck77/podcast-toolkit/.github/workflows/publish.yml@stable
-    with:
-      episode: ${{ inputs.episode }}
-      publish: ${{ github.event_name == 'push' || inputs.publish }}
+  names:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with: {repository: alfduck77/podcast-toolkit, path: toolkit}
+      - uses: actions/checkout@v6
+        with: {repository: alfduck77/briefing-feed, path: brief}
+      - uses: actions/checkout@v6
+        with: {repository: alfduck77/W-E-Pod, ref: main, path: wepod}
+      - uses: ./toolkit/.github/actions/setup
+      - run: python -m pip install -q cmudict && python check.py
