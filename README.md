@@ -22,7 +22,12 @@ Close with the Journal’s front-page A-hed when requested and available. Let th
 scenes and details carry that segment. Write for one narrator and use dates and
 spoken forms of abbreviations. Lead with concrete reporting and attribute analysis.
 
-Link each source to the article itself. A search page is shown without a link.
+Link every source to the article's own web page. Online headlines often differ from
+print headlines, so search by the subject, people and writer, and open the page to confirm
+it is the same story. If you can't find a page, stop and ask for the link. Publishing stops
+before recording if any link is a search page or any story has no article link, and the
+error lists each one to fix. To fix links in a published episode, correct its JSON file and
+publish that date again. The recording is reused.
 Store the original script and clean show-note links in `episodes/YYYY-MM-DD.json`.
 The pilot is an example of the format. Source attachments stay off GitHub.
 A regular edition can cover roughly 18 distinct stories in about 30 minutes.

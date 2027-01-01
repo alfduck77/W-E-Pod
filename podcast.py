@@ -29,7 +29,7 @@ DEFAULT_TARGET_MINUTES = 30
 DURATION_TOLERANCE_MINUTES = 3
 WORDS_PER_MINUTE = 175          # measured across eight December episodes, pauses included
 LENGTH_RANGE = (0.60, 1.50)     # publish only if the audio is 60-150% of the length the script implies
-SEARCH_PAGE = re.compile(r"https://(?:[\w-]+\.)*(?:google|bing|duckduckgo|yahoo)\.[a-z.]+/(?:search|url|\?q=)", re.I)
+SEARCH_SITES = re.compile(r"(?:(?:www|news)\.google\.[a-z.]+|(?:www\.)?bing\.com|(?:www\.|html\.)?duckduckgo\.com|search\.yahoo\.com)")
 ET.register_namespace("itunes", ITUNES)
 ET.register_namespace("atom", ATOM)
 
@@ -49,6 +49,23 @@ def fetch(url, destination, allow_missing=False):
             if attempt == 2:
                 raise
             time.sleep(2 ** attempt)
+
+
+def link_problems(data):
+    """List every story whose links don't lead to an article."""
+    problems = []
+    for number, story in enumerate(data["stories"], 1):
+        usable = flagged = 0
+        for source in story["sources"]:
+            url = urlsplit(source["url"])
+            if SEARCH_SITES.fullmatch(url.hostname or "") or "search" in url.path.strip("/").split("/"):
+                problems.append(f"Story {number}, {story['title']}: {source['label']} links to a search page.")
+                flagged += 1
+            elif url.path.strip("/"):
+                usable += 1
+        if not usable and not flagged:
+            problems.append(f"Story {number}, {story['title']}: no link to an article.")
+    return problems
 
 
 def input_episode(episode):
@@ -75,6 +92,10 @@ def input_episode(episode):
             url = urlsplit(source["url"])
             if url.scheme != "https" or not url.hostname or url.username or not source["label"].strip():
                 raise ValueError(f"Invalid public source for {story['title']}.")
+    problems = link_problems(data)
+    if problems:
+        raise ValueError("Not recorded, because these source links need fixing. Replace each one with the "
+                         "article's own web page, then publish again:\n" + "\n".join(problems))
     total_words = len(" ".join(speech_blocks(data)).split())
     print(f"Validated {len(stories)} stories and {total_words:,} words for a {target_minutes}-minute target.", flush=True)
     return data
@@ -165,11 +186,7 @@ def feed_channel(site_url):
 
 
 def source_link(source):
-    """Link to the article. A search page is not a source, so show its label without a link."""
     label = html.escape(source["label"].replace(" — ", ": "))
-    if SEARCH_PAGE.match(source["url"]):
-        print(f"::warning::Search page used as a source, so it was not linked: {source['label']}", flush=True)
-        return label
     return f'<a href="{html.escape(source["url"], quote=True)}">{label}</a>'
 
 
@@ -284,7 +301,8 @@ def stage(episode, site_url, first_episode, renderer=render):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--site-url", required=True)
+    parser.add_argument("--site-url", default="")
+    parser.add_argument("--check", action="store_true", help="check the script and its links, then stop")
     parser.add_argument("--episode", default="")
     parser.add_argument("--first-episode", default="")
     args = parser.parse_args()
@@ -294,6 +312,12 @@ def main():
     else:
         request = json.loads(Path("publish-request.json").read_text())
         episode, first = request["episode"], request.get("first_episode") is True
+    if args.check:
+        try:
+            input_episode(episode)
+        except ValueError as error:
+            raise SystemExit(f"::error::{error}".replace("\n", "%0A"))
+        return
     stage(episode, args.site_url.rstrip("/"), first)
 
 
