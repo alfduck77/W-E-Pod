@@ -32,27 +32,23 @@ Use shorter segments for additional breadth and give the strongest stories more
 space. For a shorter edition, set an optional whole-number `target_minutes` in
 the script JSON, as shown in the December 6 edition. Liam averages about 175 words
 per minute, pauses included, so plan about 5,250 words for 30 minutes.
-The target is advisory: preserve native speed (1.0), do not stretch or compress
-audio to hit an arbitrary duration. Keep loudness normalization and measured RSS duration. Confirm
+The target is advisory. Confirm
 facts independently where available and use public links in show notes.
 
 To publish on demand, open **Actions → Publish W-E-Pod → Run workflow** and enter
 the episode date. The other entry point is a commit to `publish-request.json`
-with the episode date and a unique request label. Enable GitHub Actions as the
-Pages source before the first run. Allow an empty feed only on the first
-deployment. Existing episodes and stable GUIDs are recovered from the live
-feed. A rerun of a published date reuses its current MP3.
+with the episode date and a unique request label. A rerun of a published date
+keeps its current recording.
 
-The build uses Kokoro's Liam voice and records the MP3’s measured duration and
-byte count in RSS. A complete episode that misses its target by more than three minutes
-publishes with a duration warning. A recording outside 60 to 150 percent of the length its script implies is not published. The completed MP3 is available for 14 days under
-**Artifacts → episode-mp3** on the workflow run, including if Pages deployment
-fails. An incomplete render or a failed feed check stops deployment.
+Recording and publishing are done by [podcast-toolkit](https://github.com/alfduck77/podcast-toolkit).
+A complete episode that misses its target by more than three minutes publishes with
+a warning. A recording outside 60 to 150 percent of the length its script implies is
+not published. The completed MP3 is available for 14 days under
+**Artifacts → new-episode-audio** on the workflow run.
 
-## Pronunciation and spoken text
+## Settings and pronunciation
 
-`pronunciation_overrides.json` is a backup copy. Each recording downloads the shared list from podcast-toolkit, and uses this copy only if that list can't be reached or has an error. Make changes in podcast-toolkit.
+`show.json` holds the voice, pauses, usual length, and the feed's name, description and address.
 
-Rules that depend on context, such as dates, money and "AI" as two letters, are in `speech_prep.py`. They change only the text sent to the voice. The written script and source links stay as they are, and the am_liam voice stays at normal speed. ERA is read as separate letters, and Notre Dame uses the listener's preferred American pronunciation everywhere.
-
-Run `python -m unittest -v test_speech_prep test_podcast` for the offline tests.
+Pronunciations are in podcast-toolkit's `pronunciation.json`. Change them there, once, for every show.
+Do not change pronunciations while making an episode.

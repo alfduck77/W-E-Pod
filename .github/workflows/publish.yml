@@ -1,83 +1,28 @@
 name: Publish W-E-Pod
 
+# Runs when publish-request.json names an episode. The recording and publishing are done by podcast-toolkit.
 on:
-  workflow_dispatch:
-    inputs:
-      episode:
-        description: 'Episode date (YYYY-MM-DD, or YYYY-MM-DD-v2 for a second one that day)'
-        required: true
-        default: '2026-12-05'
-      first_episode:
-        description: 'Allow an empty feed on the first deployment'
-        type: boolean
-        default: false
   push:
     branches: [main]
     paths: [publish-request.json]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode date (YYYY-MM-DD, or YYYY-MM-DD-v2 for a second one that day)"
+        required: true
+      publish:
+        description: "Put it online. Turn off to test without publishing."
+        type: boolean
+        default: true
 
 permissions:
   contents: read
-
-concurrency:
-  group: we-pod-pages
-  cancel-in-progress: false
+  pages: write
+  id-token: write
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    timeout-minutes: 40
-    permissions:
-      contents: read
-      pages: read
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.11'
-          cache: pip
-      - uses: actions/cache@v5
-        with:
-          path: ~/.cache/huggingface/hub
-          key: kokoro-82m-am-liam-v1
-      - uses: actions/configure-pages@v5
-        id: pages
-      - name: Offline speech regression tests
-        run: python -m unittest -v test_speech_prep test_podcast
-      - name: Get the shared pronunciation list
-        continue-on-error: true
-        run: python get_shared_pronunciations.py pronunciation_overrides.json
-      - name: Install Kokoro and MP3 tools
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends ffmpeg espeak-ng
-          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
-          python -m pip install -r requirements.txt
-      - name: Build and validate episode
-        id: episode
-        env:
-          SITE_URL: ${{ steps.pages.outputs.base_url }}
-          EPISODE: ${{ inputs.episode }}
-          FIRST_EPISODE: ${{ inputs.first_episode }}
-        run: python podcast.py --site-url "$SITE_URL" --episode "$EPISODE" --first-episode "$FIRST_EPISODE"
-      - uses: actions/upload-artifact@v6
-        if: ${{ !cancelled() && steps.episode.outputs.audio != '' }}
-        with:
-          name: episode-mp3
-          path: ${{ steps.episode.outputs.audio }}
-          if-no-files-found: error
-          retention-days: 14
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/deploy-pages@v4
-        id: deployment
+  publish:
+    uses: alfduck77/podcast-toolkit/.github/workflows/publish.yml@stable
+    with:
+      episode: ${{ inputs.episode }}
+      publish: ${{ github.event_name == 'push' || inputs.publish }}
