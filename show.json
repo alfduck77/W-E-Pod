@@ -1,11 +1,8 @@
 {
-  "name": "W-E-Pod",
-  "description": "An on-demand briefing on business, world news and the stories behind the headlines.",
+  "name": "Pretend Show",
+  "description": "A test.",
   "address": "https://alfduck77.github.io/W-E-Pod",
   "voice": "am_liam",
-  "words_per_minute": 175,
-  "usual_minutes": 30,
-  "publish_time": "07:00",
-  "new_episodes": "on request",
-  "pauses": {"paragraph": 0.95, "story": 0.5}
+  "usual_minutes": 20,
+  "online": false
 }
